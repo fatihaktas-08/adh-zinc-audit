@@ -1,0 +1,80 @@
+{
+ "Water": {
+  "rows": 25,
+  "entries": 16,
+  "rms": 11.1,
+  "tau4": 0.829,
+  "tau4p": 0.792,
+  "paired_entries": 8,
+  "paired_diff": 5.46,
+  "paired_cat": 11.06,
+  "constructs": 5,
+  "construct_median": 4.56,
+  "res_med": 1.54
+ },
+ "Alcohol": {
+  "rows": 106,
+  "entries": 46,
+  "rms": 7.14,
+  "tau4": 0.888,
+  "tau4p": 0.85,
+  "paired_entries": 45,
+  "paired_diff": 1.04,
+  "paired_cat": 7.13,
+  "constructs": 17,
+  "construct_median": 0.98,
+  "res_med": 1.2
+ },
+ "Amide": {
+  "rows": 56,
+  "entries": 22,
+  "rms": 11.98,
+  "tau4": 0.837,
+  "tau4p": 0.786,
+  "paired_entries": 18,
+  "paired_diff": 6.19,
+  "paired_cat": 12.19,
+  "constructs": 14,
+  "construct_median": 6.19,
+  "res_med": 1.44
+ },
+ "Sulfoxide": {
+  "rows": 12,
+  "entries": 4,
+  "rms": 11.95,
+  "tau4": 0.828,
+  "tau4p": 0.776,
+  "paired_entries": 3,
+  "paired_diff": 5.74,
+  "paired_cat": 11.78,
+  "constructs": 1,
+  "construct_median": 5.74,
+  "res_med": 1.8
+ },
+ "Pyrazole N": {
+  "rows": 14,
+  "entries": 7,
+  "rms": 9.66,
+  "tau4": 0.853,
+  "tau4p": 0.841,
+  "paired_entries": 4,
+  "paired_diff": 3.23,
+  "paired_cat": 9.66,
+  "constructs": 4,
+  "construct_median": 3.23,
+  "res_med": 1.47
+ },
+ "Other": {
+  "rows": 9,
+  "entries": 4,
+  "rms": 9.64,
+  "tau4": 0.842,
+  "tau4p": 0.796,
+  "paired_entries": 2,
+  "paired_diff": 2.47,
+  "paired_cat": 8.93,
+  "constructs": 2,
+  "construct_median": 2.47,
+  "res_med": 1.35
+ }
+}

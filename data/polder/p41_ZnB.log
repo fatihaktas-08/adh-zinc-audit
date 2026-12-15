@@ -1,0 +1,105 @@
+Starting ../runpolder.py
+on Sun Dec  6 19:35:15 2026 by root
+===============================================================================
+
+Processing files:
+-------------------------------------------------------------------------------
+
+  Found model, ../8G41.cif
+  Found miller_array, ../8g41.mtz
+
+Processing PHIL parameters:
+-------------------------------------------------------------------------------
+
+  Adding command-line PHIL:
+  -------------------------
+    solvent_exclusion_mask_selection=chain B and resseq 401 and element Zn
+    output_file_name_prefix=p41_ZnB
+
+Final processed PHIL parameters:
+-------------------------------------------------------------------------------
+  data_manager {
+    model {
+      file = "../8G41.cif"
+    }
+    default_model = "../8G41.cif"
+    miller_array {
+      file = "../8g41.mtz"
+    }
+    default_miller_array = "../8g41.mtz"
+  }
+  solvent_exclusion_mask_selection = chain B and resseq 401 and element Zn
+  output_file_name_prefix = p41_ZnB
+
+
+Starting job
+===============================================================================
+Validating inputs:
+
+Using model file: ../8G41.cif
+Using reflection file(s): ['../8g41.mtz']
+*******************************************************************************
+Selecting atoms...
+
+Selection string: chain B and resseq 401 and element Zn
+Number of atoms selected: 1
+HETATM 5867 ZN    ZN B 401      23.523  -8.670 -42.275  1.00 15.10          Zn2+
+
+*******************************************************************************
+Input data...
+  Reflection data: ['IOBS', 'SIGIOBS']
+  Free-R flags: ['R-free-flags']
+
+Working crystal symmetry after inspecting all inputs:
+Unit cell: (44.06, 51.32, 92.75, 91.9, 103.08, 109.89)
+Space group: P 1 (No. 1)
+*******************************************************************************
+R factors for unmodified input model and data:
+R_work = 0.1590 R_free = 0.1772
+*******************************************************************************
+R factor for polder map
+R_work = 0.1638 R_free = 0.1831
+*******************************************************************************
+R factor for OMIT map (ligand is excluded for mask calculation):
+R_work = 0.1638 R_free = 0.1831
+*******************************************************************************
+File p41_ZnB_polder_map_coeffs.mtz was written.
+Map 1: calculated Fobs with ligand
+Map 2: calculated Fobs without ligand
+Map 3: real Fobs data
+CC(1,2): 0.2666
+CC(1,3): 0.9963
+CC(2,3): 0.2869
+Peak CC:
+CC(1,2): 0.3138
+CC(1,3): 0.9518
+CC(2,3): 0.3730
+q    D(1,2) D(1,3) D(2,3)
+0.10 0.8176 0.2774 0.8468
+0.20 0.7063 0.2875 0.7392
+0.30 0.7415 0.2597 0.6508
+0.40 0.8240 0.1998 0.7227
+0.50 0.8252 0.2181 0.7648
+0.60 0.7939 0.2190 0.7227
+0.70 0.8291 0.1064 0.7728
+0.80 0.8870 0.0575 0.8788
+0.90 0.9636 0.0365 0.9563
+0.91 0.9787 0.0321 0.9627
+0.92 1.0355 0.0268 1.0088
+0.93 1.0294 0.0404 1.0294
+0.94 1.0135 0.0466 1.0135
+0.95 1.0512 0.0553 1.0512
+0.96 1.0266 0.0000 1.0266
+0.97 1.0386 0.0226 1.0160
+0.98 0.9721 0.0670 0.9721
+0.99 0.9955 0.0000 0.9955
+*******************************************************************************
+The polder map is likely to show the omitted atoms.
+*******************************************************************************
+Finished
+
+===============================================================================
+Job complete
+usr+sys time: 83.68 seconds
+wall clock time: 84.33 seconds
+EXIT 0

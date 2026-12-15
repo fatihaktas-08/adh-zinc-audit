@@ -1,0 +1,34 @@
+A2 PDB-REDO robustness check (22-ADH-Zink)
+
+Method
+- Entry set: 80 entries passing the paired criteria in archive_zinc_sites.csv (ADH_Zinc_Audit v1.1), rebuilt with paired() from a2_paired.py (asserted n = 80).
+- PDB-REDO final models fetched from https://pdb-redo.eu/db/<id>/<id>_final.cif on 2026-12-12.
+- Zinc sites re-detected in each PDB-REDO model with screen_entry() from archive/archive.py, unchanged: donor cutoffs N/O 2.8 A and S 3.0 A, strict -0.2 A (2.6/2.8 A), relaxed +0.2 A; same chain, symmetry and interchain rules; same tetrahedral RMS.
+- Paired selection and medians with paired() from a2_paired.py, unchanged (4 contacts at all three cutoffs, Zn occupancy >= 0.50, resolution <= 2.0 A, no symmetry or interchain donor; chain medians, then entry medians).
+- Deviation from the deposited run: a3_geom.py matches donors to the deposited distance (+/-0.002 A) and a2_paired.py reads the stored RMS, so neither can be applied to new coordinates as written. Sites were therefore re-detected with the archive screen itself. The resolution filter used the deposited resolution, since PDB-REDO re-refines against the same data (11 PDB-REDO headers differ by <= 0.06 A; none crosses 2.0 A).
+- Check of the re-detection route: screen_entry() on the deposited files reproduces the stored tetrahedral RMS for all 366 site rows of the 80 entries (max |difference| = 0.0 deg).
+- Donor class: fourth-donor dictionary of a4_class.py; entry class = majority class over stable catalytic rows (as in a4_class.py). Sulfoxide, pyrazole N and other ligands are pooled as "other".
+- Construct-level median = median of per-construct medians of entry differences.
+
+Coverage
+- Entries with a PDB-REDO model: 79 of 80 (2OHX: server returned HTTP 500 on three tries; not replaced).
+- Entries passing the paired criteria in PDB-REDO: 79 of 79. One chain lost (1BTO chain C: catalytic Zn gains a fifth contact at the relaxed cutoff); 1BTO stays in through its other chains.
+
+Main result
+- Catalytic > structural in PDB-REDO: 79 of 79 (100.0%); deposited, same entries: 79 of 79; deposited, all 80: 80 of 80.
+- Median paired difference (catalytic - structural RMS, deg), common 79 entries: deposited 2.84, PDB-REDO 2.72; median per-entry shift (PDB-REDO - deposited) -0.014. Deposited, all 80: 2.95.
+- Construct-level median (33 constructs): deposited 3.06, PDB-REDO 3.15 (deposited, all 80 entries: 3.07, 33 constructs).
+- Median catalytic RMS: deposited 9.08, PDB-REDO 8.70; median structural RMS: deposited 6.08, PDB-REDO 5.98.
+
+Donor class (entry class; common entries)
+class | entries | constructs | construct median deposited | construct median PDB-REDO | entry median deposited | entry median PDB-REDO | PDB-REDO cat>str
+alcohol | 45 | 17 | 0.98 | 1.17 | 1.04 | 1.14 | 45/45
+amide | 18 | 14 | 6.19 | 5.74 | 6.19 | 5.87 | 18/18
+water | 8 | 5 | 4.56 | 4.62 | 5.46 | 4.75 | 8/8
+other | 8 | 5 | 3.06 | 2.72 | 3.34 | 3.21 | 8/8
+
+Deposited 'other' class over all 80 entries: 9 entries (2OHX included), construct median 3.06.
+
+Files: A2_entry_table.csv (chain level, unrounded), A2_entry_medians.csv (entry level, unrounded), A2_errors.txt, A2_fig_scatter.png, A2_pdbredo.ipynb.
+
+Versions: Python 3.13.18, gemmi 0.7.5, numpy 2.5.3, pandas 3.0.5, matplotlib 3.11.2

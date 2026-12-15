@@ -1,0 +1,6 @@
+﻿metrik,deger,durum
+Toplam doğrulanan PDB (.cif.gz),114,EVET
+Doğrulanan 4-koordinatlı gözlem,473,EVET
+Maks. Açısal RMSD farkı (°),0.000500,EVET
+Maks. tau4 farkı,0.000499,EVET
+Maks. tau4_prime farkı,0.000500,EVET

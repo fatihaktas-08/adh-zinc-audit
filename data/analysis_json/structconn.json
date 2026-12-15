@@ -1,0 +1,30 @@
+{
+ "n_obs": 494,
+ "counts": {
+  "identical": 493,
+  "deposited_has_extra": 1
+ },
+ "by_site": {
+  "catalytic|identical": 251,
+  "structural|identical": 242,
+  "catalytic|deposited_has_extra": 1
+ },
+ "entries_with_metalc": 114,
+ "n_entries": 114,
+ "examples": [
+  [
+   "1AXG",
+   "B",
+   "catalytic",
+   "",
+   [],
+   [
+    [
+     "ETF",
+     "404",
+     "O"
+    ]
+   ]
+  ]
+ ]
+}

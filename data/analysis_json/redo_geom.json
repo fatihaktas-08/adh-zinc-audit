@@ -1,0 +1,94 @@
+{
+"delta": {
+"deposited_A": {
+"Cys174 / Cys46": 2.08,
+"Cys174 / His67": -0.24,
+"Cys174 / Oxygen": -3.24,
+"Cys46 / His67": -0.13,
+"Cys46 / Oxygen": 3.75,
+"His67 / Oxygen": -4.23,
+"RMSD": 1.72
+},
+"deposited_B": {
+"Cys174 / Cys46": 3.56,
+"Cys174 / His67": -4.3,
+"Cys174 / Oxygen": -3.42,
+"Cys46 / His67": 3.51,
+"Cys46 / Oxygen": -0.64,
+"His67 / Oxygen": -0.83,
+"RMSD": 1.33
+},
+"final_A": {
+"Cys174 / Cys46": 2.3,
+"Cys174 / His67": -1.9,
+"Cys174 / Oxygen": -0.66,
+"Cys46 / His67": 0.74,
+"Cys46 / Oxygen": -1.64,
+"His67 / Oxygen": 0.29,
+"RMSD": 0.66
+},
+"final_B": {
+"Cys174 / Cys46": 2.81,
+"Cys174 / His67": -3.02,
+"Cys174 / Oxygen": -1.52,
+"Cys46 / His67": 1.19,
+"Cys46 / Oxygen": -1.11,
+"His67 / Oxygen": 0.97,
+"RMSD": 0.77
+}
+},
+"final": {
+"8G41": {
+"A": {
+"rms": 11.03,
+"zno": 2.091,
+"ang": {
+"Cys174 / Cys46": 127.45,
+"Cys174 / His67": 114.35,
+"Cys174 / Oxygen": 105.1,
+"Cys46 / His67": 108.07,
+"Cys46 / Oxygen": 103.31,
+"His67 / Oxygen": 91.46
+}
+},
+"B": {
+"rms": 10.23,
+"zno": 2.105,
+"ang": {
+"Cys174 / Cys46": 126.95,
+"Cys174 / His67": 114.45,
+"Cys174 / Oxygen": 101.97,
+"Cys46 / His67": 108.76,
+"Cys46 / Oxygen": 103.21,
+"His67 / Oxygen": 95.26
+}
+}
+},
+"8G39": {
+"A": {
+"rms": 11.69,
+"zno": 2.208,
+"ang": {
+"Cys174 / Cys46": 129.74,
+"Cys174 / His67": 112.44,
+"Cys174 / Oxygen": 104.44,
+"Cys46 / His67": 108.82,
+"Cys46 / Oxygen": 101.67,
+"His67 / Oxygen": 91.75
+}
+},
+"B": {
+"rms": 11.0,
+"zno": 2.096,
+"ang": {
+"Cys174 / Cys46": 129.76,
+"Cys174 / His67": 111.44,
+"Cys174 / Oxygen": 100.46,
+"Cys46 / His67": 109.95,
+"Cys46 / Oxygen": 102.1,
+"His67 / Oxygen": 96.23
+}
+}
+}
+}
+}

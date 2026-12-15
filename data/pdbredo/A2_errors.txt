@@ -1,0 +1,3 @@
+pdb_id	scope	issue
+1BTO	chain C	fails paired criteria in PDB-REDO model: catalytic Zn375: contacts strict/base/relaxed=4/4/5
+2OHX	no PDB-REDO model	download failed: HTTP 500 (tried 3 times)

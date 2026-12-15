@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+title: "Catalytic zinc distortion in class I alcohol dehydrogenase structures is associated with the fourth ligand: an archive audit with crystal-matched reduced-coenzyme complexes — code and data archive"
+message: "If you use this archive, please cite both the companion Protein Science manuscript and this Zenodo deposit."
+type: software
+authors:
+  - family-names: "Aktaş"
+    given-names: "Fatih"
+    email: "fatihaktas@duzce.edu.tr"
+    affiliation: "Department of Environmental Engineering, Faculty of Engineering, Düzce University, 81620 Düzce, Türkiye"
+    orcid: "https://orcid.org/0000-0002-2031-298X"
+version: "1.1"
+doi: "10.5281/zenodo.25213859"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25213859"
+    description: "Zenodo deposit (reserved DOI)"
+date-released: "2026-12-14"
+license: MIT
+# Data, tables, figures, and documentation are licensed under CC-BY-4.0 (see LICENSE_DATA.txt).
+keywords:
+  - "alcohol dehydrogenase"
+  - "zinc coordination"
+  - "tetrahedral distortion"
+  - "metalloprotein structure validation"
+  - "Protein Data Bank"
+  - "NADH"
+  - "crystal-form matching"
+  - "Polder omit map"
+  - "PDB-REDO"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Aktaş"
+      given-names: "Fatih"
+      orcid: "https://orcid.org/0000-0002-2031-298X"
+  title: "Catalytic zinc distortion in class I alcohol dehydrogenase structures is associated with the fourth ligand: an archive audit with crystal-matched reduced-coenzyme complexes"
+  journal: "Protein Science"
+  year: 2026

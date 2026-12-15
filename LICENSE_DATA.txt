@@ -1,0 +1,27 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Fatih Aktaş
+
+All data tables, JSON outputs, validation summaries, figures, and documentation
+in this archive (excluding redistributed Protein Data Bank coordinates) are
+licensed under the Creative Commons Attribution 4.0 International License.
+
+To view a copy of this license, visit:
+https://creativecommons.org/licenses/by/4.0/
+
+You are free to:
+- Share: copy and redistribute the material in any medium or format for any purpose, even commercially.
+- Adapt: remix, transform, and build upon the material for any purpose, even commercially.
+
+Under the following terms:
+- Attribution: You must give appropriate credit, provide a link to the license,
+  and indicate if changes were made.
+
+Note on third-party coordinates:
+Protein Data Bank mmCIF coordinate files archived inside
+data/core_archive/ADH_Zinc_Audit_v1.1.zip (12 November 2026 snapshot) remain
+subject to the wwPDB Terms of Use (https://www.wwpdb.org/about/usage-policies)
+and are included solely to fix the analysed coordinate snapshot.
+
+Software and analysis scripts in code/ are licensed separately under the MIT
+License (see LICENSE.txt).

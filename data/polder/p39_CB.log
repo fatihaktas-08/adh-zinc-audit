@@ -1,0 +1,122 @@
+Starting ../runpolder.py
+on Sun Dec  6 19:32:13 2026 by root
+===============================================================================
+
+Processing files:
+-------------------------------------------------------------------------------
+
+  Found model, ../8G39.cif
+  Found miller_array, ../8g39.mtz
+
+Processing PHIL parameters:
+-------------------------------------------------------------------------------
+
+  Adding command-line PHIL:
+  -------------------------
+    solvent_exclusion_mask_selection=chain B and resname CXF
+    output_file_name_prefix=p39_CB
+
+Final processed PHIL parameters:
+-------------------------------------------------------------------------------
+  data_manager {
+    miller_array {
+      file = "../8g39.mtz"
+    }
+    default_miller_array = "../8g39.mtz"
+    model {
+      file = "../8G39.cif"
+    }
+    default_model = "../8G39.cif"
+  }
+  solvent_exclusion_mask_selection = chain B and resname CXF
+  output_file_name_prefix = p39_CB
+
+
+Starting job
+===============================================================================
+Validating inputs:
+
+Using model file: ../8G39.cif
+Using reflection file(s): ['../8g39.mtz']
+*******************************************************************************
+Selecting atoms...
+
+Selection string: chain B and resname CXF
+Number of atoms selected: 9
+HETATM 5863  C1  CXF B 404      22.575 -12.729 -39.526  1.00 27.19           C
+ANISOU 5863  C1  CXF B 404     3701   4759   1870    487    665   -886       C
+HETATM 5864  C2  CXF B 404      21.492 -12.889 -38.443  1.00 23.91           C
+ANISOU 5864  C2  CXF B 404     2551   4362   2172     96     82     43       C
+HETATM 5865  C3  CXF B 404      22.079 -13.483 -37.337  1.00 28.14           C
+ANISOU 5865  C3  CXF B 404     3324   4305   3063    665    459    881       C
+HETATM 5866  C4  CXF B 404      22.692 -14.824 -37.682  1.00 30.39           C
+ANISOU 5866  C4  CXF B 404     2257   4772   4517   1534    613    789       C
+HETATM 5867  C5  CXF B 404      23.758 -14.732 -38.764  1.00 32.01           C
+ANISOU 5867  C5  CXF B 404     3597   4860   3706   1588    629   -150       C
+HETATM 5868  C6  CXF B 404      23.028 -14.143 -39.870  1.00 29.66           C
+ANISOU 5868  C6  CXF B 404     4963   4516   1791    856    607    -66       C
+HETATM 5869  C7  CXF B 404      22.295 -10.989 -41.334  1.00 26.67           C
+ANISOU 5869  C7  CXF B 404     4211   3317   2606   -492    437    -74       C
+HETATM 5870  N8  CXF B 404      21.890 -12.075 -40.656  1.00 25.12           N
+ANISOU 5870  N8  CXF B 404     3247   2541   3756   -233    223   -106       N
+HETATM 5871  O9  CXF B 404      23.151 -10.123 -41.017  1.00 22.28           O
+ANISOU 5871  O9  CXF B 404     2835   3169   2460   -141    177    482       O
+
+*******************************************************************************
+Input data...
+  Reflection data: ['IOBS', 'SIGIOBS']
+  Free-R flags: ['R-free-flags']
+
+Working crystal symmetry after inspecting all inputs:
+Unit cell: (44.08, 50.92, 92.74, 92.1, 102.95, 109.68)
+Space group: P 1 (No. 1)
+*******************************************************************************
+R factors for unmodified input model and data:
+R_work = 0.1471 R_free = 0.1585
+*******************************************************************************
+R factor for polder map
+R_work = 0.1495 R_free = 0.1613
+*******************************************************************************
+R factor for OMIT map (ligand is excluded for mask calculation):
+R_work = 0.1490 R_free = 0.1602
+*******************************************************************************
+File p39_CB_polder_map_coeffs.mtz was written.
+Map 1: calculated Fobs with ligand
+Map 2: calculated Fobs without ligand
+Map 3: real Fobs data
+CC(1,2): 0.5077
+CC(1,3): 0.9417
+CC(2,3): 0.5920
+Peak CC:
+CC(1,2): 0.6313
+CC(1,3): 0.8891
+CC(2,3): 0.6602
+q    D(1,2) D(1,3) D(2,3)
+0.10 0.8937 0.6556 0.7002
+0.20 0.6789 0.4863 0.5982
+0.30 0.5393 0.3985 0.5405
+0.40 0.4818 0.3195 0.5142
+0.50 0.4946 0.2511 0.5001
+0.60 0.4808 0.1858 0.4881
+0.70 0.4791 0.1480 0.4850
+0.80 0.5168 0.1198 0.5066
+0.90 0.6083 0.1378 0.5958
+0.91 0.6379 0.1270 0.6302
+0.92 0.6707 0.1362 0.6502
+0.93 0.6928 0.1424 0.6774
+0.94 0.7619 0.1422 0.7086
+0.95 0.7807 0.1213 0.7543
+0.96 0.8156 0.1664 0.7732
+0.97 0.9084 0.2067 0.8395
+0.98 0.9844 0.2749 0.8629
+0.99 1.0124 0.2151 0.9997
+*******************************************************************************
+The polder map is likely to show the omitted atoms.
+*******************************************************************************
+Finished
+
+===============================================================================
+Job complete
+usr+sys time: 99.68 seconds
+wall clock time: 100.55 seconds
+EXIT 0
