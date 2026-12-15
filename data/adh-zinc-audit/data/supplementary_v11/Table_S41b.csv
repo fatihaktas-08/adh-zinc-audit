@@ -1,0 +1,7 @@
+Model,Condition,Rwork,Rfree,cat_occ_AB,cat_B_AB,fofc_cat_AB,fofc_str_AB,source
+8G41,(a),0.1276,0.1649,1.00/1.00,14.8/17.4,−6.7/−7.0,−1.8/−2.4,RAPOR_IDE-44 §2; summary_rfactors_zn.csv
+8G41,(b),0.1273,0.1646,1.00/1.00,13.8/16.4,−5.0/−5.5,+0.1/−0.8,RAPOR_IDE-44 §2; summary_rfactors_zn.csv
+8G41,(c),0.1273,0.1647,0.90/0.86,12.7/14.7,−1.3/−1.0,0.0/−0.9,RAPOR_IDE-44 §2; summary_rfactors_zn.csv
+8G39,(a),0.1467,0.1929,1.00/1.00,19.6/22.8,−6.1/−4.8,−1.3/−1.9,RAPOR_IDE-44 §2; summary_rfactors_zn.csv
+8G39,(b),0.1461,0.1917,1.00/1.00,18.7/21.9,−4.1/−3.0,+0.6/−0.1,RAPOR_IDE-44 §2; summary_rfactors_zn.csv
+8G39,(c),0.1461,0.1918,0.92/0.90,17.9/20.8,−1.0/+0.4,+0.6/−0.1,RAPOR_IDE-44 §2; summary_rfactors_zn.csv

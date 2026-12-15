@@ -1,0 +1,14 @@
+Start: Tue Dec 15 01:15:37 +03 2026
+Launching 8G41_a_nofprime
+Launching 8G39_a_nofprime
+Launching 8G41_b_fprime
+Launching 8G39_b_fprime
+Launching 8G41_c_fprime_occ
+Launching 8G39_c_fprime_occ
+Finished 8G41_a_nofprime (exit 0)
+Finished 8G41_b_fprime (exit 0)
+Finished 8G39_a_nofprime (exit 0)
+Finished 8G39_b_fprime (exit 0)
+Finished 8G41_c_fprime_occ (exit 0)
+Finished 8G39_c_fprime_occ (exit 0)
+All done: Tue Dec 15 01:23:34 +03 2026

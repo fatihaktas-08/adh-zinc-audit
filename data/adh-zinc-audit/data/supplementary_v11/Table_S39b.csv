@@ -1,0 +1,5 @@
+Pair set,Crystal forms,Entry pairs,Site pairs,Site-pair median |Δd_min| (Å),Site-pair median |ΔRMSD| (°),Site-pair median |Δτ₄|,Form median |Δd_min| (Å),Form median |ΔRMSD| (°),source
+All pairs,18,198,991,0.022,0.37,0.0065,0.038,0.72,RAPOR_IDE-36 §3.1; taban_karsilastirma_ozet.csv
+Without same-data re-refinements,18,198,991,0.022,0.37,0.0065,0.038,0.72,RAPOR_IDE-36 §3.1; taban_karsilastirma_ozet.csv
+Separate crystals only,18,167,865,0.026,0.44,0.0074,0.038,0.72,RAPOR_IDE-36 §3.1; taban_karsilastirma_ozet.csv
+Different publication and deposition group,8,107,610,0.041,0.64,0.0103,0.058,0.78,RAPOR_IDE-36 §3.1; taban_karsilastirma_ozet.csv

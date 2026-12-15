@@ -1,0 +1,2062 @@
+# Servalcat ver. 0.4.142 (Python 3.12.2)
+# Library vers. gemmi 0.7.5, scipy 1.18.1, numpy 2.5.5, pandas 3.1.2
+# Started on 2026-12-15 01:15:44.371449
+# Host: hamsi30 User: faktas
+# Command-line:
+# servalcat refine_xtal_norefmac --hklin /arf/scratch/faktas/IDE44_H51Q_fprime/inputs/8g39_final.mtz --labin FP,SIGFP,FREE --free 0 --model /arf/scratch/faktas/IDE44_H51Q_fprime/inputs/8G39.cif --monlib /arf/scratch/faktas/IDE44_H51Q_fprime/monomers -s xray --ncycle 10 --adp aniso -o 8G39_a_nofprime
+Config loaded
+--
+refine:
+  atom_selection:
+    xyz:
+      include:
+      - '*'
+      exclude: []
+      exclude_restraint: []
+    adp:
+      include:
+      - '*'
+      exclude: []
+      exclude_restraint: []
+    occ:
+      include: []
+      exclude: []
+      exclude_restraint: []
+    dfrac:
+      include: []
+      exclude: []
+      exclude_restraint: []
+  occ_groups: []
+  occ_group_constraints: []
+  occ_group_const_mu: 10.0
+  occ_group_const_mu_update_factor: 1.1
+  occ_group_const_mu_update_tol_rel: 0.25
+  occ_group_const_mu_update_tol_abs: 0.01
+  geom_weights:
+    bond:
+      weight: 1.0
+      adaptive_weight: 0.0
+    angle:
+      weight: 1.0
+      adaptive_weight: 0.0
+    tors:
+      weight: 1.0
+      adaptive_weight: 0.0
+    chir:
+      weight: 1.0
+      adaptive_weight: 0.0
+    plane:
+      weight: 1.0
+      adaptive_weight: 0.0
+    vdw:
+      weight: 1.0
+      adaptive_weight: 0.0
+    ncs:
+      weight: 1.0
+    stack:
+      weight: 1.0
+  local_geom_weights: []
+  local_adpr_weights: []
+  initialisation:
+    adp: {}
+    occ: {}
+    dfrac: {}
+  write_trajectory: false
+--
+Reading MTZ file: /arf/scratch/faktas/IDE44_H51Q_fprime/inputs/8g39_final.mtz
+    Unit cell: 44.0800 50.9200 92.7400 92.100 102.950 109.680
+  Space group: P 1
+      Columns: H K L FREE FP SIGFP FC_ALL PHIC_ALL FWT PHWT DELFWT PHDELWT FOM FAN PHAN
+
+Reading mmCIF file: /arf/scratch/faktas/IDE44_H51Q_fprime/inputs/8G39.cif
+    Unit cell: 44.0800 50.9200 92.7400 92.100 102.950 109.680
+  Space group: P 1
+
+Observation type: amplitude
+Changing resolution to 1.420 A
+Completing hkldata: 0 reflections were missing
+n_per_bin=50 requested for test. n_bins set to 19
+Data completeness: 87.93%
+        d_max     d_min  n_all  n_obs          FP     F/sigma  n_work  n_test  completeness
+0   19.901383  6.064089   1732   1699  276.162811  151.889023    1652      47     98.094688
+1    6.064089  4.391094   2902   2833  291.429413  151.190674    2781      52     97.622329
+2    4.391094  3.614763   3707   3591  301.585846  143.401123    3524      67     96.870785
+3    3.614763  3.143466   4391   4235  247.439911  113.609314    4153      82     96.447279
+4    3.143466  2.818643   4940   4730  181.078949   95.284935    4637      93     95.748988
+5    2.818643  2.577369   5471   5203  147.907272   79.431625    5108      95     95.101444
+6    2.577369  2.389044   5929   5602  129.230591   70.558754    5494     108     94.484736
+7    2.389044  2.236761   6399   5977  119.413773   64.506088    5874     103     93.405220
+8    2.236761  2.110320   6687   6190  106.505966   55.232498    6062     128     92.567669
+9    2.110320  2.003152   7184   6564   91.870750   49.041096    6429     135     91.369710
+10   2.003152  1.910811   7500   6770   74.316277   41.267891    6631     139     90.266667
+11   1.910811  1.830165   7839   7019   61.115482   34.143909    6875     144     89.539482
+12   1.830165  1.758938   8195   7213   50.318142   26.283806    7079     134     88.017084
+13   1.758938  1.695428   8511   7459   42.578663   21.313828    7308     151     87.639525
+14   1.695428  1.638336   8870   7664   35.707153   16.641176    7504     160     86.403608
+15   1.638336  1.586648   9084   7796   30.866398   13.406147    7669     127     85.821224
+16   1.586648  1.539562   9428   8015   26.614655   11.112859    7851     164     85.012728
+17   1.539562  1.496434   9686   8190   22.483675    8.878421    8022     168     84.555028
+18   1.496434  1.456739   9921   8330   19.060787    7.604925    8170     160     83.963310
+19   1.456739  1.420044  10221   6783   16.064486    6.899983    6644     139     66.363370
+Atomic scattering factors for xray
+             a1        a2        a3        a4       b1       b2       b3       b4          c
+  C    2.310308  1.020136  1.588812  0.865115  20.8439  10.2075   0.5687  51.6512   0.215629
+  N   12.222030  3.134619  2.014054  1.167201   0.0057   9.8933  28.9975   0.5826 -11.537902
+  O    3.048729  2.286971  1.546416  0.867065  13.2771   5.7011   0.3239  32.9089   0.250819
+  P    6.434801  4.179296  1.780083  1.490870   1.9067  27.1570   0.5260  68.1645   1.114952
+  S    6.905386  5.203465  1.437918  1.586320   1.4679  22.2151   0.2536  56.1720   0.866911
+  Zn  14.081152  7.035223  5.167715  2.411173   3.2655   0.2333  10.3163  58.7097   1.304735
+
+Reading monomers from /arf/scratch/faktas/IDE44_H51Q_fprime/monomers
+Monomer library loaded: 25 monomers, 109 links, 133 modifications
+       loaded monomers: ALA ARG ASN ASP CXF CYS GLN GLU GLY HIS HOH ILE LEU LYS MET MRD NAI PHE PRO SER THR TRP TYR VAL ZN
+
+Checking if unknown atoms exist..
+Checking links defined in the model
+ Link confirmed: id= ZN-CYS atom1= A/CYS 46/SG atom2= A/ZN 401/ZN image= 0 dist= 2.30 ideal= 2.35
+ Link confirmed: id= ZN-HISNE atom1= A/HIS 67/NE2 atom2= A/ZN 401/ZN image= 0 dist= 2.06 ideal= 1.99
+ Link confirmed: id= ZN-CYS atom1= A/CYS 97/SG atom2= A/ZN 402/ZN image= 0 dist= 2.35 ideal= 2.35
+ Link confirmed: id= ZN-CYS atom1= A/CYS 100/SG atom2= A/ZN 402/ZN image= 0 dist= 2.30 ideal= 2.35
+ Link confirmed: id= ZN-CYS atom1= A/CYS 103/SG atom2= A/ZN 402/ZN image= 0 dist= 2.34 ideal= 2.35
+ Link confirmed: id= ZN-CYS atom1= A/CYS 111/SG atom2= A/ZN 402/ZN image= 0 dist= 2.32 ideal= 2.35
+ Link confirmed: id= ZN-CYS atom1= A/CYS 174/SG atom2= A/ZN 401/ZN image= 0 dist= 2.27 ideal= 2.35
+ Metal link will be added: atom1= A/ZN 401/ZN atom2= A/CXF 404/O9 image= 0 dist= 2.13
+ Link confirmed: id= ZN-CYS atom1= B/CYS 46/SG atom2= B/ZN 401/ZN image= 0 dist= 2.26 ideal= 2.35
+ Link confirmed: id= ZN-HISNE atom1= B/HIS 67/NE2 atom2= B/ZN 401/ZN image= 0 dist= 2.08 ideal= 1.99
+ Link confirmed: id= ZN-CYS atom1= B/CYS 97/SG atom2= B/ZN 402/ZN image= 0 dist= 2.35 ideal= 2.35
+ Link confirmed: id= ZN-CYS atom1= B/CYS 100/SG atom2= B/ZN 402/ZN image= 0 dist= 2.30 ideal= 2.35
+ Link confirmed: id= ZN-CYS atom1= B/CYS 103/SG atom2= B/ZN 402/ZN image= 0 dist= 2.37 ideal= 2.35
+ Link confirmed: id= ZN-CYS atom1= B/CYS 111/SG atom2= B/ZN 402/ZN image= 0 dist= 2.30 ideal= 2.35
+ Link confirmed: id= ZN-CYS atom1= B/CYS 174/SG atom2= B/ZN 401/ZN image= 0 dist= 2.22 ideal= 2.35
+ Metal link will be added: atom1= B/ZN 401/ZN atom2= B/CXF 404/O9 image= 0 dist= 2.04
+Finding new links (will be added if marked by *)
+ no links found
+Metal coordinations detected
+ Metal: Zn
+  ideal distances
+   O: 2.1082 (2 coord) 2.0221 (3 coord) 1.9520 (4 coord) 2.0295 (5 coord) 2.0971 (6 coord)
+
+  site 1: A/ZN 401/ZN
+    ligand 1: A/CXF 404/O9 dist= 2.13
+
+  site 2: B/ZN 401/ZN
+    ligand 1: B/CXF 404/O9 dist= 2.04
+
+Creating restraints..
+
+Chain info:
+ chain A
+  PeptideL: 1..374 (374 residues)
+  ligands: CXF HOH MRD ZN NAI (363 residues)
+ chain B
+  PeptideL: 1..374 (374 residues)
+  ligands: NAI CXF HOH ZN (286 residues)
+
+Hydrogen related options
+ use in refinement/map calculation: hydrogen atoms (except for rotatable) have been (re) generated
+ target: hydrogen atoms will be just optimized according to geometric restraints
+ in output model: not written
+
+WARNING: A/VAL 6/CA B_iso=23.640 and tr(B_aniso)/3=23.629 are different. Resetting B_iso from B_aniso
+WARNING: A/TRP 15/O B_iso=29.290 and tr(B_aniso)/3=29.280 are different. Resetting B_iso from B_aniso
+WARNING: A/GLU 16/OE1 B_iso=65.810 and tr(B_aniso)/3=65.800 are different. Resetting B_iso from B_aniso
+WARNING: A/PHE 21/C B_iso=20.500 and tr(B_aniso)/3=20.489 are different. Resetting B_iso from B_aniso
+WARNING: A/VAL 28/CB B_iso=18.360 and tr(B_aniso)/3=18.350 are different. Resetting B_iso from B_aniso
+WARNING: A/MET 40/C B_iso=16.420 and tr(B_aniso)/3=16.410 are different. Resetting B_iso from B_aniso
+WARNING: A/LEU 57/N B_iso=17.470 and tr(B_aniso)/3=17.460 are different. Resetting B_iso from B_aniso
+WARNING: A/GLU 78/O B_iso=27.040 and tr(B_aniso)/3=27.030 are different. Resetting B_iso from B_aniso
+WARNING: A/VAL 80/CB B_iso=22.200 and tr(B_aniso)/3=22.190 are different. Resetting B_iso from B_aniso
+WARNING: A/PRO 91/N B_iso=13.520 and tr(B_aniso)/3=13.510 are different. Resetting B_iso from B_aniso
+WARNING: A/GLU 107/OE1 B_iso=50.440 and tr(B_aniso)/3=50.430 are different. Resetting B_iso from B_aniso
+WARNING: A/GLY 108/C B_iso=17.420 and tr(B_aniso)/3=17.410 are different. Resetting B_iso from B_aniso
+WARNING: A/CYS 111/CB B_iso=16.220 and tr(B_aniso)/3=16.210 are different. Resetting B_iso from B_aniso
+WARNING: A/LEU 112/CD1 B_iso=26.440 and tr(B_aniso)/3=26.429 are different. Resetting B_iso from B_aniso
+WARNING: A/PHE 130/CE2 B_iso=21.770 and tr(B_aniso)/3=21.758 are different. Resetting B_iso from B_aniso
+WARNING: A/THR 145/OG1 B_iso=15.910 and tr(B_aniso)/3=15.899 are different. Resetting B_iso from B_aniso
+WARNING: A/THR 150/CB B_iso=15.550 and tr(B_aniso)/3=15.539 are different. Resetting B_iso from B_aniso
+WARNING: A/VAL 151/CG2 B_iso=16.570 and tr(B_aniso)/3=16.560 are different. Resetting B_iso from B_aniso
+WARNING: A/LEU 166/CA B_iso=16.260 and tr(B_aniso)/3=16.249 are different. Resetting B_iso from B_aniso
+WARNING: A/LEU 166/CB B_iso=16.610 and tr(B_aniso)/3=16.599 are different. Resetting B_iso from B_aniso
+WARNING: A/CYS 174/CA B_iso=12.380 and tr(B_aniso)/3=12.370 are different. Resetting B_iso from B_aniso
+WARNING: A/SER 177/OG B_iso=15.170 and tr(B_aniso)/3=15.160 are different. Resetting B_iso from B_aniso
+WARNING: A/TYR 180/C B_iso=12.380 and tr(B_aniso)/3=12.370 are different. Resetting B_iso from B_aniso
+WARNING: A/VAL 186/C B_iso=15.820 and tr(B_aniso)/3=15.810 are different. Resetting B_iso from B_aniso
+WARNING: A/LYS 188/O B_iso=19.360 and tr(B_aniso)/3=19.350 are different. Resetting B_iso from B_aniso
+WARNING: A/LEU 205/CD1 B_iso=17.250 and tr(B_aniso)/3=17.239 are different. Resetting B_iso from B_aniso
+WARNING: A/GLY 215/CA B_iso=22.040 and tr(B_aniso)/3=22.029 are different. Resetting B_iso from B_aniso
+WARNING: A/GLY 215/C B_iso=22.150 and tr(B_aniso)/3=22.139 are different. Resetting B_iso from B_aniso
+WARNING: A/LYS 228/CA B_iso=17.100 and tr(B_aniso)/3=17.089 are different. Resetting B_iso from B_aniso
+WARNING: A/PRO 249/CG B_iso=30.680 and tr(B_aniso)/3=30.669 are different. Resetting B_iso from B_aniso
+WARNING: A/PHE 264/N B_iso=14.470 and tr(B_aniso)/3=14.460 are different. Resetting B_iso from B_aniso
+WARNING: A/LEU 309/CA B_iso=17.600 and tr(B_aniso)/3=17.589 are different. Resetting B_iso from B_aniso
+WARNING: A/ARG 312/CG B_iso=15.670 and tr(B_aniso)/3=15.660 are different. Resetting B_iso from B_aniso
+WARNING: A/PHE 322/CG B_iso=16.770 and tr(B_aniso)/3=16.760 are different. Resetting B_iso from B_aniso
+WARNING: A/LEU 331/O B_iso=17.090 and tr(B_aniso)/3=17.078 are different. Resetting B_iso from B_aniso
+WARNING: A/PHE 335/CD2 B_iso=20.060 and tr(B_aniso)/3=20.050 are different. Resetting B_iso from B_aniso
+WARNING: A/THR 347/CA B_iso=17.210 and tr(B_aniso)/3=17.199 are different. Resetting B_iso from B_aniso
+WARNING: A/GLU 366/CD B_iso=41.790 and tr(B_aniso)/3=41.779 are different. Resetting B_iso from B_aniso
+WARNING: A/ILE 371/CG2 B_iso=16.530 and tr(B_aniso)/3=16.518 are different. Resetting B_iso from B_aniso
+WARNING: A/ZN 402/ZN B_iso=16.810 and tr(B_aniso)/3=16.799 are different. Resetting B_iso from B_aniso
+WARNING: A/HOH 516/O B_iso=30.630 and tr(B_aniso)/3=30.619 are different. Resetting B_iso from B_aniso
+WARNING: A/HOH 786/O B_iso=35.010 and tr(B_aniso)/3=34.999 are different. Resetting B_iso from B_aniso
+WARNING: A/HOH 797/O B_iso=68.340 and tr(B_aniso)/3=68.329 are different. Resetting B_iso from B_aniso
+WARNING: B/ALA 3/N B_iso=28.990 and tr(B_aniso)/3=28.980 are different. Resetting B_iso from B_aniso
+WARNING: B/ALA 3/CA B_iso=32.480 and tr(B_aniso)/3=32.470 are different. Resetting B_iso from B_aniso
+WARNING: B/LYS 5/O B_iso=23.990 and tr(B_aniso)/3=23.979 are different. Resetting B_iso from B_aniso
+WARNING: B/PHE 21/C B_iso=27.390 and tr(B_aniso)/3=27.380 are different. Resetting B_iso from B_aniso
+WARNING: B/PRO 30/O B_iso=21.000 and tr(B_aniso)/3=20.989 are different. Resetting B_iso from B_aniso
+WARNING: B/VAL 53/CA B_iso=25.700 and tr(B_aniso)/3=25.690 are different. Resetting B_iso from B_aniso
+WARNING: B/VAL 58/O B_iso=23.890 and tr(B_aniso)/3=23.879 are different. Resetting B_iso from B_aniso
+WARNING: B/THR 59/CA B_iso=25.850 and tr(B_aniso)/3=25.840 are different. Resetting B_iso from B_aniso
+WARNING: B/HIS 67/ND1 B_iso=19.760 and tr(B_aniso)/3=19.750 are different. Resetting B_iso from B_aniso
+WARNING: B/ALA 70/CA B_iso=18.160 and tr(B_aniso)/3=18.150 are different. Resetting B_iso from B_aniso
+WARNING: B/ILE 72/C B_iso=18.410 and tr(B_aniso)/3=18.400 are different. Resetting B_iso from B_aniso
+WARNING: B/GLU 78/CD B_iso=64.940 and tr(B_aniso)/3=64.929 are different. Resetting B_iso from B_aniso
+WARNING: B/ARG 84/NH2 B_iso=90.550 and tr(B_aniso)/3=90.540 are different. Resetting B_iso from B_aniso
+WARNING: B/CYS 97/SG B_iso=20.740 and tr(B_aniso)/3=20.729 are different. Resetting B_iso from B_aniso
+WARNING: B/LYS 99/NZ B_iso=66.750 and tr(B_aniso)/3=66.740 are different. Resetting B_iso from B_aniso
+WARNING: B/GLY 108/CA B_iso=24.600 and tr(B_aniso)/3=24.590 are different. Resetting B_iso from B_aniso
+WARNING: B/LEU 112/C B_iso=18.860 and tr(B_aniso)/3=18.850 are different. Resetting B_iso from B_aniso
+WARNING: B/LYS 113/CB B_iso=23.300 and tr(B_aniso)/3=23.290 are different. Resetting B_iso from B_aniso
+WARNING: B/LEU 141/C B_iso=18.010 and tr(B_aniso)/3=18.000 are different. Resetting B_iso from B_aniso
+WARNING: B/VAL 152/CG1 B_iso=19.700 and tr(B_aniso)/3=19.689 are different. Resetting B_iso from B_aniso
+WARNING: B/ASP 153/OD2 B_iso=21.310 and tr(B_aniso)/3=21.300 are different. Resetting B_iso from B_aniso
+WARNING: B/GLU 154/N B_iso=17.270 and tr(B_aniso)/3=17.260 are different. Resetting B_iso from B_aniso
+WARNING: B/VAL 157/CB B_iso=19.860 and tr(B_aniso)/3=19.850 are different. Resetting B_iso from B_aniso
+WARNING: B/ALA 158/CB B_iso=21.940 and tr(B_aniso)/3=21.929 are different. Resetting B_iso from B_aniso
+WARNING: B/ASP 161/CG.A B_iso=33.970 and tr(B_aniso)/3=33.959 are different. Resetting B_iso from B_aniso
+WARNING: B/VAL 169/CG1 B_iso=26.780 and tr(B_aniso)/3=26.769 are different. Resetting B_iso from B_aniso
+WARNING: B/LEU 171/CD2 B_iso=24.040 and tr(B_aniso)/3=24.029 are different. Resetting B_iso from B_aniso
+WARNING: B/GLY 173/O B_iso=17.590 and tr(B_aniso)/3=17.578 are different. Resetting B_iso from B_aniso
+WARNING: B/MET 209/O B_iso=20.510 and tr(B_aniso)/3=20.500 are different. Resetting B_iso from B_aniso
+WARNING: B/ILE 219/O B_iso=17.370 and tr(B_aniso)/3=17.360 are different. Resetting B_iso from B_aniso
+WARNING: B/LYS 228/NZ.B B_iso=18.610 and tr(B_aniso)/3=18.600 are different. Resetting B_iso from B_aniso
+WARNING: B/LYS 248/CE B_iso=62.990 and tr(B_aniso)/3=62.979 are different. Resetting B_iso from B_aniso
+WARNING: B/ILE 250/CA B_iso=22.300 and tr(B_aniso)/3=22.290 are different. Resetting B_iso from B_aniso
+WARNING: B/VAL 253/CG1 B_iso=24.140 and tr(B_aniso)/3=24.129 are different. Resetting B_iso from B_aniso
+WARNING: B/GLY 260/CA B_iso=16.400 and tr(B_aniso)/3=16.389 are different. Resetting B_iso from B_aniso
+WARNING: B/PHE 264/O B_iso=15.920 and tr(B_aniso)/3=15.910 are different. Resetting B_iso from B_aniso
+WARNING: B/MET 275/CA B_iso=17.270 and tr(B_aniso)/3=17.260 are different. Resetting B_iso from B_aniso
+WARNING: B/LEU 279/O B_iso=14.720 and tr(B_aniso)/3=14.710 are different. Resetting B_iso from B_aniso
+WARNING: B/VAL 288/O B_iso=17.010 and tr(B_aniso)/3=16.999 are different. Resetting B_iso from B_aniso
+WARNING: B/SER 289/C B_iso=15.050 and tr(B_aniso)/3=15.039 are different. Resetting B_iso from B_aniso
+WARNING: B/MET 306/CE.A B_iso=40.030 and tr(B_aniso)/3=40.018 are different. Resetting B_iso from B_aniso
+WARNING: B/LEU 307/CD1 B_iso=18.760 and tr(B_aniso)/3=18.750 are different. Resetting B_iso from B_aniso
+WARNING: B/LYS 315/C B_iso=16.770 and tr(B_aniso)/3=16.760 are different. Resetting B_iso from B_aniso
+WARNING: B/LYS 315/CD.B B_iso=18.600 and tr(B_aniso)/3=18.589 are different. Resetting B_iso from B_aniso
+WARNING: B/ASP 334/OD2 B_iso=41.360 and tr(B_aniso)/3=41.350 are different. Resetting B_iso from B_aniso
+WARNING: B/PRO 344/CA B_iso=22.150 and tr(B_aniso)/3=22.139 are different. Resetting B_iso from B_aniso
+WARNING: B/LEU 350/CG B_iso=24.800 and tr(B_aniso)/3=24.790 are different. Resetting B_iso from B_aniso
+WARNING: B/SER 367/O B_iso=22.250 and tr(B_aniso)/3=22.240 are different. Resetting B_iso from B_aniso
+WARNING: B/ILE 371/CG2 B_iso=21.210 and tr(B_aniso)/3=21.200 are different. Resetting B_iso from B_aniso
+WARNING: B/ILE 371/CD1 B_iso=23.540 and tr(B_aniso)/3=23.529 are different. Resetting B_iso from B_aniso
+WARNING: B/HOH 529/O B_iso=40.450 and tr(B_aniso)/3=40.439 are different. Resetting B_iso from B_aniso
+WARNING: B/HOH 736/O B_iso=20.960 and tr(B_aniso)/3=20.950 are different. Resetting B_iso from B_aniso
+WARNING: B/HOH 739/O B_iso=25.800 and tr(B_aniso)/3=25.790 are different. Resetting B_iso from B_aniso
+WARNING: B/HOH 764/O B_iso=45.090 and tr(B_aniso)/3=45.079 are different. Resetting B_iso from B_aniso
+Estimating weight using resolution
+ Will use weight= 4.52
+Number of refinement parameters:
+       n_params  n_atoms  n_atoms_geom_only  n_atoms_data_only
+xyz       12442    12442               5923                  0
+adp       12442    12442               5923                  0
+occ           0        0                  0                  0
+dfrac         0        0                  0                  0
+
+setting geometry weight wbond= 1.0
+setting geometry adaptive weight wbond=0.0
+setting geometry weight wangle= 1.0
+setting geometry adaptive weight wangle=0.0
+setting geometry weight wtors= 1.0
+setting geometry adaptive weight wtors=0.0
+setting geometry weight wplane= 1.0
+setting geometry adaptive weight wplane=0.0
+setting geometry weight wchir= 1.0
+setting geometry adaptive weight wchir=0.0
+setting geometry weight wstack= 1.0
+setting geometry weight wvdw= 1.0
+setting geometry adaptive weight wvdw=0.0
+setting geometry weight wncs= 1.0
+Torsion angle rules:
+ include:
+  {'group': 'peptide', 'tors_name': 'chi*'}
+  {'link': '*', 'tors_name': 'omega'}
+  {'residue': '*', 'tors_name': 'sp2_sp2*'}
+  {'link': '*', 'tors_name': 'sp2_sp2*'}
+ exclude:
+  none
+External restraints from Refmac instructions
+ Number of distances          : 8
+ Number of angles             : 0
+ Number of torsions           : 0
+ Number of chirals            : 0
+ Number of planes             : 0
+ Number of intervals          : 0
+ Number of stackings          : 0
+ Number of harmonics          : 0
+ Number of special positions  : 0
+
+will use test reflections for parameter estimation
+will use work reflections for refinement
+Geometry weights
+ ADP restraints
+  weight: 1.0
+  mode: kldiv
+  sigmas: 0.10 0.15 0.30 0.50 0.70 0.70 0.70 1.00
+vdws = 122741
+atoms = 12442
+pairs = 158319
+ *** Bond distances outliers (Z >= 5) ***
+
+         atom1          atom2  value  ideal  sigma       z
+  B/CXF 404/C2   B/CXF 404/C3  1.386  1.527  0.010 -14.113
+ A/NAI 403/C6A  A/NAI 403/N1A  1.239  1.354  0.010 -11.479
+  A/CXF 404/C2   A/CXF 404/C3  1.434  1.527  0.010  -9.259
+  B/LYS 113/CG   B/LYS 113/CD  1.423  1.524  0.012  -8.278
+ B/NAI 403/N1N  B/NAI 403/C6N  1.502  1.374  0.016   8.176
+ A/ILE 318/CG1  A/ILE 318/CD1  1.413  1.518  0.013  -8.151
+  A/SER 164/CB   A/SER 164/OG  1.334  1.421  0.011  -8.033
+ B/ILE 318/CG1  B/ILE 318/CD1  1.419  1.518  0.013  -7.696
+  B/CXF 404/C5   B/CXF 404/C6  1.450  1.527  0.010  -7.681
+ A/NAI 403/N3A  A/NAI 403/C4A  1.269  1.343  0.010  -7.368
+ A/NAI 403/N1N  A/NAI 403/C6N  1.488  1.374  0.016   7.320
+  A/LYS 113/CG   A/LYS 113/CD  1.442  1.524  0.012  -6.716
+ B/NAI 403/C2A  B/NAI 403/N3A  1.397  1.330  0.010   6.691
+   B/ILE 224/N   B/ILE 224/CA  1.519  1.453  0.010   6.572
+ B/NAI 403/C6A  B/NAI 403/N1A  1.289  1.354  0.010  -6.500
+   A/SER 367/C    A/SER 367/O  1.305  1.229  0.012   6.300
+  B/GLU 353/CD  B/GLU 353/OE2  1.350  1.249  0.016   6.282
+   A/LYS 168/C    A/LYS 168/O  1.304  1.229  0.012   6.268
+    B/ALA 65/C     B/ALA 65/O  1.301  1.229  0.012   5.959
+A/MET 306/CG.B A/MET 306/SD.B  1.863  1.804  0.010   5.885
+ B/HIS 348/CE1  B/HIS 348/NE2  1.408  1.316  0.016   5.860
+  B/GLU 267/CB   B/GLU 267/CG  1.468  1.526  0.010  -5.847
+  A/ARG 133/CD   A/ARG 133/NE  1.410  1.467  0.010  -5.725
+   B/GLY 215/C    B/GLY 215/O  1.296  1.229  0.012   5.593
+   B/PRO 249/C    B/PRO 249/O  1.296  1.229  0.012   5.557
+    B/GLU 74/N    B/GLU 74/CA  1.508  1.453  0.010   5.521
+   B/LYS 325/N   B/LYS 325/CA  1.508  1.453  0.010   5.476
+ A/NAI 403/N7A  A/NAI 403/C5A  1.334  1.388  0.010  -5.404
+   A/LEU 362/C    A/LEU 362/O  1.294  1.229  0.012   5.392
+   B/SER 144/N   B/SER 144/CA  1.506  1.453  0.010   5.328
+  B/NAI 403/PN  B/NAI 403/O2N  1.558  1.493  0.012   5.290
+  B/LYS 338/CG   B/LYS 338/CD  1.460  1.524  0.012  -5.258
+     B/LYS 5/C      B/LYS 5/O  1.292  1.229  0.012   5.209
+   A/LYS 339/N   A/LYS 339/CA  1.505  1.453  0.010   5.191
+   A/LEU 116/C    A/LEU 116/O  1.167  1.229  0.012  -5.176
+ A/NAI 403/C1D  A/NAI 403/N1N  1.428  1.492  0.012  -5.155
+   B/VAL 268/C    B/VAL 268/O  1.291  1.229  0.012   5.154
+   B/GLY 204/C    B/GLY 204/O  1.291  1.229  0.012   5.153
+  A/GLU 366/CD  A/GLU 366/OE2  1.332  1.249  0.016   5.144
+   A/LYS 113/N   A/LYS 113/CA  1.504  1.453  0.010   5.115
+   A/GLU 256/N   A/GLU 256/CA  1.504  1.453  0.010   5.114
+    A/GLU 27/C     A/GLU 27/O  1.290  1.229  0.012   5.048
+   A/THR 143/N   A/THR 143/CA  1.503  1.453  0.010   5.037
+ A/NAI 403/C7N  A/NAI 403/N7N  1.375  1.325  0.010   5.029
+
+ *** Bond angles outliers (Z >= 5) ***
+
+        atom1         atom2         atom3   value   ideal  sigma      z
+B/NAI 403/N1A B/NAI 403/C2A B/NAI 403/N3A 118.539 129.332  1.500 -7.195
+A/NAI 403/N1A A/NAI 403/C2A A/NAI 403/N3A 119.724 129.332  1.500 -6.406
+ B/CXF 404/C4  B/CXF 404/C5  B/CXF 404/C6 102.369 111.328  1.500 -5.973
+ A/GLY 236/CA   A/GLY 236/C   A/ALA 237/N 124.490 115.917  1.500  5.715
+A/NAI 403/C2D A/NAI 403/C1D A/NAI 403/N1N 121.406 112.110  1.660  5.600
+ A/CXF 404/C2  A/CXF 404/C1  A/CXF 404/N8 102.903 110.528  1.500 -5.083
+
+ *** Torsion angles outliers (Z >= 5) ***
+
+label        atom1        atom2        atom3        atom4    value   ideal  sigma  per      z
+ chi4 B/LYS 135/CG B/LYS 135/CD B/LYS 135/CE B/LYS 135/NZ  123.789 180.000 10.000    3 -5.621
+ chi4 A/LYS 104/CG A/LYS 104/CD A/LYS 104/CE A/LYS 104/NZ  126.133 180.000 10.000    3 -5.387
+ chi4  B/LYS 32/CG  B/LYS 32/CD  B/LYS 32/CE  B/LYS 32/NZ -127.947 180.000 10.000    3  5.205
+
+ *** Planar groups outliers (Z >= 5) ***
+
+ label          atom    dev  sigma      z
+plan-1 B/PHE 229/HD1  0.155  0.020  7.758
+plan-1 A/PHE 335/HE2 -0.155  0.020 -7.744
+plan-1 B/PHE 229/HE1 -0.146  0.020 -7.284
+plan-1 B/PHE 264/HD2  0.145  0.020  7.243
+plan-3 B/NAI 403/N1N -0.135  0.020 -6.767
+plan-1 B/PHE 176/HE1  0.124  0.020  6.201
+plan-1 B/PHE 264/HE2 -0.121  0.020 -6.044
+plan-1 A/TRP 314/HZ3 -0.120  0.020 -5.998
+plan-1  B/PHE 198/HZ -0.117  0.020 -5.865
+plan-1  A/PHE 335/HZ  0.113  0.020  5.640
+plan-1 B/PHE 319/HD2 -0.109  0.020 -5.427
+plan-1 A/PHE 322/HD2 -0.102  0.020 -5.117
+plan-1 B/PHE 198/HE2  0.102  0.020  5.097
+plan-1  B/PHE 229/CG -0.102  0.020 -5.091
+
+ *** VDW repulsions outliers (Z >= 5) ***
+
+        atom1                      atom2  value  ideal  sigma      z    type
+A/LYS 233/HZ1 B/ASN 259/HD21 (1;-1,-1,0)  1.146  2.400  0.200 -6.271 vdw_sym
+
+                          N restraints  r.m.s.d.  r.m.s.Z  Mn(sigma)
+Bond distances, non H             6017     0.020    1.723      0.012
+Bond distances, H                 5923     0.000    0.000      0.016
+Bond angles, non H                8170     2.021    1.159      1.826
+Bond angles, H                   13754     0.650    0.396      1.751
+Torsion angles, period 1           787     6.711    1.342      5.000
+Torsion angles, period 2           125     3.976    0.795      5.000
+Torsion angles, period 3          1627    10.136    1.014     10.000
+Torsion angles, period 6           286    16.211    1.621     10.000
+Chiral centres                     960     0.106    0.861      0.128
+Planar groups                     8018     0.014    0.698      0.020
+VDW nonbonded                     9677     0.218    1.090      0.200
+VDW torsion                      10473     0.231    1.153      0.200
+VDW hbond                          590     0.128    0.641      0.200
+VDW nonbonded, symmetry             77     0.282    1.408      0.200
+VDW hbond, symmetry                 22     0.216    1.081      0.200
+B values (bond)                   6017    10.008    2.281      3.673
+B values (angle)                  8149    11.947    1.470      6.609
+B values (others)                26823    15.902    0.334     43.173
+
+Subtracting common anisotropic component from model: B= <gemmi.SMat33f(0.0160004, 0.907824, -0.923824, -0.619767, 0.677306, 0.138234)>
+Calculating Fc with xray scattering factors..
+ Setting blur= 12.12 in density calculation (unblurred later)
+ done. Fc calculation time: 1.9 s
+Calculating solvent contribution..
+Scaling Fc to Fo with bulk solvent contribution
+ initial k,b = 1.05e+00 1.19e+00
+           R(F/SIGF>0) = 0.2368
+ time: 1.869 sec
+ k_ov= 1.01e+00 B_iso= 1.17e+00 B_aniso= <gemmi.SMat33d(3.07272, 5.93332, -9.00604, -3.18159, 1.49925, -0.185569)>
+ k_sol= 4.39e-01 B_sol= 4.16e+01
+ CC(F/SIGF>0) = 0.9784
+ R(F/SIGF>0)  = 0.1481
+ Applying overall B to model: 1.17
+Estimating sigma-A parameters from amplitudes using test reflections
+Initial estimates:
+        d_max     d_min  n_ref        D0        D1             S
+0   19.901383  5.924310     53  0.879639  0.879639  11974.806345
+1    5.924310  4.285127     53  0.908651  0.908651   5829.194765
+2    4.285127  3.526144     70  0.994739  0.994739   5859.173356
+3    3.526144  3.065785     90  1.048956  1.048956   4405.505254
+4    3.065785  2.748652     96  0.984198  0.984198   1852.960855
+5    2.748652  2.513163    109  1.017091  1.017091    851.312594
+6    2.513163  2.329391    119  1.040278  1.040278    412.129164
+7    2.329391  2.180814    106  1.053853  1.053853    681.916154
+8    2.180814  2.057464    145  1.088577  1.088577    435.696362
+9    2.057464  1.952926    144  1.090683  1.090683    282.526289
+10   1.952926  1.862857    145  1.046794  1.046794    153.623213
+11   1.862857  1.784202    141  1.026966  1.026966    129.198079
+12   1.784202  1.714736    158  0.975817  0.975817     70.247386
+13   1.714736  1.652799    156  0.967137  0.967137     31.814383
+14   1.652799  1.597123    155  0.918215  0.918215     44.917183
+15   1.597123  1.546719    162  0.852745  0.852745     50.729955
+16   1.546719  1.500804    180  0.822570  0.822570     65.166383
+17   1.500804  1.458750    170  0.687517  0.687517    103.982704
+18   1.458750  1.420044    144  0.689132  0.689132    100.854333
+Refined estimates:
+        d_max     d_min  n_ref        D0        D1             S  Mn(|D0*FC0|)  Mn(|D1*FCbulk|)     FOM_a  FOM_c
+0   19.901383  5.924310     53  0.860868  0.860868  13771.343839    348.553796       184.131993  0.877279    NaN
+1    5.924310  4.285127     53  0.908482  0.908482   4789.799942    312.057313        54.900830  0.915422    NaN
+2    4.285127  3.526144     70  0.993254  0.993254   6181.399876    289.592326        28.349887  0.928550    NaN
+3    3.526144  3.065785     90  1.041964  1.041964   5242.870573    228.150292        17.328404  0.916420    NaN
+4    3.065785  2.748652     96  0.991702  0.991702   1414.685562    163.985407         9.560374  0.911323    NaN
+5    2.748652  2.513163    109  1.013390  1.013390   1002.067667    136.694098         5.996288  0.928896    NaN
+6    2.513163  2.329391    119  1.039399  1.039399    405.719816    120.017839         3.811922  0.940666    NaN
+7    2.329391  2.180814    106  1.057352  1.057352    544.290057    106.107887         2.497238  0.947323    NaN
+8    2.180814  2.057464    145  1.088237  1.088237    356.981196     91.915209         1.729955  0.945575    NaN
+9    2.057464  1.952926    144  1.083045  1.083045    346.183389     74.795939         1.201919  0.936337    NaN
+10   1.952926  1.862857    145  1.043128  1.043128    180.291816     59.123980         0.813538  0.932255    NaN
+11   1.862857  1.784202    141  1.029523  1.029523    114.951822     47.838065         0.561793  0.932468    NaN
+12   1.784202  1.714736    158  0.969268  0.969268     88.215689     38.030362         0.372900  0.938230    NaN
+13   1.714736  1.652799    156  0.959652  0.959652     49.754707     31.129310         0.265251  0.938550    NaN
+14   1.652799  1.597123    155  0.905461  0.905461     49.545177     25.764039         0.178028  0.937732    NaN
+15   1.597123  1.546719    162  0.849748  0.849748     31.754320     21.301633         0.121101  0.929905    NaN
+16   1.546719  1.500804    180  0.808171  0.808171     48.471215     17.588857         0.083123  0.902735    NaN
+17   1.500804  1.458750    170  0.694838  0.694838     40.852177     13.079636         0.051473  0.864815    NaN
+18   1.458750  1.420044    144  0.677591  0.677591     56.573754     11.055381         0.036173  0.812797    NaN
+time: 0.7 sec
+Rwork = 0.1479 Rfree = 0.1606
+CCFworkavg = 0.9583 CCFfreeavg = 0.9483
+$TABLE: Data stats in cycle 0 :
+$GRAPHS
+: Mean I/F vs. Resolution :A:1,4,5:
+: R :A:1,13,14:
+: CC :A:1,11,12:
+: Data completeness :A:1,10:
+$$
+ 1/resol^2   d_max  d_min   Mn(Fo)   Mn(Fc)  n_obs  n_all  n_work  n_free    Cmpl  CCFwork  CCFfree  Rwork  Rfree
+$$
+$$
+    0.0272 19.9014 6.0641 273.8386 298.9351   1699   1732    1652      47 98.0947   0.9328   0.8697 0.1862 0.2384
+    0.0519  6.0641 4.3911 288.9767 322.6288   2833   2902    2781      52 97.6223   0.9597   0.9538 0.1549 0.1584
+    0.0765  4.3911 3.6148 299.0477 301.5264   3591   3707    3524      67 96.8708   0.9518   0.9555 0.1375 0.1357
+    0.1012  3.6148 3.1435 245.3575 231.7633   4235   4391    4153      82 96.4473   0.9545   0.9475 0.1393 0.1682
+    0.1259  3.1435 2.8186 179.5550 175.1114   4730   4940    4637      93 95.7490   0.9630   0.9451 0.1256 0.1503
+    0.1505  2.8186 2.5774 146.6625 144.5588   5203   5471    5108      95 95.1014   0.9658   0.9572 0.1238 0.1411
+    0.1752  2.5774 2.3890 128.1430 122.6224   5602   5929    5494     108 94.4847   0.9756   0.9749 0.1087 0.1094
+    0.1999  2.3890 2.2368 118.4088 109.8861   5977   6399    5874     103 93.4052   0.9747   0.9625 0.1208 0.1227
+    0.2245  2.2368 2.1103 105.6096  94.1020   6190   6687    6062     128 92.5677   0.9734   0.9772 0.1395 0.1378
+    0.2492  2.1103 2.0032  91.0976  80.3963   6564   7184    6429     135 91.3697   0.9738   0.9781 0.1506 0.1491
+    0.2739  2.0032 1.9108  73.6908  66.5879   6770   7500    6631     139 90.2667   0.9737   0.9749 0.1434 0.1420
+    0.2986  1.9108 1.8302  60.6011  56.2402   7019   7839    6875     144 89.5395   0.9771   0.9707 0.1297 0.1279
+    0.3232  1.8302 1.7589  49.8947  47.2425   7213   8195    7079     134 88.0171   0.9799   0.9800 0.1251 0.1210
+    0.3479  1.7589 1.6954  42.2203  40.7922   7459   8511    7308     151 87.6395   0.9809   0.9642 0.1239 0.1585
+    0.3726  1.6954 1.6383  35.4066  34.9684   7664   8870    7504     160 86.4036   0.9777   0.9600 0.1445 0.1592
+    0.3972  1.6383 1.5866  30.6066  31.2364   7796   9084    7669     127 85.8212   0.9735   0.9768 0.1668 0.1760
+    0.4219  1.5866 1.5396  26.3907  27.9910   8015   9428    7851     164 85.0127   0.9624   0.9619 0.2124 0.2133
+    0.4466  1.5396 1.4964  22.2945  24.4389   8190   9686    8022     168 84.5550   0.9401   0.9286 0.2982 0.2957
+    0.4712  1.4964 1.4567  18.9004  21.3209   8330   9921    8170     160 83.9633   0.9047   0.8680 0.3641 0.3859
+    0.4959  1.4567 1.4200  15.9293  19.0860   6783  10221    6644     139 66.3634   0.8637   0.8430 0.4469 0.4578
+$$
+
+= ADP analysis =
+(zero-occupancy atoms are ignored)
+            min    Q1   med    Q3   max
+Chain A    12.4  17.7  20.5  24.8  77.3
+Chain B    12.2  19.8  23.1  27.9  91.7
+All        12.2  18.6  21.7  26.7  91.7
+
+Refinement statistics saved: 8G39_a_nofprime_stats.json
+
+====== CYCLE  1 ======
+
+ weight = 4.5222e+00
+ geom_x = 32697.30621826019
+ geom_a = 73508.27236596742
+ geom_q = 0
+ geom_c = 0.0
+ ll= 883589.2072281729
+blur for deriv= 10.94
+f0= 4.1020e+06
+using cgsolve in c++, ic=False
+diag(geom) min= 0.000000 max= 37931.341392
+diag(data) min= 0.000000 max= 249662.643969
+diag(all) min= 0.008459 max= 1129743.290606
+Trying gamma equal 0.000000
+Convergence reached after 77 iterations with no gamma cycles
+min(dx) = -0.4642858934814435
+max(dx) = 0.5120338849493142
+mean(dx)= -0.00011842534365884252
+min(dB) = -88.71038477562712
+max(dB) = 69.20256204547972
+mean(dB)= -0.23809184161285527
+Subtracting common anisotropic component from model: B= <gemmi.SMat33f(0.164653, 1.25821, -1.42286, -0.634416, 0.682181, 0.100395)>
+Calculating Fc with xray scattering factors..
+ Setting blur= 14.46 in density calculation (unblurred later)
+ done. Fc calculation time: 2.0 s
+vdws = 122684
+atoms = 12442
+pairs = 158262
+ geom_x = 29872.600400584444
+ geom_a = 42314.03056012626
+ geom_q = 0
+ geom_c = 0.0
+ ll= 879468.148929945
+f1, 0= 4.0494e+06
+                          N restraints  r.m.s.d.  r.m.s.Z  Mn(sigma)
+Bond distances, non H             6017     0.018    1.456      0.012
+Bond distances, H                 5923     0.004    0.311      0.016
+Bond angles, non H                8170     2.154    1.196      1.826
+Bond angles, H                   13754     0.759    0.428      1.751
+Torsion angles, period 1           787     6.657    1.331      5.000
+Torsion angles, period 2           125     4.309    0.862      5.000
+Torsion angles, period 3          1627    10.035    1.003     10.000
+Torsion angles, period 6           286    15.741    1.574     10.000
+Chiral centres                     960     0.113    0.904      0.128
+Planar groups                     8018     0.011    0.569      0.020
+VDW nonbonded                     9759     0.210    1.048      0.200
+VDW torsion                      10511     0.230    1.149      0.200
+VDW hbond                          562     0.123    0.616      0.200
+VDW nonbonded, symmetry             76     0.278    1.392      0.200
+VDW hbond, symmetry                 23     0.207    1.037      0.200
+B values (bond)                   6017     9.560    2.098      3.895
+B values (angle)                  8149    11.740    1.374      7.011
+B values (others)                26758    16.053    0.318     45.621
+
+Calculating solvent contribution..
+Scaling Fc to Fo with bulk solvent contribution
+ time: 0.959 sec
+ k_ov= 1.00e+00 B_iso= -1.48e-02 B_aniso= <gemmi.SMat33d(3.16494, 6.64095, -9.80588, -3.682, 2.09452, -0.0742299)>
+ k_sol= 4.35e-01 B_sol= 4.10e+01
+ CC(F/SIGF>0) = 0.9781
+ R(F/SIGF>0)  = 0.1478
+ Applying overall B to model: -0.01
+Estimating sigma-A parameters from amplitudes using test reflections
+Refined estimates:
+        d_max     d_min  n_ref        D0        D1             S  Mn(|D0*FC0|)  Mn(|D1*FCbulk|)     FOM_a  FOM_c
+0   19.901383  5.924310     53  0.859220  0.859220  13933.395854    347.271429       183.153007  0.873212    NaN
+1    5.924310  4.285127     53  0.907284  0.907284   5530.187081    310.654890        55.414330  0.910774    NaN
+2    4.285127  3.526144     70  0.993025  0.993025   6728.625961    290.147947        29.032802  0.923677    NaN
+3    3.526144  3.065785     90  1.040707  1.040707   5778.082508    228.655573        17.990391  0.909899    NaN
+4    3.065785  2.748652     96  0.984556  0.984556   1734.596277    162.711821         9.945309  0.902061    NaN
+5    2.748652  2.513163    109  1.006471  1.006471   1304.384635    135.756002         6.315335  0.917127    NaN
+6    2.513163  2.329391    119  1.035097  1.035097    571.713288    119.546769         4.060003  0.928663    NaN
+7    2.329391  2.180814    106  1.050611  1.050611    677.930417    105.809054         2.697017  0.934817    NaN
+8    2.180814  2.057464    145  1.076821  1.076821    520.744311     91.595202         1.881593  0.930589    NaN
+9    2.057464  1.952926    144  1.072311  1.072311    500.422120     74.347536         1.322121  0.916148    NaN
+10   1.952926  1.862857    145  1.025902  1.025902    286.241803     58.114980         0.893712  0.907495    NaN
+11   1.862857  1.784202    141  1.021497  1.021497    170.184825     47.461761         0.633934  0.907436    NaN
+12   1.784202  1.714736    158  0.946172  0.946172    136.414615     37.230164         0.419296  0.915160    NaN
+13   1.714736  1.652799    156  0.941120  0.941120     80.620604     30.676810         0.302449  0.913483    NaN
+14   1.652799  1.597123    155  0.881800  0.881800     84.339726     25.277724         0.203958  0.911064    NaN
+15   1.597123  1.546719    162  0.823826  0.823826     49.069347     20.830866         0.139350  0.903826    NaN
+16   1.546719  1.500804    180  0.794186  0.794186     64.498280     17.400889         0.098501  0.877137    NaN
+17   1.500804  1.458750    170  0.675763  0.675763     50.821340     12.838629         0.061036  0.837350    NaN
+18   1.458750  1.420044    144  0.669151  0.669151     63.286193     10.984088         0.044029  0.784613    NaN
+time: 0.7 sec
+Rwork = 0.1472 Rfree = 0.1757
+CCFworkavg = 0.9579 CCFfreeavg = 0.9326
+WARNING: -LL has increased after ML parameter optimization:880312.9996848489 to 888905.4484872053
+$TABLE: Data stats in cycle 1 :
+$GRAPHS
+: Mean I/F vs. Resolution :A:1,4,5:
+: R :A:1,13,14:
+: CC :A:1,11,12:
+: Data completeness :A:1,10:
+$$
+ 1/resol^2   d_max  d_min   Mn(Fo)   Mn(Fc)  n_obs  n_all  n_work  n_free    Cmpl  CCFwork  CCFfree  Rwork  Rfree
+$$
+$$
+    0.0272 19.9014 6.0641 273.8245 299.3057   1699   1732    1652      47 98.0947   0.9322   0.8730 0.1887 0.2440
+    0.0519  6.0641 4.3911 288.9618 321.6735   2833   2902    2781      52 97.6223   0.9570   0.9482 0.1558 0.1620
+    0.0765  4.3911 3.6148 299.0323 301.8338   3591   3707    3524      67 96.8708   0.9520   0.9512 0.1368 0.1399
+    0.1012  3.6148 3.1435 245.3448 232.5918   4235   4391    4153      82 96.4473   0.9516   0.9416 0.1420 0.1765
+    0.1259  3.1435 2.8186 179.5457 175.1152   4730   4940    4637      93 95.7490   0.9581   0.9332 0.1337 0.1669
+    0.1505  2.8186 2.5774 146.6549 144.4255   5203   5471    5108      95 95.1014   0.9644   0.9475 0.1262 0.1543
+    0.1752  2.5774 2.3890 128.1364 122.6512   5602   5929    5494     108 94.4847   0.9744   0.9614 0.1109 0.1309
+    0.1999  2.3890 2.2368 118.4027 110.1845   5977   6399    5874     103 93.4052   0.9762   0.9539 0.1169 0.1364
+    0.2245  2.2368 2.1103 105.6042  94.8684   6190   6687    6062     128 92.5677   0.9759   0.9685 0.1321 0.1463
+    0.2492  2.1103 2.0032  91.0929  80.9474   6564   7184    6429     135 91.3697   0.9767   0.9674 0.1426 0.1698
+    0.2739  2.0032 1.9108  73.6870  66.7441   6770   7500    6631     139 90.2667   0.9762   0.9593 0.1385 0.1637
+    0.2986  1.9108 1.8302  60.5980  56.3530   7019   7839    6875     144 89.5395   0.9790   0.9536 0.1257 0.1541
+    0.3232  1.8302 1.7589  49.8921  47.3635   7213   8195    7079     134 88.0171   0.9816   0.9683 0.1211 0.1486
+    0.3479  1.7589 1.6954  42.2182  41.0405   7459   8511    7308     151 87.6395   0.9815   0.9400 0.1213 0.1936
+    0.3726  1.6954 1.6383  35.4048  35.2869   7664   8870    7504     160 86.4036   0.9785   0.9405 0.1399 0.1959
+    0.3972  1.6383 1.5866  30.6050  31.5331   7796   9084    7669     127 85.8212   0.9727   0.9626 0.1681 0.2037
+    0.4219  1.5866 1.5396  26.3893  28.2314   8015   9428    7851     164 85.0127   0.9615   0.9360 0.2140 0.2447
+    0.4466  1.5396 1.4964  22.2933  24.5590   8190   9686    8022     168 84.5550   0.9400   0.9061 0.2912 0.3204
+    0.4712  1.4964 1.4567  18.8994  21.4391   8330   9921    8170     160 83.9633   0.8984   0.8342 0.3630 0.3996
+    0.4959  1.4567 1.4200  15.9285  19.1010   6783  10221    6644     139 66.3634   0.8600   0.8302 0.4409 0.4535
+$$
+
+= ADP analysis =
+(zero-occupancy atoms are ignored)
+            min    Q1   med    Q3   max
+Chain A    12.3  17.9  20.7  25.2  87.5
+Chain B    12.6  20.1  23.4  28.4 104.2
+All        12.3  18.8  22.1  27.1 104.2
+
+Refinement statistics saved: 8G39_a_nofprime_stats.json
+
+
+====== CYCLE  2 ======
+
+ weight = 4.5222e+00
+ geom_x = 29872.600400584444
+ geom_a = 42368.59223899576
+ geom_q = 0
+ geom_c = 0.0
+ ll= 888905.4484872053
+blur for deriv= 14.47
+f0= 4.0921e+06
+using cgsolve in c++, ic=False
+diag(geom) min= 0.000000 max= 38155.373274
+diag(data) min= 0.000000 max= 158577.193133
+diag(all) min= 0.006613 max= 717832.774366
+Trying gamma equal 0.000000
+Convergence reached after 80 iterations with no gamma cycles
+min(dx) = -0.6245446207330283
+max(dx) = 2.609247530175524
+mean(dx)= 0.00026000915443821093
+cc_prev_dx = -0.25696069126884324
+min(dB) = -1208.8704062116565
+max(dB) = 276.3486670967405
+mean(dB)= 0.11667460827563021
+cc_prev_dB = -0.15565101288755367
+Subtracting common anisotropic component from model: B= <gemmi.SMat33f(-0.0755878, 0.324006, -0.248418, -0.063288, 0.0602548, -0.00725804)>
+Calculating Fc with xray scattering factors..
+ Setting blur= 15.80 in density calculation (unblurred later)
+ done. Fc calculation time: 2.0 s
+vdws = 122769
+atoms = 12442
+pairs = 158349
+ geom_x = 27329.146410380854
+ geom_a = 39649.938691019684
+ geom_q = 0
+ geom_c = 0.0
+ ll= 889709.6482752446
+f1, 0= 4.0905e+06
+                          N restraints  r.m.s.d.  r.m.s.Z  Mn(sigma)
+Bond distances, non H             6017     0.015    1.235      0.012
+Bond distances, H                 5923     0.003    0.185      0.016
+Bond angles, non H                8170     2.107    1.164      1.826
+Bond angles, H                   13754     0.746    0.420      1.751
+Torsion angles, period 1           787     6.616    1.323      5.000
+Torsion angles, period 2           125     4.492    0.898      5.000
+Torsion angles, period 3          1627     9.954    0.995     10.000
+Torsion angles, period 6           286    15.688    1.569     10.000
+Chiral centres                     960     0.106    0.838      0.128
+Planar groups                     8018     0.011    0.541      0.020
+VDW nonbonded                     9705     0.209    1.046      0.200
+VDW torsion                      10522     0.230    1.151      0.200
+VDW hbond                          582     0.136    0.682      0.200
+VDW nonbonded, symmetry             83     0.244    1.220      0.200
+VDW hbond, symmetry                 20     0.203    1.016      0.200
+B values (bond)                   6017     9.061    2.032      3.877
+B values (angle)                  8149    11.225    1.348      6.973
+B values (others)                26802    15.890    0.317     45.453
+
+Calculating solvent contribution..
+Scaling Fc to Fo with bulk solvent contribution
+ time: 0.753 sec
+ k_ov= 9.99e-01 B_iso= 1.23e-01 B_aniso= <gemmi.SMat33d(3.12974, 6.51728, -9.64703, -3.674, 2.12471, -0.0597131)>
+ k_sol= 4.37e-01 B_sol= 4.11e+01
+ CC(F/SIGF>0) = 0.9779
+ R(F/SIGF>0)  = 0.1494
+ Applying overall B to model: 0.12
+Estimating sigma-A parameters from amplitudes using test reflections
+Refined estimates:
+        d_max     d_min  n_ref        D0        D1             S  Mn(|D0*FC0|)  Mn(|D1*FCbulk|)     FOM_a  FOM_c
+0   19.901383  5.924310     53  0.859279  0.859279  14123.239472    347.727112       183.800906  0.871337    NaN
+1    5.924310  4.285127     53  0.905980  0.905980   5618.162119    310.198626        55.276291  0.908425    NaN
+2    4.285127  3.526144     70  0.987733  0.987733   7294.103145    288.663854        28.747480  0.920231    NaN
+3    3.526144  3.065785     90  1.038524  1.038524   6085.837471    228.051542        17.836408  0.905202    NaN
+4    3.065785  2.748652     96  0.982789  0.982789   1911.484235    162.489431         9.887629  0.895701    NaN
+5    2.748652  2.513163    109  1.001130  1.001130   1487.134399    135.019137         6.220661  0.910215    NaN
+6    2.513163  2.329391    119  1.031149  1.031149    654.356812    118.901954         4.020260  0.920860    NaN
+7    2.329391  2.180814    106  1.037729  1.037729    846.767894    104.507158         2.627141  0.925397    NaN
+8    2.180814  2.057464    145  1.084353  1.084353    555.884031     92.091502         1.869082  0.922753    NaN
+9    2.057464  1.952926    144  1.071790  1.071790    529.114507     74.174197         1.299977  0.910081    NaN
+10   1.952926  1.862857    145  1.017915  1.017915    301.555033     57.667179         0.873087  0.902677    NaN
+11   1.862857  1.784202    141  1.024156  1.024156    190.916828     47.530585         0.623642  0.900180    NaN
+12   1.784202  1.714736    158  0.953387  0.953387    139.490897     37.451649         0.414006  0.908386    NaN
+13   1.714736  1.652799    156  0.943063  0.943063     94.518376     30.713286         0.296345  0.905708    NaN
+14   1.652799  1.597123    155  0.882046  0.882046     86.562633     25.254308         0.199471  0.904801    NaN
+15   1.597123  1.546719    162  0.812309  0.812309     51.581061     20.486150         0.134356  0.896522    NaN
+16   1.546719  1.500804    180  0.782530  0.782530     70.099564     17.155239         0.094320  0.870748    NaN
+17   1.500804  1.458750    170  0.677833  0.677833     52.095707     12.856791         0.059440  0.831584    NaN
+18   1.458750  1.420044    144  0.666789  0.666789     64.865656     10.917936         0.042601  0.780198    NaN
+time: 0.6 sec
+Rwork = 0.1488 Rfree = 0.1816
+CCFworkavg = 0.9572 CCFfreeavg = 0.9280
+WARNING: -LL has increased after ML parameter optimization:890806.9980988998 to 893769.5601337074
+$TABLE: Data stats in cycle 2 :
+$GRAPHS
+: Mean I/F vs. Resolution :A:1,4,5:
+: R :A:1,13,14:
+: CC :A:1,11,12:
+: Data completeness :A:1,10:
+$$
+ 1/resol^2   d_max  d_min   Mn(Fo)   Mn(Fc)  n_obs  n_all  n_work  n_free    Cmpl  CCFwork  CCFfree  Rwork  Rfree
+$$
+$$
+    0.0272 19.9014 6.0641 274.0378 299.5228   1699   1732    1652      47 98.0947   0.9321   0.8713 0.1881 0.2415
+    0.0519  6.0641 4.3911 289.1870 321.5844   2833   2902    2781      52 97.6223   0.9563   0.9476 0.1565 0.1702
+    0.0765  4.3911 3.6148 299.2652 302.0024   3591   3707    3524      67 96.8708   0.9523   0.9479 0.1366 0.1457
+    0.1012  3.6148 3.1435 245.5359 232.2961   4235   4391    4153      82 96.4473   0.9516   0.9396 0.1434 0.1780
+    0.1259  3.1435 2.8186 179.6856 175.2908   4730   4940    4637      93 95.7490   0.9583   0.9275 0.1332 0.1733
+    0.1505  2.8186 2.5774 146.7692 144.4627   5203   5471    5108      95 95.1014   0.9648   0.9358 0.1257 0.1724
+    0.1752  2.5774 2.3890 128.2362 122.4729   5602   5929    5494     108 94.4847   0.9738   0.9639 0.1132 0.1337
+    0.1999  2.3890 2.2368 118.4949 110.0787   5977   6399    5874     103 93.4052   0.9758   0.9430 0.1189 0.1431
+    0.2245  2.2368 2.1103 105.6864  94.6837   6190   6687    6062     128 92.5677   0.9754   0.9654 0.1343 0.1549
+    0.2492  2.1103 2.0032  91.1638  80.8686   6564   7184    6429     135 91.3697   0.9750   0.9630 0.1458 0.1771
+    0.2739  2.0032 1.9108  73.7444  66.6755   6770   7500    6631     139 90.2667   0.9741   0.9645 0.1425 0.1567
+    0.2986  1.9108 1.8302  60.6452  56.2364   7019   7839    6875     144 89.5395   0.9758   0.9446 0.1321 0.1613
+    0.3232  1.8302 1.7589  49.9310  47.2819   7213   8195    7079     134 88.0171   0.9788   0.9699 0.1269 0.1496
+    0.3479  1.7589 1.6954  42.2510  40.9277   7459   8511    7308     151 87.6395   0.9785   0.9376 0.1296 0.2022
+    0.3726  1.6954 1.6383  35.4324  35.2641   7664   8870    7504     160 86.4036   0.9766   0.9262 0.1465 0.2102
+    0.3972  1.6383 1.5866  30.6289  31.4296   7796   9084    7669     127 85.8212   0.9708   0.9623 0.1728 0.2084
+    0.4219  1.5866 1.5396  26.4099  28.1220   8015   9428    7851     164 85.0127   0.9597   0.9393 0.2147 0.2548
+    0.4466  1.5396 1.4964  22.3107  24.5212   8190   9686    8022     168 84.5550   0.9420   0.8905 0.2874 0.3297
+    0.4712  1.4964 1.4567  18.9141  21.3345   8330   9921    8170     160 83.9633   0.9008   0.8430 0.3559 0.4173
+    0.4959  1.4567 1.4200  15.9409  18.9848   6783  10221    6644     139 66.3634   0.8642   0.8077 0.4274 0.4721
+$$
+
+= ADP analysis =
+(zero-occupancy atoms are ignored)
+            min    Q1   med    Q3   max
+Chain A    12.4  17.8  20.6  25.0  81.9
+Chain B    12.9  20.0  23.2  28.0  98.3
+All        12.4  18.7  21.9  26.7  98.3
+
+Refinement statistics saved: 8G39_a_nofprime_stats.json
+
+
+====== CYCLE  3 ======
+
+ weight = 4.5222e+00
+ geom_x = 27329.146410380854
+ geom_a = 39222.01875753717
+ geom_q = 0
+ geom_c = 0.0
+ ll= 893769.5601337074
+blur for deriv= 15.67
+f0= 4.1084e+06
+using cgsolve in c++, ic=False
+diag(geom) min= 0.000000 max= 37794.867715
+diag(data) min= 0.000000 max= 141457.949656
+diag(all) min= 0.007135 max= 640415.452590
+Trying gamma equal 0.000000
+Convergence reached after 85 iterations with no gamma cycles
+min(dx) = -1.1366047060612736
+max(dx) = 0.7996690089120512
+mean(dx)= -0.00046413235900068754
+cc_prev_dx = -0.6065430576169236
+min(dB) = -368.3403670828326
+max(dB) = 153.01276201588945
+mean(dB)= 0.021436345318344024
+cc_prev_dB = -0.1361374794880687
+Subtracting common anisotropic component from model: B= <gemmi.SMat33f(0.123502, 0.501701, -0.625203, -0.090907, 0.0883935, 0.00941951)>
+Calculating Fc with xray scattering factors..
+ Setting blur= 16.07 in density calculation (unblurred later)
+ done. Fc calculation time: 2.0 s
+vdws = 122700
+atoms = 12442
+pairs = 158280
+ geom_x = 27555.6136814433
+ geom_a = 38554.57027030051
+ geom_q = 0
+ geom_c = 0.0
+ ll= 895011.9701182218
+f1, 0= 4.1136e+06
+min(dx) = -0.5683023530306368
+max(dx) = 0.3998345044560256
+mean(dx)= -0.00023206617950034377
+cc_prev_dx = -0.6057067639655255
+min(dB) = -184.1701835414163
+max(dB) = 76.50638100794473
+mean(dB)= 0.010718172659172012
+cc_prev_dB = -0.1361374794880687
+Subtracting common anisotropic component from model: B= <gemmi.SMat33f(0.0768367, 0.245319, -0.322155, -0.0479904, 0.0452117, 0.00688944)>
+Calculating Fc with xray scattering factors..
+ Setting blur= 15.83 in density calculation (unblurred later)
+ done. Fc calculation time: 2.0 s
+vdws = 122772
+atoms = 12442
+pairs = 158354
+ geom_x = 26693.036583987414
+ geom_a = 37917.0990314982
+ geom_q = 0
+ geom_c = 0.0
+ ll= 890387.6519083485
+f1, 1= 4.0912e+06
+                          N restraints  r.m.s.d.  r.m.s.Z  Mn(sigma)
+Bond distances, non H             6017     0.015    1.185      0.012
+Bond distances, H                 5923     0.003    0.179      0.016
+Bond angles, non H                8170     2.087    1.150      1.826
+Bond angles, H                   13754     0.739    0.415      1.751
+Torsion angles, period 1           787     6.618    1.324      5.000
+Torsion angles, period 2           125     4.548    0.910      5.000
+Torsion angles, period 3          1627     9.867    0.987     10.000
+Torsion angles, period 6           286    15.553    1.555     10.000
+Chiral centres                     960     0.105    0.832      0.128
+Planar groups                     8018     0.011    0.536      0.020
+VDW nonbonded                     9724     0.208    1.042      0.200
+VDW torsion                      10524     0.230    1.149      0.200
+VDW hbond                          570     0.130    0.652      0.200
+VDW nonbonded, symmetry             76     0.252    1.262      0.200
+VDW hbond, symmetry                 19     0.205    1.023      0.200
+B values (bond)                   6017     8.712    1.984      3.891
+B values (angle)                  8149    10.959    1.326      7.001
+B values (others)                26777    15.596    0.313     45.588
+
+Calculating solvent contribution..
+Scaling Fc to Fo with bulk solvent contribution
+ time: 0.568 sec
+ k_ov= 1.00e+00 B_iso= 2.43e-02 B_aniso= <gemmi.SMat33d(3.21099, 6.55576, -9.76676, -3.68237, 2.14426, -0.0546629)>
+ k_sol= 4.35e-01 B_sol= 4.13e+01
+ CC(F/SIGF>0) = 0.9781
+ R(F/SIGF>0)  = 0.1475
+ Applying overall B to model: 0.02
+Estimating sigma-A parameters from amplitudes using test reflections
+Refined estimates:
+        d_max     d_min  n_ref        D0        D1             S  Mn(|D0*FC0|)  Mn(|D1*FCbulk|)     FOM_a  FOM_c
+0   19.901383  5.924310     53  0.858454  0.858454  14225.373000    347.192997       182.638205  0.870398    NaN
+1    5.924310  4.285127     53  0.905695  0.905695   5775.386196    310.096997        55.036882  0.907788    NaN
+2    4.285127  3.526144     70  0.989152  0.989152   7197.816506    289.359944        28.633012  0.920126    NaN
+3    3.526144  3.065785     90  1.037000  1.037000   6178.416534    227.962532        17.758175  0.904710    NaN
+4    3.065785  2.748652     96  0.980903  0.980903   1946.578771    162.132820         9.785900  0.895042    NaN
+5    2.748652  2.513163    109  1.001968  1.001968   1486.307381    135.178920         6.184313  0.910081    NaN
+6    2.513163  2.329391    119  1.035572  1.035572    637.312330    119.610304         3.999582  0.921548    NaN
+7    2.329391  2.180814    106  1.045360  1.045360    826.215859    105.356962         2.622623  0.926133    NaN
+8    2.180814  2.057464    145  1.078863  1.078863    587.231414     91.657949         1.841011  0.921542    NaN
+9    2.057464  1.952926    144  1.073006  1.073006    560.379320     74.387550         1.289489  0.906729    NaN
+10   1.952926  1.862857    145  1.016202  1.016202    329.782660     57.570433         0.860758  0.897425    NaN
+11   1.862857  1.784202    141  1.022550  1.022550    192.141530     47.468404         0.616992  0.896811    NaN
+12   1.784202  1.714736    158  0.950377  0.950377    144.682809     37.350819         0.406828  0.905729    NaN
+13   1.714736  1.652799    156  0.935882  0.935882     97.946247     30.480005         0.289719  0.902214    NaN
+14   1.652799  1.597123    155  0.877439  0.877439     94.028366     25.185794         0.195182  0.900169    NaN
+15   1.597123  1.546719    162  0.809529  0.809529     54.636323     20.544038         0.131357  0.892586    NaN
+16   1.546719  1.500804    180  0.783024  0.783024     72.971291     17.203847         0.092628  0.864923    NaN
+17   1.500804  1.458750    170  0.668158  0.668158     54.817241     12.714455         0.057398  0.823411    NaN
+18   1.458750  1.420044    144  0.658824  0.658824     70.293462     10.825673         0.041346  0.767254    NaN
+time: 0.5 sec
+Rwork = 0.1468 Rfree = 0.1830
+CCFworkavg = 0.9593 CCFfreeavg = 0.9262
+WARNING: -LL has increased after ML parameter optimization:890497.4547667201 to 891952.3474738557
+$TABLE: Data stats in cycle 3 :
+$GRAPHS
+: Mean I/F vs. Resolution :A:1,4,5:
+: R :A:1,13,14:
+: CC :A:1,11,12:
+: Data completeness :A:1,10:
+$$
+ 1/resol^2   d_max  d_min   Mn(Fo)   Mn(Fc)  n_obs  n_all  n_work  n_free    Cmpl  CCFwork  CCFfree  Rwork  Rfree
+$$
+$$
+    0.0272 19.9014 6.0641 274.0223 299.7358   1699   1732    1652      47 98.0947   0.9326   0.8740 0.1888 0.2425
+    0.0519  6.0641 4.3911 289.1706 321.6657   2833   2902    2781      52 97.6223   0.9557   0.9461 0.1577 0.1669
+    0.0765  4.3911 3.6148 299.2483 302.2122   3591   3707    3524      67 96.8708   0.9524   0.9476 0.1364 0.1467
+    0.1012  3.6148 3.1435 245.5221 232.6969   4235   4391    4153      82 96.4473   0.9514   0.9387 0.1431 0.1799
+    0.1259  3.1435 2.8186 179.6754 175.2979   4730   4940    4637      93 95.7490   0.9577   0.9254 0.1340 0.1763
+    0.1505  2.8186 2.5774 146.7609 144.4634   5203   5471    5108      95 95.1014   0.9653   0.9378 0.1247 0.1670
+    0.1752  2.5774 2.3890 128.2290 122.6350   5602   5929    5494     108 94.4847   0.9748   0.9623 0.1110 0.1351
+    0.1999  2.3890 2.2368 118.4882 110.2213   5977   6399    5874     103 93.4052   0.9767   0.9444 0.1164 0.1429
+    0.2245  2.2368 2.1103 105.6805  94.8064   6190   6687    6062     128 92.5677   0.9764   0.9625 0.1318 0.1590
+    0.2492  2.1103 2.0032  91.1587  80.9335   6564   7184    6429     135 91.3697   0.9769   0.9655 0.1425 0.1750
+    0.2739  2.0032 1.9108  73.7403  66.7134   6770   7500    6631     139 90.2667   0.9766   0.9610 0.1377 0.1672
+    0.2986  1.9108 1.8302  60.6418  56.3381   7019   7839    6875     144 89.5395   0.9789   0.9456 0.1257 0.1640
+    0.3232  1.8302 1.7589  49.9281  47.2757   7213   8195    7079     134 88.0171   0.9823   0.9673 0.1191 0.1515
+    0.3479  1.7589 1.6954  42.2486  40.9997   7459   8511    7308     151 87.6395   0.9821   0.9353 0.1203 0.2029
+    0.3726  1.6954 1.6383  35.4304  35.2484   7664   8870    7504     160 86.4036   0.9803   0.9253 0.1372 0.2158
+    0.3972  1.6383 1.5866  30.6272  31.5843   7796   9084    7669     127 85.8212   0.9741   0.9614 0.1682 0.2163
+    0.4219  1.5866 1.5396  26.4084  28.3138   8015   9428    7851     164 85.0127   0.9634   0.9338 0.2139 0.2542
+    0.4466  1.5396 1.4964  22.3094  24.5920   8190   9686    8022     168 84.5550   0.9445   0.8897 0.2875 0.3377
+    0.4712  1.4964 1.4567  18.9131  21.3984   8330   9921    8170     160 83.9633   0.9040   0.8365 0.3566 0.4144
+    0.4959  1.4567 1.4200  15.9400  19.0207   6783  10221    6644     139 66.3634   0.8654   0.8008 0.4275 0.4783
+$$
+
+= ADP analysis =
+(zero-occupancy atoms are ignored)
+            min    Q1   med    Q3   max
+Chain A    12.3  17.7  20.6  24.9  81.1
+Chain B    12.9  19.9  23.2  28.0  96.0
+All        12.3  18.7  21.9  26.7  96.0
+
+Refinement statistics saved: 8G39_a_nofprime_stats.json
+
+
+====== CYCLE  4 ======
+
+ weight = 4.5222e+00
+ geom_x = 26693.036583987414
+ geom_a = 37834.94738605563
+ geom_q = 0
+ geom_c = 0.0
+ ll= 891952.3474738557
+blur for deriv= 15.80
+f0= 4.0982e+06
+using cgsolve in c++, ic=False
+diag(geom) min= 0.000000 max= 37831.895060
+diag(data) min= 0.000000 max= 134556.619434
+diag(all) min= 0.007484 max= 609206.093457
+Trying gamma equal 0.000000
+Convergence reached after 84 iterations with no gamma cycles
+min(dx) = -0.593388066325626
+max(dx) = 0.636502342656892
+mean(dx)= -5.0361794474575186e-05
+cc_prev_dx = -0.4087167885612296
+min(dB) = -243.16826204033535
+max(dB) = 88.51085464533077
+mean(dB)= 0.11398653584018195
+cc_prev_dB = -0.11556199963273671
+Subtracting common anisotropic component from model: B= <gemmi.SMat33f(-0.0481977, 0.550403, -0.502205, -0.0746714, 0.0755777, -0.0160512)>
+Calculating Fc with xray scattering factors..
+ Setting blur= 15.61 in density calculation (unblurred later)
+ done. Fc calculation time: 2.0 s
+vdws = 122741
+atoms = 12442
+pairs = 158321
+ geom_x = 25778.3218414381
+ geom_a = 36951.21759262218
+ geom_q = 0
+ geom_c = 0.0
+ ll= 892303.3857891536
+f1, 0= 4.0979e+06
+                          N restraints  r.m.s.d.  r.m.s.Z  Mn(sigma)
+Bond distances, non H             6017     0.014    1.112      0.012
+Bond distances, H                 5923     0.001    0.080      0.016
+Bond angles, non H                8170     2.066    1.134      1.826
+Bond angles, H                   13754     0.725    0.408      1.751
+Torsion angles, period 1           787     6.597    1.319      5.000
+Torsion angles, period 2           125     4.713    0.943      5.000
+Torsion angles, period 3          1627     9.766    0.977     10.000
+Torsion angles, period 6           286    15.483    1.548     10.000
+Chiral centres                     960     0.103    0.809      0.128
+Planar groups                     8018     0.011    0.525      0.020
+VDW nonbonded                     9673     0.208    1.042      0.200
+VDW torsion                      10576     0.229    1.146      0.200
+VDW hbond                          575     0.121    0.605      0.200
+VDW nonbonded, symmetry             84     0.233    1.167      0.200
+VDW hbond, symmetry                 17     0.205    1.027      0.200
+B values (bond)                   6017     8.500    1.957      3.870
+B values (angle)                  8149    10.682    1.313      6.965
+B values (others)                26771    15.596    0.314     45.388
+
+Calculating solvent contribution..
+Scaling Fc to Fo with bulk solvent contribution
+ time: 0.687 sec
+ k_ov= 1.00e+00 B_iso= 1.48e-01 B_aniso= <gemmi.SMat33d(3.23631, 6.59514, -9.83145, -3.67577, 2.17276, -0.068955)>
+ k_sol= 4.34e-01 B_sol= 4.05e+01
+ CC(F/SIGF>0) = 0.9781
+ R(F/SIGF>0)  = 0.1483
+ Applying overall B to model: 0.15
+Estimating sigma-A parameters from amplitudes using test reflections
+Refined estimates:
+        d_max     d_min  n_ref        D0        D1             S  Mn(|D0*FC0|)  Mn(|D1*FCbulk|)     FOM_a  FOM_c
+0   19.901383  5.924310     53  0.856970  0.856970  14319.727541    346.570081       182.236517  0.868507    NaN
+1    5.924310  4.285127     53  0.903502  0.903502   6109.126461    309.384689        55.158149  0.905795    NaN
+2    4.285127  3.526144     70  0.987319  0.987319   7344.705318    289.102004        28.886056  0.917917    NaN
+3    3.526144  3.065785     90  1.035116  1.035116   6366.109848    227.860949        18.002169  0.902576    NaN
+4    3.065785  2.748652     96  0.981580  0.981580   2073.933072    162.225774         9.998340  0.891526    NaN
+5    2.748652  2.513163    109  0.999807  0.999807   1593.236715    134.915513         6.317587  0.905093    NaN
+6    2.513163  2.329391    119  1.031913  1.031913    747.244937    119.112389         4.100410  0.916080    NaN
+7    2.329391  2.180814    106  1.035890  1.035890    855.429193    104.469838         2.691646  0.922290    NaN
+8    2.180814  2.057464    145  1.076076  1.076076    597.390366     91.565478         1.906113  0.919030    NaN
+9    2.057464  1.952926    144  1.071695  1.071695    558.624625     74.249511         1.346101  0.904722    NaN
+10   1.952926  1.862857    145  1.019516  1.019516    345.449450     57.710134         0.906177  0.893251    NaN
+11   1.862857  1.784202    141  1.020966  1.020966    226.068148     47.345459         0.648396  0.887606    NaN
+12   1.784202  1.714736    158  0.934723  0.934723    173.630918     36.713327         0.423634  0.892523    NaN
+13   1.714736  1.652799    156  0.930857  0.930857    113.764238     30.338440         0.307185  0.889453    NaN
+14   1.652799  1.597123    155  0.871332  0.871332    101.165803     25.030690         0.207386  0.889684    NaN
+15   1.597123  1.546719    162  0.806625  0.806625     59.184853     20.475107         0.140489  0.885000    NaN
+16   1.546719  1.500804    180  0.776547  0.776547     77.522890     17.101959         0.099342  0.859576    NaN
+17   1.500804  1.458750    170  0.667446  0.667446     54.388288     12.716848         0.062315  0.817525    NaN
+18   1.458750  1.420044    144  0.651939  0.651939     73.664625     10.704306         0.044569  0.760010    NaN
+time: 0.5 sec
+Rwork = 0.1476 Rfree = 0.1869
+CCFworkavg = 0.9583 CCFfreeavg = 0.9213
+WARNING: -LL has increased after ML parameter optimization:893103.5300033726 to 896381.3698023754
+$TABLE: Data stats in cycle 4 :
+$GRAPHS
+: Mean I/F vs. Resolution :A:1,4,5:
+: R :A:1,13,14:
+: CC :A:1,11,12:
+: Data completeness :A:1,10:
+$$
+ 1/resol^2   d_max  d_min   Mn(Fo)   Mn(Fc)  n_obs  n_all  n_work  n_free    Cmpl  CCFwork  CCFfree  Rwork  Rfree
+$$
+$$
+    0.0272 19.9014 6.0641 273.9393 299.6515   1699   1732    1652      47 98.0947   0.9328   0.8724 0.1890 0.2418
+    0.0519  6.0641 4.3911 289.0830 321.5974   2833   2902    2781      52 97.6223   0.9550   0.9424 0.1587 0.1713
+    0.0765  4.3911 3.6148 299.1576 302.4127   3591   3707    3524      67 96.8708   0.9528   0.9466 0.1360 0.1462
+    0.1012  3.6148 3.1435 245.4477 232.9637   4235   4391    4153      82 96.4473   0.9513   0.9371 0.1428 0.1825
+    0.1259  3.1435 2.8186 179.6210 175.3321   4730   4940    4637      93 95.7490   0.9574   0.9214 0.1347 0.1792
+    0.1505  2.8186 2.5774 146.7164 144.4009   5203   5471    5108      95 95.1014   0.9648   0.9320 0.1255 0.1735
+    0.1752  2.5774 2.3890 128.1901 122.6917   5602   5929    5494     108 94.4847   0.9744   0.9572 0.1112 0.1423
+    0.1999  2.3890 2.2368 118.4523 110.2027   5977   6399    5874     103 93.4052   0.9769   0.9419 0.1165 0.1474
+    0.2245  2.2368 2.1103 105.6484  94.9136   6190   6687    6062     128 92.5677   0.9767   0.9609 0.1309 0.1606
+    0.2492  2.1103 2.0032  91.1311  81.0193   6564   7184    6429     135 91.3697   0.9769   0.9620 0.1417 0.1796
+    0.2739  2.0032 1.9108  73.7179  66.6958   6770   7500    6631     139 90.2667   0.9760   0.9612 0.1389 0.1626
+    0.2986  1.9108 1.8302  60.6234  56.2715   7019   7839    6875     144 89.5395   0.9774   0.9386 0.1298 0.1719
+    0.3232  1.8302 1.7589  49.9130  47.2615   7213   8195    7079     134 88.0171   0.9805   0.9624 0.1238 0.1658
+    0.3479  1.7589 1.6954  42.2358  40.9210   7459   8511    7308     151 87.6395   0.9806   0.9245 0.1251 0.2203
+    0.3726  1.6954 1.6383  35.4197  35.3405   7664   8870    7504     160 86.4036   0.9780   0.9170 0.1433 0.2249
+    0.3972  1.6383 1.5866  30.6179  31.5225   7796   9084    7669     127 85.8212   0.9719   0.9561 0.1718 0.2216
+    0.4219  1.5866 1.5396  26.4004  28.3108   8015   9428    7851     164 85.0127   0.9611   0.9240 0.2169 0.2633
+    0.4466  1.5396 1.4964  22.3026  24.6176   8190   9686    8022     168 84.5550   0.9433   0.8892 0.2873 0.3409
+    0.4712  1.4964 1.4567  18.9073  21.3642   8330   9921    8170     160 83.9633   0.9020   0.8259 0.3540 0.4137
+    0.4959  1.4567 1.4200  15.9351  18.9717   6783  10221    6644     139 66.3634   0.8647   0.8003 0.4228 0.4753
+$$
+
+= ADP analysis =
+(zero-occupancy atoms are ignored)
+            min    Q1   med    Q3   max
+Chain A    12.4  17.8  20.6  24.9  79.3
+Chain B    12.9  20.0  23.3  28.0  94.8
+All        12.4  18.8  21.9  26.7  94.8
+
+Refinement statistics saved: 8G39_a_nofprime_stats.json
+
+
+====== CYCLE  5 ======
+
+ weight = 4.5222e+00
+ geom_x = 25778.3218414381
+ geom_a = 36463.94667438109
+ geom_q = 0
+ geom_c = 0.0
+ ll= 896381.3698023754
+blur for deriv= 15.46
+f0= 4.1159e+06
+using cgsolve in c++, ic=False
+diag(geom) min= 0.000000 max= 37823.730034
+diag(data) min= 0.000000 max= 120129.013450
+diag(all) min= 0.007812 max= 543961.290013
+Trying gamma equal 0.000000
+Convergence reached after 77 iterations with no gamma cycles
+min(dx) = -0.5747595778669702
+max(dx) = 0.6465046009550987
+mean(dx)= -8.013876971928043e-05
+cc_prev_dx = -0.6125447198969887
+min(dB) = -196.51670057459734
+max(dB) = 51.117948203972794
+mean(dB)= -0.011522216571440475
+cc_prev_dB = -0.4959224165610838
+Subtracting common anisotropic component from model: B= <gemmi.SMat33f(0.0416422, 0.355806, -0.397448, -0.0832218, 0.0604855, 0.0070453)>
+Calculating Fc with xray scattering factors..
+ Setting blur= 15.61 in density calculation (unblurred later)
+ done. Fc calculation time: 2.0 s
+vdws = 122736
+atoms = 12442
+pairs = 158316
+ geom_x = 25866.617835435572
+ geom_a = 36321.18668514701
+ geom_q = 0
+ geom_c = 0.0
+ ll= 898679.4440393093
+f1, 0= 4.1262e+06
+min(dx) = -0.2873797889334851
+max(dx) = 0.3232523004775493
+mean(dx)= -4.0069384859640215e-05
+cc_prev_dx = -0.6125447198969887
+min(dB) = -98.25835028729867
+max(dB) = 25.558974101986397
+mean(dB)= -0.005761108285720237
+cc_prev_dB = -0.4959224165610838
+Subtracting common anisotropic component from model: B= <gemmi.SMat33f(0.0378845, 0.161191, -0.199075, -0.047488, 0.0277973, 0.00472421)>
+Calculating Fc with xray scattering factors..
+ Setting blur= 12.05 in density calculation (unblurred later)
+ done. Fc calculation time: 1.9 s
+vdws = 122776
+atoms = 12442
+pairs = 158356
+ geom_x = 25478.390917203003
+ geom_a = 35583.953614636936
+ geom_q = 0
+ geom_c = 0.0
+ ll= 894360.981394389
+f1, 1= 4.1056e+06
+                          N restraints  r.m.s.d.  r.m.s.Z  Mn(sigma)
+Bond distances, non H             6017     0.014    1.087      0.012
+Bond distances, H                 5923     0.001    0.088      0.016
+Bond angles, non H                8170     2.054    1.125      1.826
+Bond angles, H                   13754     0.720    0.405      1.751
+Torsion angles, period 1           787     6.604    1.321      5.000
+Torsion angles, period 2           125     4.736    0.947      5.000
+Torsion angles, period 3          1627     9.755    0.975     10.000
+Torsion angles, period 6           286    15.471    1.547     10.000
+Chiral centres                     960     0.102    0.801      0.128
+Planar groups                     8018     0.010    0.518      0.020
+VDW nonbonded                     9679     0.208    1.041      0.200
+VDW torsion                      10555     0.229    1.147      0.200
+VDW hbond                          571     0.120    0.602      0.200
+VDW nonbonded, symmetry             81     0.233    1.164      0.200
+VDW hbond, symmetry                 18     0.201    1.007      0.200
+B values (bond)                   6017     8.265    1.915      3.892
+B values (angle)                  8149    10.551    1.295      7.003
+B values (others)                26779    15.516    0.311     45.644
+
+Calculating solvent contribution..
+Scaling Fc to Fo with bulk solvent contribution
+ time: 0.507 sec
+ k_ov= 1.00e+00 B_iso= 3.94e-02 B_aniso= <gemmi.SMat33d(3.2798, 6.54847, -9.82827, -3.67453, 2.19074, -0.0512365)>
+ k_sol= 4.34e-01 B_sol= 4.10e+01
+ CC(F/SIGF>0) = 0.9781
+ R(F/SIGF>0)  = 0.1477
+ Applying overall B to model: 0.04
+Estimating sigma-A parameters from amplitudes using test reflections
+Refined estimates:
+        d_max     d_min  n_ref        D0        D1             S  Mn(|D0*FC0|)  Mn(|D1*FCbulk|)     FOM_a  FOM_c
+0   19.901383  5.924310     53  0.855538  0.855538  14360.179219    346.038114       181.482079  0.867598    NaN
+1    5.924310  4.285127     53  0.904328  0.904328   6210.182404    309.568595        54.993017  0.904731    NaN
+2    4.285127  3.526144     70  0.987804  0.987804   7542.089292    289.164696        28.695000  0.916868    NaN
+3    3.526144  3.065785     90  1.035060  1.035060   6493.461329    227.705743        17.801340  0.900772    NaN
+4    3.065785  2.748652     96  0.980822  0.980822   2098.505550    162.060884         9.851834  0.890562    NaN
+5    2.748652  2.513163    109  0.998598  0.998598   1553.867232    134.644577         6.216816  0.905321    NaN
+6    2.513163  2.329391    119  1.032258  1.032258    722.040933    119.188557         4.029020  0.916485    NaN
+7    2.329391  2.180814    106  1.037939  1.037939    910.446567    104.650047         2.637832  0.920768    NaN
+8    2.180814  2.057464    145  1.076792  1.076792    620.561605     91.512611         1.864669  0.916193    NaN
+9    2.057464  1.952926    144  1.070773  1.070773    603.915870     74.193200         1.308213  0.900304    NaN
+10   1.952926  1.862857    145  1.009451  1.009451    369.081998     57.158885         0.876400  0.889552    NaN
+11   1.862857  1.784202    141  1.023635  1.023635    213.272125     47.480574         0.633209  0.887478    NaN
+12   1.784202  1.714736    158  0.943405  0.943405    160.489363     37.089771         0.414294  0.895908    NaN
+13   1.714736  1.652799    156  0.930371  0.930371    114.622300     30.329675         0.295874  0.891109    NaN
+14   1.652799  1.597123    155  0.868243  0.868243    103.008792     24.972157         0.199053  0.889555    NaN
+15   1.597123  1.546719    162  0.798759  0.798759     60.559496     20.323648         0.133628  0.882767    NaN
+16   1.546719  1.500804    180  0.774653  0.774653     79.550204     17.090775         0.094992  0.855773    NaN
+17   1.500804  1.458750    170  0.661932  0.661932     56.707283     12.633029         0.058983  0.814857    NaN
+18   1.458750  1.420044    144  0.654090  0.654090     72.597161     10.773236         0.042663  0.759502    NaN
+time: 0.5 sec
+Rwork = 0.1469 Rfree = 0.1883
+CCFworkavg = 0.9593 CCFfreeavg = 0.9219
+WARNING: -LL has increased after ML parameter optimization:894961.7342652013 to 895599.6559344932
+$TABLE: Data stats in cycle 5 :
+$GRAPHS
+: Mean I/F vs. Resolution :A:1,4,5:
+: R :A:1,13,14:
+: CC :A:1,11,12:
+: Data completeness :A:1,10:
+$$
+ 1/resol^2   d_max  d_min   Mn(Fo)   Mn(Fc)  n_obs  n_all  n_work  n_free    Cmpl  CCFwork  CCFfree  Rwork  Rfree
+$$
+$$
+    0.0272 19.9014 6.0641 273.9191 299.9051   1699   1732    1652      47 98.0947   0.9329   0.8743 0.1895 0.2441
+    0.0519  6.0641 4.3911 289.0617 321.6677   2833   2902    2781      52 97.6223   0.9546   0.9429 0.1595 0.1701
+    0.0765  4.3911 3.6148 299.1356 302.3932   3591   3707    3524      67 96.8708   0.9527   0.9442 0.1360 0.1508
+    0.1012  3.6148 3.1435 245.4296 232.9134   4235   4391    4153      82 96.4473   0.9513   0.9355 0.1429 0.1836
+    0.1259  3.1435 2.8186 179.6078 175.2183   4730   4940    4637      93 95.7490   0.9570   0.9197 0.1353 0.1816
+    0.1505  2.8186 2.5774 146.7056 144.4045   5203   5471    5108      95 95.1014   0.9654   0.9348 0.1245 0.1721
+    0.1752  2.5774 2.3890 128.1807 122.5729   5602   5929    5494     108 94.4847   0.9747   0.9592 0.1111 0.1405
+    0.1999  2.3890 2.2368 118.4436 110.2219   5977   6399    5874     103 93.4052   0.9769   0.9392 0.1159 0.1490
+    0.2245  2.2368 2.1103 105.6407  94.8725   6190   6687    6062     128 92.5677   0.9768   0.9592 0.1305 0.1620
+    0.2492  2.1103 2.0032  91.1244  80.9091   6564   7184    6429     135 91.3697   0.9776   0.9625 0.1413 0.1794
+    0.2739  2.0032 1.9108  73.7125  66.7005   6770   7500    6631     139 90.2667   0.9772   0.9582 0.1364 0.1714
+    0.2986  1.9108 1.8302  60.6190  56.2973   7019   7839    6875     144 89.5395   0.9787   0.9398 0.1266 0.1728
+    0.3232  1.8302 1.7589  49.9093  47.2487   7213   8195    7079     134 88.0171   0.9821   0.9637 0.1196 0.1596
+    0.3479  1.7589 1.6954  42.2327  41.0190   7459   8511    7308     151 87.6395   0.9816   0.9295 0.1220 0.2101
+    0.3726  1.6954 1.6383  35.4171  35.2755   7664   8870    7504     160 86.4036   0.9797   0.9162 0.1387 0.2284
+    0.3972  1.6383 1.5866  30.6156  31.6487   7796   9084    7669     127 85.8212   0.9733   0.9574 0.1706 0.2297
+    0.4219  1.5866 1.5396  26.3984  28.3663   8015   9428    7851     164 85.0127   0.9631   0.9316 0.2156 0.2616
+    0.4466  1.5396 1.4964  22.3010  24.6547   8190   9686    8022     168 84.5550   0.9451   0.8825 0.2877 0.3472
+    0.4712  1.4964 1.4567  18.9059  21.4305   8330   9921    8170     160 83.9633   0.9046   0.8310 0.3561 0.4245
+    0.4959  1.4567 1.4200  15.9340  19.0134   6783  10221    6644     139 66.3634   0.8657   0.7996 0.4244 0.4830
+$$
+
+= ADP analysis =
+(zero-occupancy atoms are ignored)
+            min    Q1   med    Q3   max
+Chain A    12.4  17.7  20.6  24.9  79.2
+Chain B    13.1  20.0  23.2  28.0  94.5
+All        12.4  18.7  21.9  26.7  94.5
+
+Refinement statistics saved: 8G39_a_nofprime_stats.json
+
+
+====== CYCLE  6 ======
+
+ weight = 4.5222e+00
+ geom_x = 25478.390917203003
+ geom_a = 35458.018181822554
+ geom_q = 0
+ geom_c = 0.0
+ ll= 895599.6559344932
+blur for deriv= 12.01
+f0= 4.1111e+06
+using cgsolve in c++, ic=False
+diag(geom) min= 0.000000 max= 37720.418914
+diag(data) min= 0.000000 max= 118704.595131
+diag(all) min= 0.007845 max= 537519.894290
+Trying gamma equal 0.000000
+Convergence reached after 95 iterations with no gamma cycles
+min(dx) = -0.23457636071826934
+max(dx) = 0.26977682865414104
+mean(dx)= -8.403012822858146e-05
+cc_prev_dx = -0.6178586100398307
+min(dB) = -105.80527741660927
+max(dB) = 45.90748604207611
+mean(dB)= 0.1236109196188181
+cc_prev_dB = -0.7181472596829234
+Subtracting common anisotropic component from model: B= <gemmi.SMat33f(-0.0944832, 0.53571, -0.441227, -0.0662668, 0.0624788, -0.00948511)>
+Calculating Fc with xray scattering factors..
+ Setting blur= 15.93 in density calculation (unblurred later)
+ done. Fc calculation time: 2.0 s
+vdws = 122754
+atoms = 12442
+pairs = 158334
+ geom_x = 24985.61026122051
+ geom_a = 35286.476574032735
+ geom_q = 0
+ geom_c = 0.0
+ ll= 896328.1900768501
+f1, 0= 4.1137e+06
+min(dx) = -0.11728818035913467
+max(dx) = 0.13488841432707052
+mean(dx)= -4.201506411429073e-05
+cc_prev_dx = -0.6178586100398307
+min(dB) = -52.902638708304636
+max(dB) = 22.953743021038054
+mean(dB)= 0.06180545980940905
+cc_prev_dB = -0.7181472596829234
+Subtracting common anisotropic component from model: B= <gemmi.SMat33f(-0.0490345, 0.26806, -0.219025, -0.0328886, 0.0311283, -0.0044704)>
+Calculating Fc with xray scattering factors..
+ Setting blur= 12.25 in density calculation (unblurred later)
+ done. Fc calculation time: 1.9 s
+vdws = 122740
+atoms = 12442
+pairs = 158321
+ geom_x = 25149.31290155136
+ geom_a = 35061.808405393596
+ geom_q = 0
+ geom_c = 0.0
+ ll= 893734.8264826308
+f1, 1= 4.1019e+06
+                          N restraints  r.m.s.d.  r.m.s.Z  Mn(sigma)
+Bond distances, non H             6017     0.013    1.059      0.012
+Bond distances, H                 5923     0.001    0.066      0.016
+Bond angles, non H                8170     2.041    1.117      1.826
+Bond angles, H                   13754     0.716    0.402      1.751
+Torsion angles, period 1           787     6.596    1.319      5.000
+Torsion angles, period 2           125     4.794    0.959      5.000
+Torsion angles, period 3          1627     9.716    0.972     10.000
+Torsion angles, period 6           286    15.422    1.542     10.000
+Chiral centres                     960     0.101    0.792      0.128
+Planar groups                     8018     0.010    0.513      0.020
+VDW nonbonded                     9673     0.208    1.041      0.200
+VDW torsion                      10562     0.229    1.147      0.200
+VDW hbond                          573     0.119    0.593      0.200
+VDW nonbonded, symmetry             79     0.232    1.161      0.200
+VDW hbond, symmetry                 18     0.197    0.987      0.200
+B values (bond)                   6017     8.113    1.898      3.883
+B values (angle)                  8149    10.382    1.287      6.988
+B values (others)                26778    15.388    0.310     45.545
+
+Calculating solvent contribution..
+Scaling Fc to Fo with bulk solvent contribution
+ time: 0.576 sec
+ k_ov= 1.00e+00 B_iso= 8.49e-02 B_aniso= <gemmi.SMat33d(3.27131, 6.5679, -9.83921, -3.66709, 2.20572, -0.0593873)>
+ k_sol= 4.34e-01 B_sol= 4.08e+01
+ CC(F/SIGF>0) = 0.9782
+ R(F/SIGF>0)  = 0.1469
+ Applying overall B to model: 0.08
+Estimating sigma-A parameters from amplitudes using test reflections
+Refined estimates:
+        d_max     d_min  n_ref        D0        D1             S  Mn(|D0*FC0|)  Mn(|D1*FCbulk|)     FOM_a  FOM_c
+0   19.901383  5.924310     53  0.855773  0.855773  14418.694758    346.085814       181.724991  0.867159    NaN
+1    5.924310  4.285127     53  0.904063  0.904063   6284.182199    309.492126        55.103941  0.904413    NaN
+2    4.285127  3.526144     70  0.986039  0.986039   7510.468708    288.762099        28.716967  0.916570    NaN
+3    3.526144  3.065785     90  1.034933  1.034933   6503.679802    227.756785        17.871053  0.900541    NaN
+4    3.065785  2.748652     96  0.978069  0.978069   2122.786795    161.587691         9.870763  0.889798    NaN
+5    2.748652  2.513163    109  0.996343  0.996343   1586.802183    134.377805         6.235135  0.904126    NaN
+6    2.513163  2.329391    119  1.031310  1.031310    735.459778    119.058097         4.049672  0.915731    NaN
+7    2.329391  2.180814    106  1.037395  1.037395    888.739897    104.599213         2.657812  0.920844    NaN
+8    2.180814  2.057464    145  1.076810  1.076810    618.214190     91.551667         1.878727  0.916804    NaN
+9    2.057464  1.952926    144  1.072267  1.072267    594.371707     74.269092         1.322814  0.901041    NaN
+10   1.952926  1.862857    145  1.013090  1.013090    361.306917     57.313508         0.888063  0.889768    NaN
+11   1.862857  1.784202    141  1.024185  1.024185    224.091290     47.452301         0.640174  0.885913    NaN
+12   1.784202  1.714736    158  0.940858  0.940858    167.381052     36.938265         0.417891  0.893196    NaN
+13   1.714736  1.652799    156  0.931294  0.931294    115.067779     30.337526         0.300743  0.888555    NaN
+14   1.652799  1.597123    155  0.869112  0.869112    107.575859     24.984559         0.201868  0.887250    NaN
+15   1.597123  1.546719    162  0.799517  0.799517     60.393861     20.346990         0.135567  0.881511    NaN
+16   1.546719  1.500804    180  0.774076  0.774076     79.661023     17.074208         0.096440  0.855312    NaN
+17   1.500804  1.458750    170  0.663816  0.663816     56.544361     12.665055         0.060203  0.813816    NaN
+18   1.458750  1.420044    144  0.652753  0.652753     74.552007     10.740382         0.043326  0.756496    NaN
+time: 0.5 sec
+Rwork = 0.1461 Rfree = 0.1890
+CCFworkavg = 0.9598 CCFfreeavg = 0.9206
+WARNING: -LL has increased after ML parameter optimization:894549.6628451576 to 894934.4024154358
+$TABLE: Data stats in cycle 6 :
+$GRAPHS
+: Mean I/F vs. Resolution :A:1,4,5:
+: R :A:1,13,14:
+: CC :A:1,11,12:
+: Data completeness :A:1,10:
+$$
+ 1/resol^2   d_max  d_min   Mn(Fo)   Mn(Fc)  n_obs  n_all  n_work  n_free    Cmpl  CCFwork  CCFfree  Rwork  Rfree
+$$
+$$
+    0.0272 19.9014 6.0641 273.8128 299.8400   1699   1732    1652      47 98.0947   0.9327   0.8731 0.1896 0.2444
+    0.0519  6.0641 4.3911 288.9495 321.6035   2833   2902    2781      52 97.6223   0.9546   0.9414 0.1598 0.1722
+    0.0765  4.3911 3.6148 299.0195 302.4564   3591   3707    3524      67 96.8708   0.9529   0.9445 0.1358 0.1502
+    0.1012  3.6148 3.1435 245.3344 233.0009   4235   4391    4153      82 96.4473   0.9515   0.9353 0.1424 0.1845
+    0.1259  3.1435 2.8186 179.5381 175.2463   4730   4940    4637      93 95.7490   0.9573   0.9190 0.1349 0.1823
+    0.1505  2.8186 2.5774 146.6487 144.3711   5203   5471    5108      95 95.1014   0.9657   0.9331 0.1239 0.1745
+    0.1752  2.5774 2.3890 128.1309 122.6367   5602   5929    5494     108 94.4847   0.9751   0.9592 0.1102 0.1409
+    0.1999  2.3890 2.2368 118.3976 110.1956   5977   6399    5874     103 93.4052   0.9776   0.9394 0.1145 0.1500
+    0.2245  2.2368 2.1103 105.5997  94.8760   6190   6687    6062     128 92.5677   0.9775   0.9598 0.1292 0.1614
+    0.2492  2.1103 2.0032  91.0890  80.9372   6564   7184    6429     135 91.3697   0.9781   0.9618 0.1398 0.1801
+    0.2739  2.0032 1.9108  73.6839  66.6609   6770   7500    6631     139 90.2667   0.9777   0.9579 0.1355 0.1703
+    0.2986  1.9108 1.8302  60.5954  56.2381   7019   7839    6875     144 89.5395   0.9794   0.9404 0.1251 0.1714
+    0.3232  1.8302 1.7589  49.8900  47.1921   7213   8195    7079     134 88.0171   0.9826   0.9622 0.1183 0.1649
+    0.3479  1.7589 1.6954  42.2164  40.9535   7459   8511    7308     151 87.6395   0.9825   0.9256 0.1193 0.2180
+    0.3726  1.6954 1.6383  35.4033  35.2788   7664   8870    7504     160 86.4036   0.9802   0.9141 0.1372 0.2293
+    0.3972  1.6383 1.5866  30.6037  31.6046   7796   9084    7669     127 85.8212   0.9738   0.9561 0.1694 0.2284
+    0.4219  1.5866 1.5396  26.3882  28.3762   8015   9428    7851     164 85.0127   0.9635   0.9270 0.2150 0.2643
+    0.4466  1.5396 1.4964  22.2924  24.6400   8190   9686    8022     168 84.5550   0.9458   0.8851 0.2862 0.3468
+    0.4712  1.4964 1.4567  18.8986  21.3997   8330   9921    8170     160 83.9633   0.9051   0.8276 0.3540 0.4206
+    0.4959  1.4567 1.4200  15.9278  18.9799   6783  10221    6644     139 66.3634   0.8663   0.7961 0.4223 0.4766
+$$
+
+= ADP analysis =
+(zero-occupancy atoms are ignored)
+            min    Q1   med    Q3   max
+Chain A    12.4  17.8  20.6  24.9  79.0
+Chain B    13.0  20.0  23.3  28.1  93.9
+All        12.4  18.8  21.9  26.7  93.9
+
+Refinement statistics saved: 8G39_a_nofprime_stats.json
+
+
+====== CYCLE  7 ======
+
+ weight = 4.5222e+00
+ geom_x = 25149.31290155136
+ geom_a = 34793.92103443158
+ geom_q = 0
+ geom_c = 0.0
+ ll= 894934.4024154358
+blur for deriv= 12.17
+f0= 4.1071e+06
+using cgsolve in c++, ic=False
+diag(geom) min= 0.000000 max= 37745.535705
+diag(data) min= 0.000000 max= 116799.212083
+diag(all) min= 0.007985 max= 528903.314278
+Trying gamma equal 0.000000
+Convergence reached after 81 iterations with no gamma cycles
+min(dx) = -0.15431683000937008
+max(dx) = 0.13705371983702547
+mean(dx)= -5.59213736941092e-05
+cc_prev_dx = -0.07741150542929548
+min(dB) = -42.474494193447526
+max(dB) = 32.41095080112656
+mean(dB)= 0.08975087115413113
+cc_prev_dB = 0.33139625438478937
+Subtracting common anisotropic component from model: B= <gemmi.SMat33f(-0.0676917, 0.511693, -0.444001, -0.0696273, 0.0637559, -0.000526265)>
+Calculating Fc with xray scattering factors..
+ Setting blur= 15.66 in density calculation (unblurred later)
+ done. Fc calculation time: 2.0 s
+vdws = 122761
+atoms = 12442
+pairs = 158341
+ geom_x = 24814.47855855551
+ geom_a = 34552.643653624815
+ geom_q = 0
+ geom_c = 0.0
+ ll= 895127.5079834067
+f1, 0= 4.1074e+06
+min(dx) = -0.07715841500468504
+max(dx) = 0.06852685991851273
+mean(dx)= -2.79606868470546e-05
+cc_prev_dx = -0.07741150542929548
+min(dB) = -21.237247096723763
+max(dB) = 16.20547540056328
+mean(dB)= 0.04487543557706557
+cc_prev_dB = 0.33139625438478937
+Subtracting common anisotropic component from model: B= <gemmi.SMat33f(-0.0336305, 0.255771, -0.222141, -0.034803, 0.0318347, -0.000261452)>
+Calculating Fc with xray scattering factors..
+ Setting blur= 12.29 in density calculation (unblurred later)
+ done. Fc calculation time: 1.9 s
+vdws = 122760
+atoms = 12442
+pairs = 158340
+ geom_x = 24958.719775206948
+ geom_a = 34577.29964274088
+ geom_q = 0
+ geom_c = 0.0
+ ll= 893934.0676053517
+f1, 1= 4.1021e+06
+                          N restraints  r.m.s.d.  r.m.s.Z  Mn(sigma)
+Bond distances, non H             6017     0.013    1.043      0.012
+Bond distances, H                 5923     0.001    0.055      0.016
+Bond angles, non H                8170     2.034    1.112      1.826
+Bond angles, H                   13754     0.712    0.400      1.751
+Torsion angles, period 1           787     6.592    1.318      5.000
+Torsion angles, period 2           125     4.827    0.965      5.000
+Torsion angles, period 3          1627     9.696    0.970     10.000
+Torsion angles, period 6           286    15.396    1.540     10.000
+Chiral centres                     960     0.101    0.786      0.128
+Planar groups                     8018     0.010    0.509      0.020
+VDW nonbonded                     9672     0.208    1.041      0.200
+VDW torsion                      10565     0.229    1.146      0.200
+VDW hbond                          567     0.119    0.595      0.200
+VDW nonbonded, symmetry             78     0.232    1.158      0.200
+VDW hbond, symmetry                 18     0.198    0.988      0.200
+B values (bond)                   6017     8.028    1.882      3.885
+B values (angle)                  8149    10.305    1.280      6.993
+B values (others)                26775    15.423    0.310     45.584
+
+Calculating solvent contribution..
+Scaling Fc to Fo with bulk solvent contribution
+ time: 0.578 sec
+ k_ov= 1.00e+00 B_iso= 6.56e-02 B_aniso= <gemmi.SMat33d(3.27309, 6.57796, -9.85105, -3.66057, 2.21583, -0.0606899)>
+ k_sol= 4.34e-01 B_sol= 4.06e+01
+ CC(F/SIGF>0) = 0.9782
+ R(F/SIGF>0)  = 0.1469
+ Applying overall B to model: 0.07
+Estimating sigma-A parameters from amplitudes using test reflections
+Refined estimates:
+        d_max     d_min  n_ref        D0        D1             S  Mn(|D0*FC0|)  Mn(|D1*FCbulk|)     FOM_a  FOM_c
+0   19.901383  5.924310     53  0.856150  0.856150  14462.579134    346.246324       181.686187  0.866795    NaN
+1    5.924310  4.285127     53  0.904679  0.904679   6340.314736    309.773260        55.249547  0.904039    NaN
+2    4.285127  3.526144     70  0.985734  0.985734   7538.060674    288.749657        28.793132  0.916192    NaN
+3    3.526144  3.065785     90  1.034747  1.034747   6567.453797    227.818444        17.944832  0.899990    NaN
+4    3.065785  2.748652     96  0.978110  0.978110   2137.694577    161.661638         9.918999  0.889062    NaN
+5    2.748652  2.513163    109  0.995990  0.995990   1625.324799    134.369444         6.276408  0.902736    NaN
+6    2.513163  2.329391    119  1.029692  1.029692    764.860417    118.931410         4.074440  0.914097    NaN
+7    2.329391  2.180814    106  1.033297  1.033297    915.670309    104.258688         2.673118  0.918849    NaN
+8    2.180814  2.057464    145  1.074249  1.074249    635.328437     91.414504         1.893910  0.915075    NaN
+9    2.057464  1.952926    144  1.070177  1.070177    594.410831     74.138972         1.334804  0.900058    NaN
+10   1.952926  1.862857    145  1.013397  1.013397    363.473967     57.353993         0.901544  0.888912    NaN
+11   1.862857  1.784202    141  1.023278  1.023278    227.744965     47.415048         0.649197  0.884569    NaN
+12   1.784202  1.714736    158  0.936246  0.936246    172.318818     36.780397         0.422743  0.890800    NaN
+13   1.714736  1.652799    156  0.928366  0.928366    119.699434     30.268067         0.305355  0.885905    NaN
+14   1.652799  1.597123    155  0.866316  0.866316    108.223386     24.925469         0.205514  0.884607    NaN
+15   1.597123  1.546719    162  0.797263  0.797263     63.031782     20.316890         0.138065  0.879118    NaN
+16   1.546719  1.500804    180  0.773476  0.773476     80.933764     17.085033         0.098519  0.853549    NaN
+17   1.500804  1.458750    170  0.662755  0.662755     56.450420     12.666024         0.061497  0.812425    NaN
+18   1.458750  1.420044    144  0.649668  0.649668     75.187457     10.707704         0.044237  0.755197    NaN
+time: 0.5 sec
+Rwork = 0.1460 Rfree = 0.1896
+CCFworkavg = 0.9599 CCFfreeavg = 0.9195
+WARNING: -LL has increased after ML parameter optimization:894765.6622860745 to 895727.7182261875
+$TABLE: Data stats in cycle 7 :
+$GRAPHS
+: Mean I/F vs. Resolution :A:1,4,5:
+: R :A:1,13,14:
+: CC :A:1,11,12:
+: Data completeness :A:1,10:
+$$
+ 1/resol^2   d_max  d_min   Mn(Fo)   Mn(Fc)  n_obs  n_all  n_work  n_free    Cmpl  CCFwork  CCFfree  Rwork  Rfree
+$$
+$$
+    0.0272 19.9014 6.0641 273.9266 299.8769   1699   1732    1652      47 98.0947   0.9327   0.8735 0.1894 0.2435
+    0.0519  6.0641 4.3911 289.0696 321.6096   2833   2902    2781      52 97.6223   0.9543   0.9411 0.1599 0.1718
+    0.0765  4.3911 3.6148 299.1438 302.5260   3591   3707    3524      67 96.8708   0.9530   0.9445 0.1358 0.1501
+    0.1012  3.6148 3.1435 245.4363 233.1239   4235   4391    4153      82 96.4473   0.9515   0.9346 0.1423 0.1857
+    0.1259  3.1435 2.8186 179.6127 175.3041   4730   4940    4637      93 95.7490   0.9572   0.9191 0.1350 0.1821
+    0.1505  2.8186 2.5774 146.7096 144.4212   5203   5471    5108      95 95.1014   0.9656   0.9322 0.1242 0.1746
+    0.1752  2.5774 2.3890 128.1842 122.6975   5602   5929    5494     108 94.4847   0.9750   0.9565 0.1102 0.1456
+    0.1999  2.3890 2.2368 118.4468 110.2601   5977   6399    5874     103 93.4052   0.9776   0.9397 0.1143 0.1500
+    0.2245  2.2368 2.1103 105.6435  94.9763   6190   6687    6062     128 92.5677   0.9778   0.9584 0.1284 0.1628
+    0.2492  2.1103 2.0032  91.1268  80.9745   6564   7184    6429     135 91.3697   0.9785   0.9606 0.1392 0.1809
+    0.2739  2.0032 1.9108  73.7145  66.6854   6770   7500    6631     139 90.2667   0.9780   0.9592 0.1348 0.1682
+    0.2986  1.9108 1.8302  60.6206  56.2529   7019   7839    6875     144 89.5395   0.9795   0.9395 0.1250 0.1710
+    0.3232  1.8302 1.7589  49.9107  47.2119   7213   8195    7079     134 88.0171   0.9826   0.9612 0.1183 0.1659
+    0.3479  1.7589 1.6954  42.2339  40.9687   7459   8511    7308     151 87.6395   0.9824   0.9236 0.1200 0.2212
+    0.3726  1.6954 1.6383  35.4180  35.3055   7664   8870    7504     160 86.4036   0.9801   0.9119 0.1376 0.2331
+    0.3972  1.6383 1.5866  30.6165  31.6235   7796   9084    7669     127 85.8212   0.9735   0.9555 0.1698 0.2288
+    0.4219  1.5866 1.5396  26.3991  28.4112   8015   9428    7851     164 85.0127   0.9635   0.9258 0.2156 0.2652
+    0.4466  1.5396 1.4964  22.3016  24.6693   8190   9686    8022     168 84.5550   0.9458   0.8827 0.2865 0.3486
+    0.4712  1.4964 1.4567  18.9064  21.4176   8330   9921    8170     160 83.9633   0.9052   0.8265 0.3537 0.4186
+    0.4959  1.4567 1.4200  15.9344  18.9932   6783  10221    6644     139 66.3634   0.8670   0.7936 0.4208 0.4815
+$$
+
+= ADP analysis =
+(zero-occupancy atoms are ignored)
+            min    Q1   med    Q3   max
+Chain A    12.4  17.8  20.6  24.9  78.9
+Chain B    13.1  20.0  23.3  28.1  93.6
+All        12.4  18.8  21.9  26.7  93.6
+
+Refinement statistics saved: 8G39_a_nofprime_stats.json
+
+
+====== CYCLE  8 ======
+
+ weight = 4.5222e+00
+ geom_x = 24958.719775206948
+ geom_a = 34372.728490926704
+ geom_q = 0
+ geom_c = 0.0
+ ll= 895727.7182261875
+blur for deriv= 12.22
+f0= 4.1100e+06
+using cgsolve in c++, ic=False
+diag(geom) min= 0.000000 max= 37710.032172
+diag(data) min= 0.000000 max= 113603.837216
+diag(all) min= 0.008032 max= 514453.159715
+Trying gamma equal 0.000000
+Convergence reached after 80 iterations with no gamma cycles
+min(dx) = -0.12782242631677004
+max(dx) = 0.12156241037042652
+mean(dx)= -3.310081751834224e-05
+cc_prev_dx = 0.3675270223697265
+min(dB) = -108.78029599962593
+max(dB) = 36.383008351767515
+mean(dB)= 0.08569370934386947
+cc_prev_dB = -0.026653351748785702
+Subtracting common anisotropic component from model: B= <gemmi.SMat33f(-0.0493413, 0.481911, -0.43257, -0.074334, 0.054778, -0.000535845)>
+Calculating Fc with xray scattering factors..
+ Setting blur= 15.57 in density calculation (unblurred later)
+ done. Fc calculation time: 2.0 s
+vdws = 122757
+atoms = 12442
+pairs = 158337
+ geom_x = 24655.426181386003
+ geom_a = 34224.68722277067
+ geom_q = 0
+ geom_c = 0.0
+ ll= 895601.4253418605
+f1, 0= 4.1090e+06
+                          N restraints  r.m.s.d.  r.m.s.Z  Mn(sigma)
+Bond distances, non H             6017     0.013    1.017      0.012
+Bond distances, H                 5923     0.001    0.051      0.016
+Bond angles, non H                8170     2.025    1.104      1.826
+Bond angles, H                   13754     0.707    0.397      1.751
+Torsion angles, period 1           787     6.584    1.317      5.000
+Torsion angles, period 2           125     4.867    0.973      5.000
+Torsion angles, period 3          1627     9.677    0.968     10.000
+Torsion angles, period 6           286    15.363    1.536     10.000
+Chiral centres                     960     0.099    0.775      0.128
+Planar groups                     8018     0.010    0.501      0.020
+VDW nonbonded                     9679     0.208    1.040      0.200
+VDW torsion                      10576     0.229    1.146      0.200
+VDW hbond                          568     0.118    0.589      0.200
+VDW nonbonded, symmetry             80     0.227    1.136      0.200
+VDW hbond, symmetry                 17     0.201    1.007      0.200
+B values (bond)                   6017     7.921    1.872      3.870
+B values (angle)                  8149    10.186    1.277      6.967
+B values (others)                26778    15.456    0.311     45.423
+
+Calculating solvent contribution..
+Scaling Fc to Fo with bulk solvent contribution
+ time: 0.766 sec
+ k_ov= 1.00e+00 B_iso= 1.84e-01 B_aniso= <gemmi.SMat33d(3.32239, 6.55254, -9.87493, -3.65432, 2.24067, -0.0695317)>
+ k_sol= 4.34e-01 B_sol= 4.06e+01
+ CC(F/SIGF>0) = 0.9781
+ R(F/SIGF>0)  = 0.1476
+ Applying overall B to model: 0.18
+Estimating sigma-A parameters from amplitudes using test reflections
+Refined estimates:
+        d_max     d_min  n_ref        D0        D1             S  Mn(|D0*FC0|)  Mn(|D1*FCbulk|)     FOM_a  FOM_c
+0   19.901383  5.924310     53  0.856448  0.856448  14528.236931    346.339199       182.017541  0.865907    NaN
+1    5.924310  4.285127     53  0.904518  0.904518   6468.300549    309.608641        55.268975  0.903215    NaN
+2    4.285127  3.526144     70  0.986745  0.986745   7552.908470    288.972060        28.853670  0.915133    NaN
+3    3.526144  3.065785     90  1.031370  1.031370   6799.643402    226.930170        17.887387  0.898025    NaN
+4    3.065785  2.748652     96  0.973507  0.973507   2198.843287    160.778815         9.864614  0.886537    NaN
+5    2.748652  2.513163    109  0.992034  0.992034   1650.221464    133.766821         6.238469  0.900704    NaN
+6    2.513163  2.329391    119  1.027558  1.027558    781.181163    118.628683         4.046715  0.912401    NaN
+7    2.329391  2.180814    106  1.035541  1.035541    940.421509    104.460236         2.670274  0.917284    NaN
+8    2.180814  2.057464    145  1.075020  1.075020    657.158066     91.409893         1.888023  0.912709    NaN
+9    2.057464  1.952926    144  1.068940  1.068940    627.475064     73.987488         1.325664  0.896575    NaN
+10   1.952926  1.862857    145  1.011854  1.011854    371.855984     57.170957         0.894133  0.885035    NaN
+11   1.862857  1.784202    141  1.023797  1.023797    240.472065     47.395785         0.643792  0.880335    NaN
+12   1.784202  1.714736    158  0.933690  0.933690    180.723869     36.644691         0.418317  0.886456    NaN
+13   1.714736  1.652799    156  0.927458  0.927458    122.884424     30.234756         0.301810  0.879838    NaN
+14   1.652799  1.597123    155  0.861253  0.861253    121.001292     24.792892         0.201783  0.877843    NaN
+15   1.597123  1.546719    162  0.793652  0.793652     63.975043     20.227282         0.135662  0.872942    NaN
+16   1.546719  1.500804    180  0.770601  0.770601     83.319351     17.014873         0.096858  0.847248    NaN
+17   1.500804  1.458750    170  0.657682  0.657682     60.436644     12.576576         0.060190  0.804720    NaN
+18   1.458750  1.420044    144  0.645925  0.645925     78.126096     10.654311         0.043353  0.745511    NaN
+time: 0.5 sec
+Rwork = 0.1468 Rfree = 0.1918
+CCFworkavg = 0.9593 CCFfreeavg = 0.9171
+WARNING: -LL has increased after ML parameter optimization:896369.69497159 to 898327.766832967
+$TABLE: Data stats in cycle 8 :
+$GRAPHS
+: Mean I/F vs. Resolution :A:1,4,5:
+: R :A:1,13,14:
+: CC :A:1,11,12:
+: Data completeness :A:1,10:
+$$
+ 1/resol^2   d_max  d_min   Mn(Fo)   Mn(Fc)  n_obs  n_all  n_work  n_free    Cmpl  CCFwork  CCFfree  Rwork  Rfree
+$$
+$$
+    0.0272 19.9014 6.0641 273.7451 299.8050   1699   1732    1652      47 98.0947   0.9323   0.8724 0.1901 0.2435
+    0.0519  6.0641 4.3911 288.8781 321.4690   2833   2902    2781      52 97.6223   0.9539   0.9403 0.1608 0.1744
+    0.0765  4.3911 3.6148 298.9456 302.4205   3591   3707    3524      67 96.8708   0.9530   0.9441 0.1358 0.1515
+    0.1012  3.6148 3.1435 245.2737 232.9886   4235   4391    4153      82 96.4473   0.9514   0.9322 0.1424 0.1876
+    0.1259  3.1435 2.8186 179.4937 175.1909   4730   4940    4637      93 95.7490   0.9568   0.9156 0.1356 0.1852
+    0.1505  2.8186 2.5774 146.6124 144.3528   5203   5471    5108      95 95.1014   0.9656   0.9315 0.1242 0.1769
+    0.1752  2.5774 2.3890 128.0993 122.6060   5602   5929    5494     108 94.4847   0.9747   0.9557 0.1108 0.1448
+    0.1999  2.3890 2.2368 118.3684 110.2529   5977   6399    5874     103 93.4052   0.9774   0.9374 0.1145 0.1533
+    0.2245  2.2368 2.1103 105.5736  94.8939   6190   6687    6062     128 92.5677   0.9775   0.9571 0.1290 0.1649
+    0.2492  2.1103 2.0032  91.0665  80.9390   6564   7184    6429     135 91.3697   0.9782   0.9597 0.1394 0.1805
+    0.2739  2.0032 1.9108  73.6657  66.6098   6770   7500    6631     139 90.2667   0.9776   0.9557 0.1357 0.1719
+    0.2986  1.9108 1.8302  60.5804  56.1640   7019   7839    6875     144 89.5395   0.9788   0.9402 0.1266 0.1731
+    0.3232  1.8302 1.7589  49.8776  47.1555   7213   8195    7079     134 88.0171   0.9817   0.9582 0.1208 0.1727
+    0.3479  1.7589 1.6954  42.2059  40.9566   7459   8511    7308     151 87.6395   0.9818   0.9204 0.1218 0.2267
+    0.3726  1.6954 1.6383  35.3946  35.3067   7664   8870    7504     160 86.4036   0.9790   0.9071 0.1411 0.2355
+    0.3972  1.6383 1.5866  30.5962  31.6291   7796   9084    7669     127 85.8212   0.9724   0.9538 0.1736 0.2299
+    0.4219  1.5866 1.5396  26.3817  28.4041   8015   9428    7851     164 85.0127   0.9624   0.9224 0.2173 0.2731
+    0.4466  1.5396 1.4964  22.2868  24.6408   8190   9686    8022     168 84.5550   0.9450   0.8840 0.2867 0.3522
+    0.4712  1.4964 1.4567  18.8939  21.4080   8330   9921    8170     160 83.9633   0.9042   0.8151 0.3544 0.4223
+    0.4959  1.4567 1.4200  15.9238  18.9900   6783  10221    6644     139 66.3634   0.8661   0.7928 0.4209 0.4764
+$$
+
+= ADP analysis =
+(zero-occupancy atoms are ignored)
+            min    Q1   med    Q3   max
+Chain A    12.4  17.8  20.6  24.9  78.7
+Chain B    13.2  20.0  23.3  28.1  93.1
+All        12.4  18.8  22.0  26.7  93.1
+
+Refinement statistics saved: 8G39_a_nofprime_stats.json
+
+
+====== CYCLE  9 ======
+
+ weight = 4.5222e+00
+ geom_x = 24655.426181386003
+ geom_a = 33656.621853281504
+ geom_q = 0
+ geom_c = 0.0
+ ll= 898327.766832967
+blur for deriv= 15.39
+f0= 4.1208e+06
+using cgsolve in c++, ic=False
+diag(geom) min= 0.000000 max= 37715.506050
+diag(data) min= 0.000000 max= 107119.411223
+diag(all) min= 0.008150 max= 485129.123238
+Trying gamma equal 0.000000
+Convergence reached after 79 iterations with no gamma cycles
+min(dx) = -0.30121807213352486
+max(dx) = 0.3951051763370535
+mean(dx)= 2.6516891512405536e-05
+cc_prev_dx = -0.21410190923433642
+min(dB) = -490.50220764952024
+max(dB) = 147.70953164316822
+mean(dB)= 0.05460744150350936
+cc_prev_dB = -0.44233888843580077
+Subtracting common anisotropic component from model: B= <gemmi.SMat33f(-0.0514046, 0.482158, -0.430754, -0.0772707, 0.0654836, 0.00783101)>
+Calculating Fc with xray scattering factors..
+ Setting blur= 15.64 in density calculation (unblurred later)
+ done. Fc calculation time: 2.0 s
+vdws = 122769
+atoms = 12442
+pairs = 158350
+ geom_x = 24438.5175330043
+ geom_a = 33864.147887365216
+ geom_q = 0
+ geom_c = 0.0
+ ll= 900827.1372802146
+f1, 0= 4.1321e+06
+min(dx) = -0.15060903606676243
+max(dx) = 0.19755258816852675
+mean(dx)= 1.3258445756202768e-05
+cc_prev_dx = -0.21410190923433642
+min(dB) = -245.25110382476012
+max(dB) = 73.85476582158411
+mean(dB)= 0.02730372075175468
+cc_prev_dB = -0.44233888843580077
+Subtracting common anisotropic component from model: B= <gemmi.SMat33f(-0.0226884, 0.237634, -0.214946, -0.0387919, 0.0330255, 0.00422244)>
+Calculating Fc with xray scattering factors..
+ Setting blur= 14.44 in density calculation (unblurred later)
+ done. Fc calculation time: 2.0 s
+vdws = 122753
+atoms = 12442
+pairs = 158334
+ geom_x = 24475.41298465719
+ geom_a = 33518.61550034025
+ geom_q = 0
+ geom_c = 0.0
+ ll= 897224.2503696029
+f1, 1= 4.1155e+06
+                          N restraints  r.m.s.d.  r.m.s.Z  Mn(sigma)
+Bond distances, non H             6017     0.013    1.004      0.012
+Bond distances, H                 5923     0.001    0.051      0.016
+Bond angles, non H                8170     2.014    1.097      1.826
+Bond angles, H                   13754     0.703    0.395      1.751
+Torsion angles, period 1           787     6.581    1.316      5.000
+Torsion angles, period 2           125     4.895    0.979      5.000
+Torsion angles, period 3          1627     9.660    0.966     10.000
+Torsion angles, period 6           286    15.339    1.534     10.000
+Chiral centres                     960     0.099    0.769      0.128
+Planar groups                     8018     0.010    0.497      0.020
+VDW nonbonded                     9671     0.208    1.041      0.200
+VDW torsion                      10582     0.229    1.145      0.200
+VDW hbond                          565     0.119    0.597      0.200
+VDW nonbonded, symmetry             78     0.228    1.140      0.200
+VDW hbond, symmetry                 17     0.204    1.020      0.200
+B values (bond)                   6017     7.896    1.850      3.890
+B values (angle)                  8149    10.162    1.266      7.003
+B values (others)                26777    15.463    0.310     45.650
+
+Calculating solvent contribution..
+Scaling Fc to Fo with bulk solvent contribution
+ time: 0.629 sec
+ k_ov= 9.99e-01 B_iso= 7.22e-02 B_aniso= <gemmi.SMat33d(3.32677, 6.54789, -9.87466, -3.65644, 2.25314, -0.0543078)>
+ k_sol= 4.34e-01 B_sol= 4.05e+01
+ CC(F/SIGF>0) = 0.9781
+ R(F/SIGF>0)  = 0.1476
+ Applying overall B to model: 0.07
+Estimating sigma-A parameters from amplitudes using test reflections
+Refined estimates:
+        d_max     d_min  n_ref        D0        D1             S  Mn(|D0*FC0|)  Mn(|D1*FCbulk|)     FOM_a  FOM_c
+0   19.901383  5.924310     53  0.857123  0.857123  14548.813951    346.648050       182.003072  0.865319    NaN
+1    5.924310  4.285127     53  0.904016  0.904016   6618.654885    309.470916        55.287021  0.902596    NaN
+2    4.285127  3.526144     70  0.984881  0.984881   7617.764349    288.437008        28.847490  0.914601    NaN
+3    3.526144  3.065785     90  1.033926  1.033926   6799.770954    227.645108        18.010091  0.897912    NaN
+4    3.065785  2.748652     96  0.976031  0.976031   2203.518994    161.262620         9.956512  0.886153    NaN
+5    2.748652  2.513163    109  0.993275  0.993275   1698.167886    133.947529         6.289635  0.899343    NaN
+6    2.513163  2.329391    119  1.028201  1.028201    833.183042    118.735025         4.086265  0.910586    NaN
+7    2.329391  2.180814    106  1.029606  1.029606    965.506011    103.898963         2.684932  0.915206    NaN
+8    2.180814  2.057464    145  1.073906  1.073906    663.980606     91.371805         1.908301  0.911795    NaN
+9    2.057464  1.952926    144  1.070109  1.070109    611.354071     74.067534         1.346693  0.896711    NaN
+10   1.952926  1.862857    145  1.012936  1.012936    381.671810     57.260613         0.908849  0.884947    NaN
+11   1.862857  1.784202    141  1.022325  1.022325    242.395176     47.319878         0.654363  0.879478    NaN
+12   1.784202  1.714736    158  0.935000  0.935000    180.402869     36.721063         0.426496  0.885425    NaN
+13   1.714736  1.652799    156  0.925633  0.925633    126.044895     30.190016         0.307470  0.879934    NaN
+14   1.652799  1.597123    155  0.860538  0.860538    115.256849     24.772663         0.205876  0.878324    NaN
+15   1.597123  1.546719    162  0.793107  0.793107     66.098023     20.231062         0.138814  0.872950    NaN
+16   1.546719  1.500804    180  0.769593  0.769593     84.909390     17.033481         0.099095  0.847915    NaN
+17   1.500804  1.458750    170  0.660118  0.660118     57.641309     12.637268         0.062018  0.806359    NaN
+18   1.458750  1.420044    144  0.645244  0.645244     78.304232     10.659878         0.044488  0.747925    NaN
+time: 0.5 sec
+Rwork = 0.1467 Rfree = 0.1925
+CCFworkavg = 0.9595 CCFfreeavg = 0.9166
+WARNING: -LL has increased after ML parameter optimization:898135.8309120631 to 898519.4427949873
+$TABLE: Data stats in cycle 9 :
+$GRAPHS
+: Mean I/F vs. Resolution :A:1,4,5:
+: R :A:1,13,14:
+: CC :A:1,11,12:
+: Data completeness :A:1,10:
+$$
+ 1/resol^2   d_max  d_min   Mn(Fo)   Mn(Fc)  n_obs  n_all  n_work  n_free    Cmpl  CCFwork  CCFfree  Rwork  Rfree
+$$
+$$
+    0.0272 19.9014 6.0641 273.9561 299.8685   1699   1732    1652      47 98.0947   0.9324   0.8738 0.1900 0.2429
+    0.0519  6.0641 4.3911 289.1007 321.4158   2833   2902    2781      52 97.6223   0.9539   0.9388 0.1599 0.1743
+    0.0765  4.3911 3.6148 299.1760 302.4420   3591   3707    3524      67 96.8708   0.9531   0.9436 0.1356 0.1516
+    0.1012  3.6148 3.1435 245.4627 233.1527   4235   4391    4153      82 96.4473   0.9512   0.9329 0.1428 0.1864
+    0.1259  3.1435 2.8186 179.6320 175.2637   4730   4940    4637      93 95.7490   0.9568   0.9160 0.1358 0.1854
+    0.1505  2.8186 2.5774 146.7254 144.3482   5203   5471    5108      95 95.1014   0.9655   0.9298 0.1246 0.1783
+    0.1752  2.5774 2.3890 128.1980 122.6621   5602   5929    5494     108 94.4847   0.9746   0.9529 0.1111 0.1506
+    0.1999  2.3890 2.2368 118.4596 110.2604   5977   6399    5874     103 93.4052   0.9774   0.9368 0.1147 0.1539
+    0.2245  2.2368 2.1103 105.6549  94.9997   6190   6687    6062     128 92.5677   0.9777   0.9556 0.1285 0.1665
+    0.2492  2.1103 2.0032  91.1367  80.9228   6564   7184    6429     135 91.3697   0.9784   0.9588 0.1396 0.1838
+    0.2739  2.0032 1.9108  73.7225  66.6271   6770   7500    6631     139 90.2667   0.9779   0.9583 0.1353 0.1696
+    0.2986  1.9108 1.8302  60.6271  56.1681   7019   7839    6875     144 89.5395   0.9791   0.9354 0.1262 0.1761
+    0.3232  1.8302 1.7589  49.9161  47.1942   7213   8195    7079     134 88.0171   0.9820   0.9570 0.1197 0.1728
+    0.3479  1.7589 1.6954  42.2384  40.9618   7459   8511    7308     151 87.6395   0.9815   0.9212 0.1223 0.2223
+    0.3726  1.6954 1.6383  35.4218  35.3064   7664   8870    7504     160 86.4036   0.9793   0.9069 0.1402 0.2384
+    0.3972  1.6383 1.5866  30.6198  31.6392   7796   9084    7669     127 85.8212   0.9723   0.9524 0.1726 0.2354
+    0.4219  1.5866 1.5396  26.4020  28.4369   8015   9428    7851     164 85.0127   0.9626   0.9244 0.2178 0.2693
+    0.4466  1.5396 1.4964  22.3040  24.6941   8190   9686    8022     168 84.5550   0.9456   0.8777 0.2873 0.3532
+    0.4712  1.4964 1.4567  18.9085  21.4240   8330   9921    8170     160 83.9633   0.9049   0.8239 0.3538 0.4175
+    0.4959  1.4567 1.4200  15.9361  18.9943   6783  10221    6644     139 66.3634   0.8675   0.7893 0.4187 0.4881
+$$
+
+= ADP analysis =
+(zero-occupancy atoms are ignored)
+            min    Q1   med    Q3   max
+Chain A    12.4  17.8  20.6  24.9  78.5
+Chain B    13.2  20.0  23.3  28.1  93.2
+All        12.4  18.8  22.0  26.7  93.2
+
+Refinement statistics saved: 8G39_a_nofprime_stats.json
+
+
+====== CYCLE 10 ======
+
+ weight = 4.5222e+00
+ geom_x = 24475.41298465719
+ geom_a = 33300.248909972026
+ geom_q = 0
+ geom_c = 0.0
+ ll= 898519.4427949873
+blur for deriv= 14.37
+f0= 4.1211e+06
+using cgsolve in c++, ic=False
+diag(geom) min= 0.000000 max= 37706.100209
+diag(data) min= 0.000000 max= 106403.341544
+diag(all) min= 0.008135 max= 481890.983721
+Trying gamma equal 0.000000
+Convergence reached after 75 iterations with no gamma cycles
+min(dx) = -0.45151696072570946
+max(dx) = 0.29216981773609857
+mean(dx)= -7.090989937328595e-05
+cc_prev_dx = -0.5738606282574663
+min(dB) = -478.9891060361016
+max(dB) = 95.56131938469953
+mean(dB)= 0.09015843533822236
+cc_prev_dB = -0.21015530135581761
+Subtracting common anisotropic component from model: B= <gemmi.SMat33f(-0.0816994, 0.497609, -0.41591, -0.0827998, 0.0471499, -0.00499113)>
+Calculating Fc with xray scattering factors..
+ Setting blur= 15.55 in density calculation (unblurred later)
+ done. Fc calculation time: 2.0 s
+vdws = 122757
+atoms = 12442
+pairs = 158337
+ geom_x = 24342.081670882268
+ geom_a = 33635.00624221506
+ geom_q = 0
+ geom_c = 0.0
+ ll= 900230.1032973259
+f1, 0= 4.1290e+06
+min(dx) = -0.22575848036285473
+max(dx) = 0.14608490886804928
+mean(dx)= -3.5454949686642975e-05
+cc_prev_dx = -0.5738606282574663
+min(dB) = -239.4945530180508
+max(dB) = 47.780659692349765
+mean(dB)= 0.04507921766911118
+cc_prev_dB = -0.21015530135581761
+Subtracting common anisotropic component from model: B= <gemmi.SMat33f(-0.0391639, 0.248253, -0.209089, -0.0416707, 0.0234589, -0.00239001)>
+Calculating Fc with xray scattering factors..
+ Setting blur= 12.69 in density calculation (unblurred later)
+ done. Fc calculation time: 2.0 s
+vdws = 122755
+atoms = 12442
+pairs = 158335
+ geom_x = 24354.979103032078
+ geom_a = 33275.039815317796
+ geom_q = 0
+ geom_c = 0.0
+ ll= 897487.4692205294
+f1, 1= 4.1163e+06
+ *** Bond angles outliers (Z >= 5) ***
+
+      atom1        atom2       atom3   value   ideal  sigma     z
+A/ASP 125/N A/ASP 125/CA A/ASP 125/C 116.912 109.258  1.500 5.102
+
+ *** Torsion angles outliers (Z >= 5) ***
+
+label        atom1        atom2        atom3        atom4    value   ideal  sigma  per     z
+ chi4 B/LYS 188/CG B/LYS 188/CD B/LYS 188/CE B/LYS 188/NZ -123.897 180.000 10.000    3 5.610
+
+                          N restraints  r.m.s.d.  r.m.s.Z  Mn(sigma)
+Bond distances, non H             6017     0.013    0.993      0.012
+Bond distances, H                 5923     0.001    0.051      0.016
+Bond angles, non H                8170     2.011    1.095      1.826
+Bond angles, H                   13754     0.702    0.394      1.751
+Torsion angles, period 1           787     6.578    1.316      5.000
+Torsion angles, period 2           125     4.910    0.982      5.000
+Torsion angles, period 3          1627     9.647    0.965     10.000
+Torsion angles, period 6           286    15.340    1.534     10.000
+Chiral centres                     960     0.098    0.765      0.128
+Planar groups                     8018     0.010    0.494      0.020
+VDW nonbonded                     9672     0.208    1.040      0.200
+VDW torsion                      10578     0.229    1.145      0.200
+VDW hbond                          567     0.118    0.591      0.200
+VDW nonbonded, symmetry             78     0.228    1.141      0.200
+VDW hbond, symmetry                 17     0.201    1.006      0.200
+B values (bond)                   6017     7.828    1.842      3.888
+B values (angle)                  8149    10.088    1.262      7.001
+B values (others)                26782    15.446    0.309     45.639
+
+Calculating solvent contribution..
+Scaling Fc to Fo with bulk solvent contribution
+ time: 0.625 sec
+ k_ov= 1.00e+00 B_iso= 9.19e-02 B_aniso= <gemmi.SMat33d(3.34849, 6.52979, -9.87828, -3.65251, 2.26037, -0.0545838)>
+ k_sol= 4.35e-01 B_sol= 4.06e+01
+ CC(F/SIGF>0) = 0.9781
+ R(F/SIGF>0)  = 0.1476
+ Applying overall B to model: 0.09
+Estimating sigma-A parameters from amplitudes using test reflections
+Refined estimates:
+        d_max     d_min  n_ref        D0        D1             S  Mn(|D0*FC0|)  Mn(|D1*FCbulk|)     FOM_a  FOM_c
+0   19.901383  5.924310     53  0.856389  0.856389  14611.616915    346.283287       182.047082  0.864907    NaN
+1    5.924310  4.285127     53  0.905029  0.905029   6653.383445    309.763608        55.360662  0.902539    NaN
+2    4.285127  3.526144     70  0.986966  0.986966   7548.334937    289.056052        28.911154  0.914855    NaN
+3    3.526144  3.065785     90  1.033900  1.033900   6792.373863    227.542846        18.014348  0.898029    NaN
+4    3.065785  2.748652     96  0.974292  0.974292   2209.719563    160.935893         9.933586  0.886201    NaN
+5    2.748652  2.513163    109  0.991605  0.991605   1691.446723    133.747267         6.269303  0.899480    NaN
+6    2.513163  2.329391    119  1.025822  1.025822    829.534200    118.449628         4.057532  0.910365    NaN
+7    2.329391  2.180814    106  1.033796  1.033796    969.324022    104.286324         2.682236  0.915288    NaN
+8    2.180814  2.057464    145  1.076585  1.076585    666.376111     91.542293         1.903932  0.911196    NaN
+9    2.057464  1.952926    144  1.071349  1.071349    627.466608     74.132710         1.340267  0.895551    NaN
+10   1.952926  1.862857    145  1.012399  1.012399    384.996110     57.205694         0.900525  0.883323    NaN
+11   1.862857  1.784202    141  1.023248  1.023248    244.561355     47.332260         0.649528  0.877717    NaN
+12   1.784202  1.714736    158  0.932686  0.932686    190.033948     36.603560         0.421016  0.882998    NaN
+13   1.714736  1.652799    156  0.928828  0.928828    127.553895     30.278286         0.304759  0.877081    NaN
+14   1.652799  1.597123    155  0.861734  0.861734    119.215340     24.821706         0.203317  0.875955    NaN
+15   1.597123  1.546719    162  0.793022  0.793022     67.070730     20.247590         0.136889  0.871194    NaN
+16   1.546719  1.500804    180  0.766880  0.766880     85.440596     16.962206         0.097284  0.845552    NaN
+17   1.500804  1.458750    170  0.657811  0.657811     58.713568     12.599866         0.060705  0.804517    NaN
+18   1.458750  1.420044    144  0.645794  0.645794     78.829538     10.661757         0.043779  0.746006    NaN
+time: 0.4 sec
+Rwork = 0.1467 Rfree = 0.1929
+CCFworkavg = 0.9595 CCFfreeavg = 0.9157
+WARNING: -LL has increased after ML parameter optimization:898391.9330679309 to 898991.3774732591
+$TABLE: Data stats in cycle 10 :
+$GRAPHS
+: Mean I/F vs. Resolution :A:1,4,5:
+: R :A:1,13,14:
+: CC :A:1,11,12:
+: Data completeness :A:1,10:
+$$
+ 1/resol^2   d_max  d_min   Mn(Fo)   Mn(Fc)  n_obs  n_all  n_work  n_free    Cmpl  CCFwork  CCFfree  Rwork  Rfree
+$$
+$$
+    0.0272 19.9014 6.0641 273.9483 299.7023   1699   1732    1652      47 98.0947   0.9324   0.8719 0.1896 0.2433
+    0.0519  6.0641 4.3911 289.0925 321.3954   2833   2902    2781      52 97.6223   0.9538   0.9382 0.1601 0.1745
+    0.0765  4.3911 3.6148 299.1674 302.4313   3591   3707    3524      67 96.8708   0.9530   0.9441 0.1357 0.1514
+    0.1012  3.6148 3.1435 245.4557 233.0516   4235   4391    4153      82 96.4473   0.9513   0.9329 0.1427 0.1870
+    0.1259  3.1435 2.8186 179.6269 175.2010   4730   4940    4637      93 95.7490   0.9565   0.9161 0.1361 0.1840
+    0.1505  2.8186 2.5774 146.7212 144.3821   5203   5471    5108      95 95.1014   0.9656   0.9306 0.1242 0.1779
+    0.1752  2.5774 2.3890 128.1943 122.6356   5602   5929    5494     108 94.4847   0.9745   0.9543 0.1113 0.1498
+    0.1999  2.3890 2.2368 118.4562 110.2765   5977   6399    5874     103 93.4052   0.9774   0.9351 0.1150 0.1561
+    0.2245  2.2368 2.1103 105.6519  94.9059   6190   6687    6062     128 92.5677   0.9776   0.9565 0.1291 0.1656
+    0.2492  2.1103 2.0032  91.1341  80.9177   6564   7184    6429     135 91.3697   0.9784   0.9586 0.1396 0.1845
+    0.2739  2.0032 1.9108  73.7203  66.5849   6770   7500    6631     139 90.2667   0.9778   0.9565 0.1354 0.1710
+    0.2986  1.9108 1.8302  60.6254  56.1665   7019   7839    6875     144 89.5395   0.9792   0.9375 0.1258 0.1742
+    0.3232  1.8302 1.7589  49.9146  47.1249   7213   8195    7079     134 88.0171   0.9819   0.9570 0.1202 0.1726
+    0.3479  1.7589 1.6954  42.2372  40.9418   7459   8511    7308     151 87.6395   0.9819   0.9166 0.1210 0.2308
+    0.3726  1.6954 1.6383  35.4208  35.3125   7664   8870    7504     160 86.4036   0.9794   0.9055 0.1399 0.2401
+    0.3972  1.6383 1.5866  30.6189  31.6475   7796   9084    7669     127 85.8212   0.9724   0.9517 0.1731 0.2373
+    0.4219  1.5866 1.5396  26.4012  28.4449   8015   9428    7851     164 85.0127   0.9625   0.9198 0.2176 0.2732
+    0.4466  1.5396 1.4964  22.3034  24.6825   8190   9686    8022     168 84.5550   0.9459   0.8808 0.2870 0.3542
+    0.4712  1.4964 1.4567  18.9079  21.4249   8330   9921    8170     160 83.9633   0.9045   0.8187 0.3536 0.4234
+    0.4959  1.4567 1.4200  15.9357  18.9893   6783  10221    6644     139 66.3634   0.8673   0.7872 0.4183 0.4769
+$$
+
+= ADP analysis =
+(zero-occupancy atoms are ignored)
+            min    Q1   med    Q3   max
+Chain A    12.5  17.8  20.7  24.9  78.1
+Chain B    13.2  20.0  23.3  28.1  93.1
+All        12.5  18.8  22.0  26.7  93.1
+
+Refinement statistics saved: 8G39_a_nofprime_stats.json
+
+$TABLE: stats vs cycle :
+$GRAPHS
+: R :A:1,5,4:
+: CC :A:1,3,2:
+: FOM :A:1,6:
+: -LL :A:1,7:
+: Geometry :A:1,8,10:
+: Geometry Z :A:1,11,9:
+$$
+ Ncyc  CCFworkavg  CCFfreeavg  Rwork  Rfree    FOM         -LL  rmsBOND  zBOND  rmsANGL  zANGL
+$$
+$$
+    0      0.9583      0.9483 0.1479 0.1606 0.9185 883589.2072   0.0198 1.7234   2.0208 1.1588
+    1      0.9579      0.9326 0.1472 0.1757 0.8986 888905.4485   0.0179 1.4558   2.1543 1.1965
+    2      0.9572      0.9280 0.1488 0.1816 0.8922 893769.5601   0.0155 1.2346   2.1066 1.1638
+    3      0.9593      0.9262 0.1468 0.1830 0.8887 891952.3475   0.0149 1.1846   2.0868 1.1501
+    4      0.9583      0.9213 0.1476 0.1869 0.8824 896381.3698   0.0140 1.1119   2.0656 1.1339
+    5      0.9593      0.9219 0.1469 0.1883 0.8812 895599.6559   0.0138 1.0871   2.0542 1.1254
+    6      0.9598      0.9206 0.1461 0.1890 0.8802 894934.4024   0.0134 1.0595   2.0411 1.1171
+    7      0.9599      0.9195 0.1460 0.1896 0.8786 895727.7182   0.0133 1.0433   2.0339 1.1119
+    8      0.9593      0.9171 0.1468 0.1918 0.8741 898327.7668   0.0130 1.0174   2.0247 1.1038
+    9      0.9595      0.9166 0.1467 0.1925 0.8740 898519.4428   0.0128 1.0038   2.0137 1.0972
+   10      0.9595      0.9157 0.1467 0.1929 0.8727 898991.3775   0.0127 0.9928   2.0112 1.0946
+$$
+
+Writing mmCIF file: 8G39_a_nofprime.mmcif
+Writing PDB file: 8G39_a_nofprime.pdb
+Writing MTZ file: 8G39_a_nofprime.mtz
+
+# Finished on 2026-12-15 01:20:45.574370
+
+.9375 0.1258 0.1742
+    0.3232  1.8302 1.7589  49.9146  47.1249   7213   8195    7079     134 88.0171   0.9819   0.9570 0.1202 0.1726
+    0.3479  1.7589 1.6954  42.2372  40.9418   7459   8511    7308     151 87.6395   0.9819   0.9166 0.1210 0.2308
+    0.3726  1.6954 1.6383  35.4208  35.3125   7664   8870    7504     160 86.4036   0.9794   0.9055 0.1399 0.2401
+    0.3972  1.6383 1.5866  30.6189  31.6475   7796   9084    7669     127 85.8212   0.9724   0.9517 0.1731 0.2373
+    0.4219  1.5866 1.5396  26.4012  28.4449   8015   9428    7851     164 85.0127   0.9625   0.9198 0.2176 0.2732
+    0.4466  1.5396 1.4964  22.3034  24.6825   8190   9686    8022     168 84.5550   0.9459   0.8808 0.2870 0.3542
+    0.4712  1.4964 1.4567  18.9079  21.4249   8330   9921    8170     160 83.9633   0.9045   0.8187 0.3536 0.4234
+    0.4959  1.4567 1.4200  15.9357  18.9893   6783  10221    6644     139 66.3634   0.8673   0.7872 0.4183 0.4769
+$$
+
+= ADP analysis =
+(zero-occupancy atoms are ignored)
+            min    Q1   med    Q3   max
+Chain A    12.5  17.8  20.7  24.9  78.1
+Chain B    13.2  20.0  23.3  28.1  93.1
+All        12.5  18.8  22.0  26.7  93.1
+
+Refinement statistics saved: 8G39_a_nofprime_stats.json
+
+$TABLE: stats vs cycle :
+$GRAPHS
+: R :A:1,5,4:
+: CC :A:1,3,2:
+: FOM :A:1,6:
+: -LL :A:1,7:
+: Geometry :A:1,8,10:
+: Geometry Z :A:1,11,9:
+$$
+ Ncyc  CCFworkavg  CCFfreeavg  Rwork  Rfree    FOM         -LL  rmsBOND  zBOND  rmsANGL  zANGL
+$$
+$$
+    0      0.9583      0.9483 0.1479 0.1606 0.9185 883589.2072   0.0198 1.7234   2.0208 1.1588
+    1      0.9579      0.9326 0.1472 0.1757 0.8986 888905.4485   0.0179 1.4558   2.1543 1.1965
+    2      0.9572      0.9280 0.1488 0.1816 0.8922 893769.5601   0.0155 1.2346   2.1066 1.1638
+    3      0.9593      0.9262 0.1468 0.1830 0.8887 891952.3475   0.0149 1.1846   2.0868 1.1501
+    4      0.9583      0.9213 0.1476 0.1869 0.8824 896381.3698   0.0140 1.1119   2.0656 1.1339
+    5      0.9593      0.9219 0.1469 0.1883 0.8812 895599.6559   0.0138 1.0871   2.0542 1.1254
+    6      0.9598      0.9206 0.1461 0.1890 0.8802 894934.4024   0.0134 1.0595   2.0411 1.1171
+    7      0.9599      0.9195 0.1460 0.1896 0.8786 895727.7182   0.0133 1.0433   2.0339 1.1119
+    8      0.9593      0.9171 0.1468 0.1918 0.8741 898327.7668   0.0130 1.0174   2.0247 1.1038
+    9      0.9595      0.9166 0.1467 0.1925 0.8740 898519.4428   0.0128 1.0038   2.0137 1.0972
+   10      0.9595      0.9157 0.1467 0.1929 0.8727 898991.3775   0.0127 0.9928   2.0112 1.0946
+$$
+
+Writing mmCIF file: 8G39_a_nofprime.mmcif
+Writing PDB file: 8G39_a_nofprime.pdb
+Writing MTZ file: 8G39_a_nofprime.mtz
+
+# Finished on 2026-12-15 01:20:45.574370
+
