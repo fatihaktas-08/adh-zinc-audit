@@ -2,13 +2,13 @@
 
 Archive package for the manuscript:
 
-> Aktaş, F. *Catalytic zinc geometry in alcohol dehydrogenase tracks the fourth ligand.* Submitted to *Protein Science* (manuscript v13; archive version 1.2).
+> Aktaş, F. *Catalytic zinc geometry in alcohol dehydrogenase tracks the fourth ligand.* Submitted to *Protein Science* (manuscript v14; archive version 1.3).
 
 Author: Fatih Aktaş (Department of Environmental Engineering, Düzce University, Türkiye; fatihaktas@duzce.edu.tr; ORCID 0000-0002-2031-298X).
 
 ## Purpose
 
-This package holds the scripts, 12 November 2026 mmCIF coordinate snapshot (117 X-ray PDB entries with SHA-256 checksums), intermediate JSON/CSV results, Polder omit-map outputs, PDB-REDO comparison tables, and figure scripts that reproduce Tables I–IV, Figures 1–3, and Supplementary Tables S1–S31 / Figures S1–S3 of the manuscript.
+This package holds the scripts, 12 November 2026 mmCIF coordinate snapshot (117 X-ray PDB entries with SHA-256 checksums), intermediate JSON/CSV results, Polder omit-map outputs, PDB-REDO comparison tables, and figure scripts that reproduce Tables 1–4, Figures 1–3, and Supporting Information Tables S1–S44 / Figures S1–S3 of the manuscript.
 
 ## Submission figures
 
@@ -21,8 +21,8 @@ Running these three scripts produces `Figure1.{tiff,pdf}`, `Figure2.{tiff,pdf}`,
 ```
 ZENODO_PAKET/
   README.md                 this file
-  LICENSE.txt               MIT licence for code
-  LICENSE_DATA.txt          CC BY 4.0 licence notice for data and documentation
+  LICENSE.txt               MIT license for code
+  LICENSE_DATA.txt          CC BY 4.0 license notice for data and documentation
   CITATION.cff              machine-readable citation metadata (CFF 1.2.0)
   ZENODO_METADATA.md        draft Zenodo deposit metadata
   code/
@@ -42,10 +42,6 @@ ZENODO_PAKET/
     pdbredo/                A2 PDB-REDO outputs (79 paired entries)
     independent_validation/ G21 independent re-measurement of selected sites
     reproducibility_floor/  isomorphous-pair geometry differences (pair_geometry_donors.csv, B2_MDR_Zn_xray_entries.csv)
-    supplementary_v11/      added in version 1.2
-      duplicate_entry_screen/       PDBx/mmCIF metadata screen of matched pairs for duplicate data (Tables S39-S40)
-      H51Q_fprime_rerefinement/     Servalcat re-refinement of 8G41/8G39 with zinc f'/f'' and refined Zn occupancy (Table S41)
-      Table_S39a/S39b/S40/S41a/S41b.csv  values of Supplementary Tables S39-S41
   figures/                  legacy v2 figure files, FigS2.png, FigS3_A2_fig_scatter.png
 ```
 
@@ -57,7 +53,7 @@ ZENODO_PAKET/
    conda activate adh_zn
    pip install -r code/requirements.txt
    ```
-2. **Core archive tables (Tables I–IV, CSVs):**
+2. **Core archive tables (Tables 1–4, CSVs):**
    Unpack `data/core_archive/ADH_Zinc_Audit_v1.1.zip`, symlink or copy `ADH_Zinc_Audit/data/` to `ADH_Zinc_Audit/archive/data/`, verify SHA-256 checksums against `ADH_Zinc_Audit/archive/coordinate_manifest.csv` (117/117 mmCIF files), and run:
    ```bash
    python ADH_Zinc_Audit/archive/archive.py
@@ -122,7 +118,7 @@ See `code/requirements.txt`:
 - `gemmi==0.7.5`, `numpy>=2.0.0`, `scipy>=1.14.0`, `pandas>=2.2.0`, `statsmodels>=0.14.0`, `matplotlib>=3.9.0`, `pillow>=10.0.0`
 - Optional (conda-forge): `cctbx-base==2025.11` (Polder maps), `servalcat==0.4.142` (common-protocol re-refinement)
 
-## Licence
+## License
 
 - **Code:** MIT License (`LICENSE.txt`).
 - **Data, tables, figures, and documentation:** Creative Commons Attribution 4.0 International (`LICENSE_DATA.txt`, CC BY 4.0).
@@ -130,4 +126,10 @@ See `code/requirements.txt`:
 
 ## Citation
 
-See `CITATION.cff`. Please cite both the companion *Protein Science* article and this Zenodo deposit (https://doi.org/10.5281/zenodo.25213859).
+See `CITATION.cff`. Please cite both the companion *Protein Science* article and this Zenodo deposit (https://doi.org/10.5281/zenodo.25305955).
+
+## Version history
+
+- 1.1 (14 December 2026): first public version (manuscript v6).
+- 1.2 (15 December 2026): `data/supplementary_v11/` added (duplicate-entry screen, f′ re-refinement of the H51Q pair; Tables S39–S41).
+- 1.3 (December 2026): `data/supplementary_v14/` added (round-4 scripts and outputs for Tables S32–S38; full mixed model, Zn–donor distances by class and refinement-program check for Tables S42–S44; site-precision table of Table S34; duplicate-screen results of Table S39 under English names). Files of other, unpublished studies were removed from `data/supplementary_v11/duplicate_entry_screen/`. Matches manuscript v14 and Supporting Information v8. DOI: https://doi.org/10.5281/zenodo.25305955
