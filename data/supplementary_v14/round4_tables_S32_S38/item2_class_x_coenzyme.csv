@@ -1,0 +1,17 @@
+donor_class,coenzyme_group,n_entries,n_constructs,entry_median_diff,construct_median_diff,pdbs
+Alcohol,NAD/NAJ,42,17,1.03,0.98,"1A71,1AXE,1MG0,1QV6,1QV7,3OQ6,4DWV,4DXH,4NFH,4NFS,4NG5,5CDG,5CDS,5CDT,5KCP,5KCZ,5KJ1,5KJ6,5KJC,5KJE,5KJF,6O91,6OA7,6OWM,6OWP,7UA6,7UC9,7UCA,7UCU,7UDD,7UDE,7UDR,7UEC,7UEE,7UEF,7UEI,7UEJ,7UHV,7UHW,7UHX,8G2L,8G4V"
+Alcohol,NAI,3,1,4.02,4.02,"6XT2,7JQA,7K35"
+Alcohol,ADP-ribose/other,0,0,,,
+Alcohol,apo,0,0,,,
+Amide,NAD/NAJ,4,3,6.7,6.7,"1U3U,1U3V,1U3W,2JHG"
+Amide,NAI,14,12,5.96,5.96,"1P1R,5VL0,5VN1,7RM6,7UQ9,8E7U,8ECS,8ECT,8ECU,8EE3,8G39,9CM6,9CMQ,9NKK"
+Amide,ADP-ribose/other,0,0,,,
+Amide,apo,0,0,,,
+Water,NAD/NAJ,4,4,5.23,5.23,"1HET,1HT0,1JU9,1MGO"
+Water,NAI,2,2,4.43,4.43,"4XD2,8G41"
+Water,ADP-ribose/other,1,1,7.6,7.6,5VKR
+Water,apo,1,1,6.25,6.25,1YE3
+Other,NAD/NAJ,8,4,3.91,2.9,"1BTO,1N8K,1N92,2OHX,3BTO,5CDU,8G2S,8G2X"
+Other,NAI,0,0,,,
+Other,ADP-ribose/other,0,0,,,
+Other,apo,1,1,3.29,3.29,6CXX

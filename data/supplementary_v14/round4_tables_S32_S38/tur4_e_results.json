@@ -1,0 +1,590 @@
+{
+  "item17": {
+    "total_archive_rows": 494,
+    "all_rows_res_le_2_0": 386,
+    "passing_4coord_all_cutoffs": 461,
+    "passing_all_filters_total": 374,
+    "paired_site_rows": 365,
+    "unpaired_site_rows": 9,
+    "paired_chains": 176,
+    "paired_entries": 80,
+    "rows_in_80_entries_all": 372,
+    "rows_in_80_entries_passing_filters": 365,
+    "rows_in_80_entries_with_rms": 366,
+    "unpaired_in_80": [],
+    "unpaired_outside_80": [
+      [
+        "5VJ5",
+        "A",
+        "structural",
+        ""
+      ],
+      [
+        "5VJ5",
+        "B",
+        "structural",
+        ""
+      ],
+      [
+        "5VJG",
+        "A",
+        "structural",
+        ""
+      ],
+      [
+        "7UTW",
+        "A",
+        "structural",
+        ""
+      ],
+      [
+        "7UTW",
+        "B",
+        "structural",
+        ""
+      ],
+      [
+        "8EIW",
+        "A",
+        "structural",
+        ""
+      ],
+      [
+        "8EIW",
+        "B",
+        "structural",
+        ""
+      ],
+      [
+        "9CQK",
+        "A",
+        "structural",
+        ""
+      ],
+      [
+        "9CQK",
+        "B",
+        "structural",
+        ""
+      ]
+    ]
+  },
+  "item18": {
+    "two_nonprot_donor_obs_count": 5,
+    "two_nonprot_donor_obs": [
+      [
+        "1HLD",
+        "A",
+        "",
+        "5",
+        "5",
+        "5",
+        "2.1",
+        [
+          "PFB:O1:2.036",
+          "BRB:O1:2.192"
+        ]
+      ],
+      [
+        "1HLD",
+        "B",
+        "",
+        "5",
+        "5",
+        "5",
+        "2.1",
+        [
+          "PFB:O1:2.054",
+          "BRB:O1:2.120"
+        ]
+      ],
+      [
+        "5VJ5",
+        "A",
+        "",
+        "4",
+        "5",
+        "5",
+        "1.9",
+        [
+          "PHN:N1:2.309",
+          "PHN:N10:2.404"
+        ]
+      ],
+      [
+        "5VJ5",
+        "B",
+        "",
+        "4",
+        "5",
+        "5",
+        "1.9",
+        [
+          "PHN:N1:2.233",
+          "PHN:N10:2.487"
+        ]
+      ],
+      [
+        "5VJG",
+        "A",
+        "",
+        "3",
+        "5",
+        "5",
+        "1.9",
+        [
+          "0BP:N1:2.476",
+          "0BP:N8:2.593"
+        ]
+      ]
+    ],
+    "in_stable_222_or_paired_80": "None of the 5 two-candidate (5-contact) observations enter the 222 stable 4-contact catalytic rows or donor classes (all have coordination_number=5 or relaxed=5); 1HLD has res=2.1 A (excluded from <=2.0 A paired 80) and its chain A/B catalytic sites have 4 contacts (stable), entering the 222-observation table only? Let's check below.",
+    "1HLD_in_tau_222": [],
+    "1HLD_in_paired_80": false,
+    "mixed_class_entries_all": [],
+    "mixed_class_entries_in_80": []
+  },
+  "item19": {
+    "unrestricted_n": 252,
+    "unrestricted_median": 4.836,
+    "unrestricted_min": 3.602,
+    "unrestricted_lt3": 0,
+    "compat_n": 252,
+    "compat_median": 4.836,
+    "compat_min": 3.602,
+    "compat_lt3": 0,
+    "affected_rows": [
+      [
+        "4NG5",
+        "A",
+        "A",
+        "",
+        5.37,
+        "B",
+        5.411,
+        "A"
+      ],
+      [
+        "4NG5",
+        "B",
+        "A",
+        "",
+        5.231,
+        "B",
+        5.484,
+        "A"
+      ]
+    ]
+  },
+  "item20": {
+    "status": "BLOCKED_NO_LOCAL_REDO_CIFS",
+    "note": "Local archive contains A2_entry_table.csv and A2_entry_medians.csv (79 of 80 entries; 2OHX HTTP 500), which store RMSD and donor classes only\u2014not PDB-REDO Rfree or Zn U_aniso. Because IDE-39 prohibits downloading new structures ('yeni yapi indirme yok'), Rfree-increase and isotropic-Zn counts cannot be computed from local files alone."
+  },
+  "item21": {
+    "n_unique_sequences": 41,
+    "pilot_len": 374,
+    "gemmi_scoring": {
+      "match": 1,
+      "mismatch": -1,
+      "gapo": -1,
+      "gape": -1
+    },
+    "sequences_with_gaps_n": 12,
+    "gap_details": [
+      {
+        "hash": "65a64f5d",
+        "len": 377,
+        "gap_pos_ref": [
+          0,
+          1,
+          2
+        ],
+        "gap_pos_seq": [],
+        "n_gaps": 3
+      },
+      {
+        "hash": "3f23fc27",
+        "len": 377,
+        "gap_pos_ref": [
+          0,
+          1,
+          2
+        ],
+        "gap_pos_seq": [],
+        "n_gaps": 3
+      },
+      {
+        "hash": "c539b3a9",
+        "len": 377,
+        "gap_pos_ref": [
+          0,
+          1,
+          2
+        ],
+        "gap_pos_seq": [],
+        "n_gaps": 3
+      },
+      {
+        "hash": "ec88f804",
+        "len": 377,
+        "gap_pos_ref": [
+          0,
+          1,
+          2
+        ],
+        "gap_pos_seq": [],
+        "n_gaps": 3
+      },
+      {
+        "hash": "f96435b3",
+        "len": 377,
+        "gap_pos_ref": [
+          0,
+          1,
+          2
+        ],
+        "gap_pos_seq": [],
+        "n_gaps": 3
+      },
+      {
+        "hash": "f5d439e8",
+        "len": 377,
+        "gap_pos_ref": [
+          0,
+          1,
+          2
+        ],
+        "gap_pos_seq": [],
+        "n_gaps": 3
+      },
+      {
+        "hash": "09ad6653",
+        "len": 377,
+        "gap_pos_ref": [
+          0,
+          1,
+          2
+        ],
+        "gap_pos_seq": [],
+        "n_gaps": 3
+      },
+      {
+        "hash": "9dae36ba",
+        "len": 377,
+        "gap_pos_ref": [
+          0,
+          1,
+          2
+        ],
+        "gap_pos_seq": [],
+        "n_gaps": 3
+      },
+      {
+        "hash": "7d649855",
+        "len": 377,
+        "gap_pos_ref": [
+          0,
+          1,
+          2
+        ],
+        "gap_pos_seq": [],
+        "n_gaps": 3
+      },
+      {
+        "hash": "112de12c",
+        "len": 377,
+        "gap_pos_ref": [
+          0,
+          1,
+          2
+        ],
+        "gap_pos_seq": [],
+        "n_gaps": 3
+      },
+      {
+        "hash": "c005b992",
+        "len": 377,
+        "gap_pos_ref": [
+          0,
+          1,
+          2
+        ],
+        "gap_pos_seq": [],
+        "n_gaps": 3
+      },
+      {
+        "hash": "eeb04990",
+        "len": 377,
+        "gap_pos_ref": [
+          0,
+          1,
+          2
+        ],
+        "gap_pos_seq": [],
+        "n_gaps": 3
+      }
+    ],
+    "hash_definition": "First 16 lowercase hex characters of SHA-256 of the one-letter entity full sequence (gemmi.one_letter_code(entity.full_sequence), from mmCIF _entity_poly_seq)",
+    "hash_100pct_verified": true
+  },
+  "item22": {
+    "deposited_7U9N_chainC": [
+      {
+        "chain": "C",
+        "zn_seqid": "401",
+        "zn_occ": 1.0,
+        "zn_b": 52.23,
+        "neighbors_3.5A": [
+          [
+            2.138,
+            "C",
+            "CXF",
+            "404",
+            "O9",
+            1.0,
+            50.01
+          ],
+          [
+            2.265,
+            "C",
+            "HIS",
+            "67",
+            "NE2",
+            1.0,
+            57.3
+          ],
+          [
+            2.27,
+            "C",
+            "CYS",
+            "174",
+            "SG",
+            1.0,
+            48.31
+          ],
+          [
+            2.335,
+            "C",
+            "CYS",
+            "46",
+            "SG",
+            1.0,
+            55.23
+          ],
+          [
+            2.898,
+            "C",
+            "CXF",
+            "404",
+            "C7",
+            1.0,
+            49.9
+          ],
+          [
+            3.127,
+            "C",
+            "HIS",
+            "67",
+            "CD2",
+            1.0,
+            50.49
+          ],
+          [
+            3.303,
+            "C",
+            "HIS",
+            "67",
+            "CE1",
+            1.0,
+            50.58
+          ],
+          [
+            3.33,
+            "C",
+            "NAI",
+            "403",
+            "C5N",
+            1.0,
+            36.42
+          ],
+          [
+            3.334,
+            "C",
+            "CYS",
+            "46",
+            "CB",
+            1.0,
+            56.54
+          ],
+          [
+            3.482,
+            "C",
+            "CYS",
+            "174",
+            "CB",
+            1.0,
+            42.53
+          ]
+        ]
+      },
+      {
+        "chain": "C",
+        "zn_seqid": "402",
+        "zn_occ": 1.0,
+        "zn_b": 46.54,
+        "neighbors_3.5A": [
+          [
+            2.018,
+            "C",
+            "HOH",
+            "503",
+            "O",
+            1.0,
+            53.81
+          ],
+          [
+            2.309,
+            "C",
+            "CYS",
+            "103",
+            "SG",
+            1.0,
+            44.75
+          ],
+          [
+            2.346,
+            "C",
+            "CYS",
+            "100",
+            "SG",
+            1.0,
+            48.16
+          ],
+          [
+            2.358,
+            "C",
+            "CYS",
+            "111",
+            "SG",
+            1.0,
+            45.11
+          ],
+          [
+            2.387,
+            "C",
+            "CYS",
+            "97",
+            "SG",
+            1.0,
+            45.36
+          ],
+          [
+            3.334,
+            "C",
+            "CYS",
+            "97",
+            "CB",
+            1.0,
+            46.14
+          ],
+          [
+            3.372,
+            "C",
+            "CYS",
+            "100",
+            "CB",
+            1.0,
+            52.29
+          ],
+          [
+            3.373,
+            "C",
+            "CYS",
+            "111",
+            "CB",
+            1.0,
+            44.66
+          ],
+          [
+            3.439,
+            "C",
+            "CYS",
+            "97",
+            "N",
+            1.0,
+            45.65
+          ]
+        ]
+      }
+    ],
+    "in_paired_80": false,
+    "pdbredo_status": "7U9N is not in the 80 paired entries (excluded because chain C structural Zn has a 5th water contact at relaxed/primary cutoff) and its PDB-REDO model is not in the local archive (no new downloads per IDE-39)."
+  },
+  "item23": {
+    "primary_80": {
+      "n_entries": 80,
+      "n_constructs": 33,
+      "entry_median": 2.95,
+      "construct_median": 3.07
+    },
+    "no_res_limit_98": {
+      "n_entries": 98,
+      "n_constructs": 38,
+      "entry_median": 3.17,
+      "construct_median": 3.31
+    },
+    "occ1_67": {
+      "n_entries": 67,
+      "n_constructs": 30,
+      "entry_median": 3.31,
+      "construct_median": 3.67
+    },
+    "noalt_67": {
+      "n_entries": 67,
+      "n_constructs": 30,
+      "entry_median": 3.31,
+      "construct_median": 3.67
+    },
+    "res_1.5": {
+      "n_entries": 59,
+      "n_constructs": 26,
+      "entry_median": 1.27,
+      "construct_median": 2.6
+    }
+  },
+  "item24": {
+    "s9c_seq_json": [
+      [
+        "12EV",
+        377,
+        "fc62363a",
+        0,
+        0,
+        "7RM6",
+        1,
+        "H51E"
+      ],
+      [
+        "12EW",
+        377,
+        "9d54d786",
+        0,
+        0,
+        "7UQ9",
+        1,
+        "T178S"
+      ],
+      [
+        "12IQ",
+        377,
+        "809e3ccb",
+        0,
+        0,
+        "7RM6",
+        1,
+        "T178S"
+      ]
+    ],
+    "note": "12EV, 12EW, 12IQ were 2026 PDB releases checked in s9c_seq.json; their .cif files are not in ADH_Zinc_Audit_v1.1.zip (117 pre-cutoff entries). Checking 7RM6 vs 7UQ9 sequences in archive_zinc_sites.csv to verify consistency of H51E / T178S."
+  }
+}

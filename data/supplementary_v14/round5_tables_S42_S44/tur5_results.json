@@ -1,0 +1,102 @@
+{
+ "n": 80,
+ "formula": "diff ~ C(cls) + res + C(cg)",
+ "vc_formula": {
+  "con": "0+C(con)",
+  "src": "0+C(src)"
+ },
+ "groups": "single group (g = 1); crossed construct and source variance components",
+ "converged": true,
+ "variance_components_deg2": {
+  "con": 0.4938286340554063,
+  "src": 1.9693434286235996
+ },
+ "residual_variance_deg2": 0.33561400375303974,
+ "shapiro_resid": [
+  0.9651644174968188,
+  0.028059840632301724
+ ],
+ "spearman_absresid_fitted": [
+  0.2032574877471497,
+  0.07055909691758214
+ ],
+ "condition_number_fixed": 17.386963261742288,
+ "zn_o4_amide_minus_alcohol_construct": [
+  0.18125000000000013,
+  0.1419999999999999,
+  0.2511249999999998
+ ],
+ "zn_o4_alcohol_by_coenzyme": {
+  "NAD/NAJ": [
+   42,
+   1.9492500000000001,
+   1.8855,
+   2.2344999999999997
+  ],
+  "NAI": [
+   3,
+   2.1755,
+   2.1075,
+   2.247
+  ]
+ },
+ "zn_o4_le150": {
+  "Alcohol": [
+   37,
+   1.9489999999999998
+  ],
+  "Amide": [
+   13,
+   2.1345
+  ],
+  "Water": [
+   4,
+   2.09325
+  ],
+  "Other": [
+   5,
+   2.1395
+  ]
+ },
+ "refmac": {
+  "entries_by_class": {
+   "Alcohol": 43,
+   "Amide": 6,
+   "Water": 7,
+   "Other": 8
+  },
+  "constructs_by_class": {
+   "Alcohol": 16,
+   "Amide": 3,
+   "Water": 4,
+   "Other": 5
+  },
+  "construct_medians": {
+   "Alcohol": 0.991,
+   "Amide": 5.777,
+   "Water": 4.199,
+   "Other": 3.055
+  },
+  "amide_minus_alcohol_construct": [
+   4.785875,
+   4.343999999999999,
+   6.677499999999999
+  ],
+  "mixedlm_amide": [
+   3.7639214449015084,
+   2.297584813677031,
+   5.230258076125986
+  ],
+  "mixedlm_water": [
+   2.7600151961027617,
+   1.430098302657514,
+   4.089932089548009
+  ],
+  "converged": true
+ },
+ "program_fixed_effect_model_amide": [
+  3.901826220567589,
+  2.5314530219851803,
+  5.272199419149997
+ ]
+}

@@ -1,0 +1,5 @@
+dataset,pair_set,n_crystal_forms,n_crystal_forms_4coord,n_entry_pairs_grouped,n_entry_pairs_unique,n_site_pairs,n_site_pairs_4coord,dmin_site_median_A,dmin_site_p95_A,dmin_form_median_A,dmin_form_p95_A,angrmsd_site_median_deg,angrmsd_site_p95_deg,angrmsd_form_median_deg,angrmsd_form_p95_deg,tau4_site_median,tau4_form_median
+Class I ADH (this study),all_pairs,18,18,198,198,991,967,0.0218,0.1774,0.0376,0.2698,0.3741,5.0565,0.7193,4.7709,0.0065,0.0114
+Class I ADH (this study),without_same_data,18,18,198,198,991,967,0.0218,0.1774,0.0376,0.2698,0.3741,5.0565,0.7193,4.7709,0.0065,0.0114
+Class I ADH (this study),separate_crystals_only,18,18,167,167,865,841,0.0258,0.1956,0.0376,0.3078,0.437,5.4447,0.7193,4.7779,0.0074,0.0114
+Class I ADH (this study),different_publication_and_deposition_group,8,8,107,107,610,588,0.0408,0.2114,0.0579,0.5161,0.6374,6.6772,0.7841,7.8816,0.0103,0.0127

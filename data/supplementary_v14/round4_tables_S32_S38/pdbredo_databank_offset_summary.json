@@ -1,0 +1,67 @@
+[
+ {
+  "set": "all 79",
+  "n": 79,
+  "pos": 79,
+  "med_redo": 2.72,
+  "med_dep": 2.84,
+  "cls": {
+   "alcohol": 1.14,
+   "amide": 5.87,
+   "other": 3.21,
+   "water": 4.75
+  }
+ },
+ {
+  "set": "Rfree not higher",
+  "n": 32,
+  "pos": 32,
+  "med_redo": 4.39,
+  "med_dep": 4.5,
+  "cls": {
+   "alcohol": 1.28,
+   "amide": 6.72,
+   "other": 3.31,
+   "water": 4.6
+  }
+ },
+ {
+  "set": "Rfree higher",
+  "n": 47,
+  "pos": 47,
+  "med_redo": 1.33,
+  "med_dep": 1.16,
+  "cls": {
+   "alcohol": 1.12,
+   "amide": 5.34,
+   "other": 3.12,
+   "water": 6.92
+  }
+ },
+ {
+  "set": "anisotropic B",
+  "n": 44,
+  "pos": 44,
+  "med_redo": 1.29,
+  "med_dep": 1.15,
+  "cls": {
+   "alcohol": 1.09,
+   "amide": 5.68,
+   "other": 3.12,
+   "water": 4.34
+  }
+ },
+ {
+  "set": "isotropic B",
+  "n": 35,
+  "pos": 35,
+  "med_redo": 4.62,
+  "med_dep": 5.48,
+  "cls": {
+   "alcohol": 1.56,
+   "amide": 6.42,
+   "other": 3.31,
+   "water": 5.34
+  }
+ }
+]

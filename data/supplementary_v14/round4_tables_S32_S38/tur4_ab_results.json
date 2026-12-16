@@ -1,0 +1,771 @@
+{
+  "item1": {
+    "counts_by_group": {
+      "NAD/NAJ": 58,
+      "NAI": 19,
+      "apo": 2,
+      "ADP-ribose/other": 1
+    },
+    "counts_by_ccd": {
+      "NAJ": 42,
+      "NAI": 19,
+      "NAD": 16,
+      "apo": 2,
+      "APR": 1
+    },
+    "apo_entries": [
+      {
+        "pdb_id": "1YE3",
+        "donor_class": "Water",
+        "resolution": 1.59,
+        "diff": 6.247000000000001
+      },
+      {
+        "pdb_id": "6CXX",
+        "donor_class": "Other",
+        "resolution": 1.26,
+        "diff": 3.2889999999999997
+      }
+    ],
+    "apr_entries": [
+      {
+        "pdb_id": "5VKR",
+        "donor_class": "Water",
+        "cofactor_ccd": "APR",
+        "resolution": 1.8,
+        "diff": 7.601
+      }
+    ]
+  },
+  "item2": {
+    "crosstab": [
+      {
+        "donor_class": "Alcohol",
+        "coenzyme_group": "NAD/NAJ",
+        "n_entries": 42,
+        "n_constructs": 17,
+        "entry_median_diff": 1.03,
+        "construct_median_diff": 0.98,
+        "pdbs": "1A71,1AXE,1MG0,1QV6,1QV7,3OQ6,4DWV,4DXH,4NFH,4NFS,4NG5,5CDG,5CDS,5CDT,5KCP,5KCZ,5KJ1,5KJ6,5KJC,5KJE,5KJF,6O91,6OA7,6OWM,6OWP,7UA6,7UC9,7UCA,7UCU,7UDD,7UDE,7UDR,7UEC,7UEE,7UEF,7UEI,7UEJ,7UHV,7UHW,7UHX,8G2L,8G4V"
+      },
+      {
+        "donor_class": "Alcohol",
+        "coenzyme_group": "NAI",
+        "n_entries": 3,
+        "n_constructs": 1,
+        "entry_median_diff": 4.02,
+        "construct_median_diff": 4.02,
+        "pdbs": "6XT2,7JQA,7K35"
+      },
+      {
+        "donor_class": "Alcohol",
+        "coenzyme_group": "ADP-ribose/other",
+        "n_entries": 0,
+        "n_constructs": 0,
+        "entry_median_diff": null,
+        "construct_median_diff": null,
+        "pdbs": ""
+      },
+      {
+        "donor_class": "Alcohol",
+        "coenzyme_group": "apo",
+        "n_entries": 0,
+        "n_constructs": 0,
+        "entry_median_diff": null,
+        "construct_median_diff": null,
+        "pdbs": ""
+      },
+      {
+        "donor_class": "Amide",
+        "coenzyme_group": "NAD/NAJ",
+        "n_entries": 4,
+        "n_constructs": 3,
+        "entry_median_diff": 6.7,
+        "construct_median_diff": 6.7,
+        "pdbs": "1U3U,1U3V,1U3W,2JHG"
+      },
+      {
+        "donor_class": "Amide",
+        "coenzyme_group": "NAI",
+        "n_entries": 14,
+        "n_constructs": 12,
+        "entry_median_diff": 5.96,
+        "construct_median_diff": 5.96,
+        "pdbs": "1P1R,5VL0,5VN1,7RM6,7UQ9,8E7U,8ECS,8ECT,8ECU,8EE3,8G39,9CM6,9CMQ,9NKK"
+      },
+      {
+        "donor_class": "Amide",
+        "coenzyme_group": "ADP-ribose/other",
+        "n_entries": 0,
+        "n_constructs": 0,
+        "entry_median_diff": null,
+        "construct_median_diff": null,
+        "pdbs": ""
+      },
+      {
+        "donor_class": "Amide",
+        "coenzyme_group": "apo",
+        "n_entries": 0,
+        "n_constructs": 0,
+        "entry_median_diff": null,
+        "construct_median_diff": null,
+        "pdbs": ""
+      },
+      {
+        "donor_class": "Water",
+        "coenzyme_group": "NAD/NAJ",
+        "n_entries": 4,
+        "n_constructs": 4,
+        "entry_median_diff": 5.23,
+        "construct_median_diff": 5.23,
+        "pdbs": "1HET,1HT0,1JU9,1MGO"
+      },
+      {
+        "donor_class": "Water",
+        "coenzyme_group": "NAI",
+        "n_entries": 2,
+        "n_constructs": 2,
+        "entry_median_diff": 4.43,
+        "construct_median_diff": 4.43,
+        "pdbs": "4XD2,8G41"
+      },
+      {
+        "donor_class": "Water",
+        "coenzyme_group": "ADP-ribose/other",
+        "n_entries": 1,
+        "n_constructs": 1,
+        "entry_median_diff": 7.6,
+        "construct_median_diff": 7.6,
+        "pdbs": "5VKR"
+      },
+      {
+        "donor_class": "Water",
+        "coenzyme_group": "apo",
+        "n_entries": 1,
+        "n_constructs": 1,
+        "entry_median_diff": 6.25,
+        "construct_median_diff": 6.25,
+        "pdbs": "1YE3"
+      },
+      {
+        "donor_class": "Other",
+        "coenzyme_group": "NAD/NAJ",
+        "n_entries": 8,
+        "n_constructs": 4,
+        "entry_median_diff": 3.91,
+        "construct_median_diff": 2.9,
+        "pdbs": "1BTO,1N8K,1N92,2OHX,3BTO,5CDU,8G2S,8G2X"
+      },
+      {
+        "donor_class": "Other",
+        "coenzyme_group": "NAI",
+        "n_entries": 0,
+        "n_constructs": 0,
+        "entry_median_diff": null,
+        "construct_median_diff": null,
+        "pdbs": ""
+      },
+      {
+        "donor_class": "Other",
+        "coenzyme_group": "ADP-ribose/other",
+        "n_entries": 0,
+        "n_constructs": 0,
+        "entry_median_diff": null,
+        "construct_median_diff": null,
+        "pdbs": ""
+      },
+      {
+        "donor_class": "Other",
+        "coenzyme_group": "apo",
+        "n_entries": 1,
+        "n_constructs": 1,
+        "entry_median_diff": 3.29,
+        "construct_median_diff": 3.29,
+        "pdbs": "6CXX"
+      }
+    ],
+    "nai_subset": {
+      "Alcohol": {
+        "n_entries": 3,
+        "n_constructs": 1,
+        "entry_median": 4.02,
+        "entry_min": 2.84,
+        "entry_max": 4.21,
+        "construct_median": 4.02,
+        "pdbs": [
+          "6XT2",
+          "7JQA",
+          "7K35"
+        ],
+        "diffs": [
+          2.84,
+          4.02,
+          4.21
+        ]
+      },
+      "Amide": {
+        "n_entries": 14,
+        "n_constructs": 12,
+        "entry_median": 5.96,
+        "entry_min": 5.21,
+        "entry_max": 8.75,
+        "construct_median": 5.96,
+        "pdbs": [
+          "1P1R",
+          "5VL0",
+          "5VN1",
+          "7RM6",
+          "7UQ9",
+          "8E7U",
+          "8ECS",
+          "8ECT",
+          "8ECU",
+          "8EE3",
+          "8G39",
+          "9CM6",
+          "9CMQ",
+          "9NKK"
+        ],
+        "diffs": [
+          5.21,
+          5.36,
+          5.48,
+          5.5,
+          5.6,
+          5.78,
+          5.9,
+          6.03,
+          6.35,
+          6.48,
+          6.54,
+          6.67,
+          7.23,
+          8.75
+        ]
+      },
+      "Water": {
+        "n_entries": 2,
+        "n_constructs": 2,
+        "entry_median": 4.43,
+        "entry_min": 3.84,
+        "entry_max": 5.02,
+        "construct_median": 4.43,
+        "pdbs": [
+          "4XD2",
+          "8G41"
+        ],
+        "diffs": [
+          3.84,
+          5.02
+        ]
+      },
+      "mw_amide_vs_alcohol": {
+        "U": 42.0,
+        "p": 0.0029411764705882353
+      }
+    }
+  },
+  "item3": {
+    "nadh_alcohol": [
+      {
+        "pdb_id": "6XT2",
+        "diff": 2.83525,
+        "diff_s25": 2.84,
+        "resolution": 1.55,
+        "cofactor_ccd": "NAI"
+      },
+      {
+        "pdb_id": "7JQA",
+        "diff": 4.2065,
+        "diff_s25": 4.21,
+        "resolution": 1.53,
+        "cofactor_ccd": "NAI"
+      },
+      {
+        "pdb_id": "7K35",
+        "diff": 4.022,
+        "diff_s25": 4.02,
+        "resolution": 1.2,
+        "cofactor_ccd": "NAI"
+      }
+    ],
+    "remaining_n": 42,
+    "remaining_constructs": 17,
+    "remaining_entry_median_exact": 1.0335,
+    "remaining_entry_median_2dp": 1.03,
+    "remaining_construct_median": 0.9755
+  },
+  "item4": {
+    "Amide-Alcohol": {
+      "construct_boot_entry": {
+        "obs": 5.15,
+        "ci_lo": 4.55,
+        "ci_hi": 5.66,
+        "excludes_zero": true,
+        "n_valid_draws": 20000
+      },
+      "construct_boot_construct_med": {
+        "obs": 5.21,
+        "ci_lo": 4.52,
+        "ci_hi": 5.87,
+        "excludes_zero": true,
+        "n_valid_draws": 20000
+      },
+      "two_level_one_entry": {
+        "obs": 5.15,
+        "ci_lo": 3.63,
+        "ci_hi": 5.67,
+        "excludes_zero": true,
+        "n_valid_draws": 19998
+      },
+      "two_level_one_construct_med": {
+        "obs": 5.21,
+        "ci_lo": 3.34,
+        "ci_hi": 5.76,
+        "excludes_zero": true,
+        "n_valid_draws": 19998
+      },
+      "two_level_sep_entry": {
+        "obs": 5.15,
+        "ci_lo": 3.63,
+        "ci_hi": 5.65,
+        "excludes_zero": true,
+        "n_valid_draws": 20000
+      },
+      "two_level_sep_construct_med": {
+        "obs": 5.21,
+        "ci_lo": 3.34,
+        "ci_hi": 5.74,
+        "excludes_zero": true,
+        "n_valid_draws": 20000
+      }
+    },
+    "Water-Alcohol": {
+      "construct_boot_entry": {
+        "obs": 4.42,
+        "ci_lo": 2.45,
+        "ci_hi": 5.3,
+        "excludes_zero": true,
+        "n_valid_draws": 19896
+      },
+      "construct_boot_construct_med": {
+        "obs": 3.58,
+        "ci_lo": 2.46,
+        "ci_hi": 5.99,
+        "excludes_zero": true,
+        "n_valid_draws": 19896
+      },
+      "two_level_one_entry": {
+        "obs": 4.42,
+        "ci_lo": 2.38,
+        "ci_hi": 6.5,
+        "excludes_zero": true,
+        "n_valid_draws": 19980
+      },
+      "two_level_one_construct_med": {
+        "obs": 3.58,
+        "ci_lo": 2.18,
+        "ci_hi": 6.87,
+        "excludes_zero": true,
+        "n_valid_draws": 19980
+      },
+      "two_level_sep_entry": {
+        "obs": 4.42,
+        "ci_lo": 2.38,
+        "ci_hi": 6.48,
+        "excludes_zero": true,
+        "n_valid_draws": 19964
+      },
+      "two_level_sep_construct_med": {
+        "obs": 3.58,
+        "ci_lo": 2.23,
+        "ci_hi": 6.71,
+        "excludes_zero": true,
+        "n_valid_draws": 19964
+      }
+    },
+    "Amide-Water": {
+      "construct_boot_entry": {
+        "obs": 0.73,
+        "ci_lo": -0.65,
+        "ci_hi": 2.87,
+        "excludes_zero": false,
+        "n_valid_draws": 19896
+      },
+      "construct_boot_construct_med": {
+        "obs": 1.63,
+        "ci_lo": -0.9,
+        "ci_hi": 2.87,
+        "excludes_zero": false,
+        "n_valid_draws": 19896
+      },
+      "two_level_one_entry": {
+        "obs": 0.73,
+        "ci_lo": -1.45,
+        "ci_hi": 2.7,
+        "excludes_zero": false,
+        "n_valid_draws": 19978
+      },
+      "two_level_one_construct_med": {
+        "obs": 1.63,
+        "ci_lo": -2.29,
+        "ci_hi": 2.83,
+        "excludes_zero": false,
+        "n_valid_draws": 19978
+      },
+      "two_level_sep_entry": {
+        "obs": 0.73,
+        "ci_lo": -1.41,
+        "ci_hi": 2.7,
+        "excludes_zero": false,
+        "n_valid_draws": 19964
+      },
+      "two_level_sep_construct_med": {
+        "obs": 1.63,
+        "ci_lo": -2.08,
+        "ci_hi": 2.83,
+        "excludes_zero": false,
+        "n_valid_draws": 19964
+      }
+    }
+  },
+  "item5": {
+    "con_only_with_coenz": {
+      "converged": true,
+      "n": 80,
+      "scale_resid_var": 1.0246,
+      "params": {
+        "Intercept": {
+          "coef": -2.006,
+          "se": 0.811,
+          "ci_lo": -3.595,
+          "ci_hi": -0.417,
+          "p": 0.013340130488504265
+        },
+        "C(donor_class)[T.Amide]": {
+          "coef": 3.912,
+          "se": 0.48,
+          "ci_lo": 2.971,
+          "ci_hi": 4.854,
+          "p": 3.818496577981916e-16
+        },
+        "C(donor_class)[T.Water]": {
+          "coef": 3.478,
+          "se": 0.534,
+          "ci_lo": 2.431,
+          "ci_hi": 4.525,
+          "p": 7.475829632872883e-11
+        },
+        "C(donor_class)[T.Other]": {
+          "coef": 2.365,
+          "se": 0.465,
+          "ci_lo": 1.454,
+          "ci_hi": 3.276,
+          "p": 3.612083665266244e-07
+        },
+        "C(coenzyme_group)[T.NAI]": {
+          "coef": 0.752,
+          "se": 0.438,
+          "ci_lo": -0.107,
+          "ci_hi": 1.61,
+          "p": 0.08619864631731605
+        },
+        "C(coenzyme_group)[T.ADP-ribose/other]": {
+          "coef": 1.148,
+          "se": 1.162,
+          "ci_lo": -1.13,
+          "ci_hi": 3.426,
+          "p": 0.32317281448240376
+        },
+        "C(coenzyme_group)[T.apo]": {
+          "coef": 0.121,
+          "se": 0.905,
+          "ci_lo": -1.653,
+          "ci_hi": 1.896,
+          "p": 0.8933519315606512
+        },
+        "resolution": {
+          "coef": 2.562,
+          "se": 0.577,
+          "ci_lo": 1.432,
+          "ci_hi": 3.692,
+          "p": 8.877546529762698e-06
+        }
+      }
+    },
+    "crossed_one_with_coenz": {
+      "converged": true,
+      "n": 80,
+      "scale_resid_var": 0.3356,
+      "params": {
+        "Intercept": {
+          "coef": 0.213,
+          "se": 0.966,
+          "ci_lo": -1.681,
+          "ci_hi": 2.107,
+          "p": 0.8252598425571346
+        },
+        "C(donor_class)[T.Amide]": {
+          "coef": 3.862,
+          "se": 0.669,
+          "ci_lo": 2.551,
+          "ci_hi": 5.174,
+          "p": 7.843858959953447e-09
+        },
+        "C(donor_class)[T.Water]": {
+          "coef": 2.93,
+          "se": 0.596,
+          "ci_lo": 1.762,
+          "ci_hi": 4.098,
+          "p": 8.788666512917121e-07
+        },
+        "C(donor_class)[T.Other]": {
+          "coef": 1.573,
+          "se": 0.411,
+          "ci_lo": 0.767,
+          "ci_hi": 2.378,
+          "p": 0.00012929992470285786
+        },
+        "C(coenzyme_group)[T.NAI]": {
+          "coef": 0.173,
+          "se": 0.635,
+          "ci_lo": -1.071,
+          "ci_hi": 1.417,
+          "p": 0.7849788231953408
+        },
+        "C(coenzyme_group)[T.ADP-ribose/other]": {
+          "coef": 2.138,
+          "se": 0.981,
+          "ci_lo": 0.214,
+          "ci_hi": 4.061,
+          "p": 0.029364999404559382
+        },
+        "C(coenzyme_group)[T.apo]": {
+          "coef": 0.93,
+          "se": 0.858,
+          "ci_lo": -0.752,
+          "ci_hi": 2.613,
+          "p": 0.27855048623421974
+        },
+        "resolution": {
+          "coef": 1.319,
+          "se": 0.622,
+          "ci_lo": 0.099,
+          "ci_hi": 2.539,
+          "p": 0.0340219942768406
+        }
+      }
+    },
+    "crossed_sep_with_coenz": {
+      "converged": true,
+      "n": 80,
+      "scale_resid_var": 0.3254,
+      "params": {
+        "Intercept": {
+          "coef": 0.525,
+          "se": 0.948,
+          "ci_lo": -1.332,
+          "ci_hi": 2.382,
+          "p": 0.579362124337792
+        },
+        "C(donor_class)[T.Amide]": {
+          "coef": 3.809,
+          "se": 0.64,
+          "ci_lo": 2.554,
+          "ci_hi": 5.064,
+          "p": 2.693458672521152e-09
+        },
+        "C(donor_class)[T.Water]": {
+          "coef": 2.844,
+          "se": 0.564,
+          "ci_lo": 1.738,
+          "ci_hi": 3.949,
+          "p": 4.6218081256249754e-07
+        },
+        "C(donor_class)[T.Other]": {
+          "coef": 1.536,
+          "se": 0.401,
+          "ci_lo": 0.75,
+          "ci_hi": 2.321,
+          "p": 0.00012659847746413703
+        },
+        "C(coenzyme_group)[T.NAI]": {
+          "coef": 0.245,
+          "se": 0.593,
+          "ci_lo": -0.917,
+          "ci_hi": 1.407,
+          "p": 0.6797405363492881
+        },
+        "C(coenzyme_group)[T.ADP-ribose/other]": {
+          "coef": 2.319,
+          "se": 0.941,
+          "ci_lo": 0.475,
+          "ci_hi": 4.162,
+          "p": 0.013688038969686176
+        },
+        "C(coenzyme_group)[T.apo]": {
+          "coef": 1.04,
+          "se": 0.818,
+          "ci_lo": -0.563,
+          "ci_hi": 2.643,
+          "p": 0.20344534597220476
+        },
+        "resolution": {
+          "coef": 1.158,
+          "se": 0.605,
+          "ci_lo": -0.028,
+          "ci_hi": 2.345,
+          "p": 0.055636342439440094
+        }
+      }
+    },
+    "con_only_no_coenz": {
+      "converged": true,
+      "n": 80,
+      "scale_resid_var": 1.0354,
+      "params": {
+        "Intercept": {
+          "coef": -2.2,
+          "se": 0.799,
+          "ci_lo": -3.766,
+          "ci_hi": -0.633,
+          "p": 0.0059112796608969025
+        },
+        "C(donor_class)[T.Amide]": {
+          "coef": 4.451,
+          "se": 0.366,
+          "ci_lo": 3.735,
+          "ci_hi": 5.168,
+          "p": 4.332903524421057e-34
+        },
+        "C(donor_class)[T.Water]": {
+          "coef": 3.797,
+          "se": 0.47,
+          "ci_lo": 2.876,
+          "ci_hi": 4.719,
+          "p": 6.638648325295718e-16
+        },
+        "C(donor_class)[T.Other]": {
+          "coef": 2.238,
+          "se": 0.453,
+          "ci_lo": 1.35,
+          "ci_hi": 3.126,
+          "p": 7.813417099194346e-07
+        },
+        "resolution": {
+          "coef": 2.722,
+          "se": 0.567,
+          "ci_lo": 1.611,
+          "ci_hi": 3.834,
+          "p": 1.597463966034676e-06
+        }
+      }
+    }
+  },
+  "item6": {
+    "n_alcohol": 37,
+    "n_alcohol_constructs": 14,
+    "alcohol_entry_med": 1.03,
+    "alcohol_con_med": 0.98,
+    "n_amide": 13,
+    "n_amide_constructs": 11,
+    "amide_entry_med": 5.78,
+    "amide_con_med": 5.9,
+    "entry_diff_boot": {
+      "obs": 4.75,
+      "ci_lo": 4.43,
+      "ci_hi": 6.08,
+      "excludes_zero": true,
+      "n_valid_draws": 20000
+    },
+    "construct_diff_boot": {
+      "obs": 4.92,
+      "ci_lo": 4.3,
+      "ci_hi": 6.27,
+      "excludes_zero": true,
+      "n_valid_draws": 20000
+    },
+    "mw_p": 1.1073568305181664e-07
+  },
+  "item7": {
+    "0.5pct_0.5deg": {
+      "n_crystal_forms": 19,
+      "form_median_of_medians": 5.74,
+      "form_positive_count": 19,
+      "best_res_rep_median": 5.74,
+      "best_res_rep_positive": 19,
+      "random_rep_median_mean": 5.79,
+      "random_rep_median_p2_5": 5.74,
+      "random_rep_median_p97_5": 5.9,
+      "random_rep_min_positive": 19
+    },
+    "2pct_2deg": {
+      "n_crystal_forms": 13,
+      "form_median_of_medians": 4.45,
+      "form_positive_count": 13,
+      "best_res_rep_median": 4.45,
+      "best_res_rep_positive": 13,
+      "random_rep_median_mean": 4.58,
+      "random_rep_median_p2_5": 4.41,
+      "random_rep_median_p97_5": 5.74,
+      "random_rep_min_positive": 13
+    },
+    "source_studies": {
+      "resolved_sources": 26,
+      "unresolved_entries": 8,
+      "total_if_unresolved_one": 27,
+      "total_if_unresolved_sep": 34
+    }
+  },
+  "item8": {
+    "separate": {
+      "n_amide_sources": 15,
+      "source_weighted_amide_median": 6.03,
+      "source_medians": {
+        "10.1021/acs.biochem.6c00532": 5.78,
+        "10.1021/acs.biochem.7b00446": 5.55,
+        "10.1021/bi0489107": 6.94,
+        "10.1021/bi6023594": 4.45,
+        "10.1038/s41557-022-00937-w": 6.67,
+        "10.1038/s41557-023-01287-x": 6.35,
+        "10.1074/jbc.m305419200": 6.54,
+        "unres_8E7U": 5.36,
+        "unres_8ECS": 5.21,
+        "unres_8ECT": 6.48,
+        "unres_8ECU": 5.9,
+        "unres_8EE3": 6.03,
+        "unres_9CM6": 5.48,
+        "unres_9CMQ": 7.23,
+        "unres_9NKK": 8.75
+      }
+    },
+    "single_source": {
+      "n_amide_sources": 8,
+      "source_weighted_amide_median": 6.16,
+      "source_medians": {
+        "10.1021/acs.biochem.6c00532": 5.78,
+        "10.1021/acs.biochem.7b00446": 5.55,
+        "10.1021/bi0489107": 6.94,
+        "10.1021/bi6023594": 4.45,
+        "10.1038/s41557-022-00937-w": 6.67,
+        "10.1038/s41557-023-01287-x": 6.35,
+        "10.1074/jbc.m305419200": 6.54,
+        "unresolved": 5.96
+      }
+    },
+    "excluded": {
+      "n_amide_sources": 7,
+      "n_amide_entries": 10,
+      "source_weighted_amide_median": 6.35,
+      "source_medians": {
+        "10.1021/acs.biochem.6c00532": 5.78,
+        "10.1021/acs.biochem.7b00446": 5.55,
+        "10.1021/bi0489107": 6.94,
+        "10.1021/bi6023594": 4.45,
+        "10.1038/s41557-022-00937-w": 6.67,
+        "10.1038/s41557-023-01287-x": 6.35,
+        "10.1074/jbc.m305419200": 6.54
+      }
+    }
+  }
+}
